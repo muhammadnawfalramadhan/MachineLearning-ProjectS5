@@ -1,0 +1,946 @@
+Domain,Area,Element,Item,Year,Unit,Value,Flag
+Crops,Angola,Area harvested,Oil palm fruit,2018,,715526.0,E
+Crops,Angola,Production,Oil palm fruit,2018,,4418795.7,E
+Crops,Angola,Yield,Oil palm fruit,2018,,6175.6,E
+Crops,Angola,Area harvested,Oil palm fruit,2019,,687790.0,E
+Crops,Angola,Production,Oil palm fruit,2019,,4828746.1,E
+Crops,Angola,Yield,Oil palm fruit,2019,,7020.7,E
+Crops,Angola,Area harvested,Oil palm fruit,2020,,703651.0,E
+Crops,Angola,Production,Oil palm fruit,2020,,5046125.34,E
+Crops,Angola,Yield,Oil palm fruit,2020,,7171.3,E
+Crops,Angola,Area harvested,Oil palm fruit,2021,,814497.0,E
+Crops,Angola,Production,Oil palm fruit,2021,,6450267.69,E
+Crops,Angola,Yield,Oil palm fruit,2021,,7919.3,E
+Crops,Angola,Area harvested,Oil palm fruit,2022,,826536.0,E
+Crops,Angola,Production,Oil palm fruit,2022,,6204774.91,E
+Crops,Angola,Yield,Oil palm fruit,2022,,7507.0,E
+Crops,Angola,Area harvested,Oil palm fruit,2023,,837956.0,E
+Crops,Angola,Production,Oil palm fruit,2023,,6464596.2,E
+Crops,Angola,Yield,Oil palm fruit,2023,,7714.7,E
+Crops,Angola,Area harvested,Oil palm fruit,2024,,858945.0,E
+Crops,Angola,Production,Oil palm fruit,2024,,6395216.2,E
+Crops,Angola,Yield,Oil palm fruit,2024,,7445.4,E
+Crops,Benin,Area harvested,Oil palm fruit,2018,,642293.0,E
+Crops,Benin,Production,Oil palm fruit,2018,,7281810.39,E
+Crops,Benin,Yield,Oil palm fruit,2018,,11337.2,E
+Crops,Benin,Area harvested,Oil palm fruit,2019,,615457.0,E
+Crops,Benin,Production,Oil palm fruit,2019,,6738822.46,E
+Crops,Benin,Yield,Oil palm fruit,2019,,10949.3,E
+Crops,Benin,Area harvested,Oil palm fruit,2020,,635134.0,E
+Crops,Benin,Production,Oil palm fruit,2020,,7478968.75,E
+Crops,Benin,Yield,Oil palm fruit,2020,,11775.4,E
+Crops,Benin,Area harvested,Oil palm fruit,2021,,585887.0,E
+Crops,Benin,Production,Oil palm fruit,2021,,7116382.6,E
+Crops,Benin,Yield,Oil palm fruit,2021,,12146.3,E
+Crops,Benin,Area harvested,Oil palm fruit,2022,,640730.0,E
+Crops,Benin,Production,Oil palm fruit,2022,,7831322.92,E
+Crops,Benin,Yield,Oil palm fruit,2022,,12222.5,E
+Crops,Benin,Area harvested,Oil palm fruit,2023,,678658.0,E
+Crops,Benin,Production,Oil palm fruit,2023,,8159153.04,E
+Crops,Benin,Yield,Oil palm fruit,2023,,12022.5,E
+Crops,Benin,Area harvested,Oil palm fruit,2024,,695165.0,E
+Crops,Benin,Production,Oil palm fruit,2024,,7927510.19,E
+Crops,Benin,Yield,Oil palm fruit,2024,,11403.8,E
+Crops,Brazil,Area harvested,Oil palm fruit,2018,,211029.0,E
+Crops,Brazil,Production,Oil palm fruit,2018,,1622640.05,E
+Crops,Brazil,Yield,Oil palm fruit,2018,,7689.2,E
+Crops,Brazil,Area harvested,Oil palm fruit,2019,,222252.0,E
+Crops,Brazil,Production,Oil palm fruit,2019,,1728135.29,E
+Crops,Brazil,Yield,Oil palm fruit,2019,,7775.6,E
+Crops,Brazil,Area harvested,Oil palm fruit,2020,,235582.0,E
+Crops,Brazil,Production,Oil palm fruit,2020,,1896399.25,E
+Crops,Brazil,Yield,Oil palm fruit,2020,,8049.8,E
+Crops,Brazil,Area harvested,Oil palm fruit,2021,,233493.0,E
+Crops,Brazil,Production,Oil palm fruit,2021,,2131386.9,E
+Crops,Brazil,Yield,Oil palm fruit,2021,,9128.3,E
+Crops,Brazil,Area harvested,Oil palm fruit,2022,,236410.0,E
+Crops,Brazil,Production,Oil palm fruit,2022,,2249000.41,E
+Crops,Brazil,Yield,Oil palm fruit,2022,,9513.1,E
+Crops,Brazil,Area harvested,Oil palm fruit,2023,,215861.0,E
+Crops,Brazil,Production,Oil palm fruit,2023,,2179373.28,E
+Crops,Brazil,Yield,Oil palm fruit,2023,,10096.2,E
+Crops,Brazil,Area harvested,Oil palm fruit,2024,,239385.0,E
+Crops,Brazil,Production,Oil palm fruit,2024,,2387621.48,E
+Crops,Brazil,Yield,Oil palm fruit,2024,,9974.0,E
+Crops,Burundi,Area harvested,Oil palm fruit,2018,,647340.0,E
+Crops,Burundi,Production,Oil palm fruit,2018,,6907674.86,E
+Crops,Burundi,Yield,Oil palm fruit,2018,,10670.9,E
+Crops,Burundi,Area harvested,Oil palm fruit,2019,,666200.0,E
+Crops,Burundi,Production,Oil palm fruit,2019,,7198520.54,E
+Crops,Burundi,Yield,Oil palm fruit,2019,,10805.3,E
+Crops,Burundi,Area harvested,Oil palm fruit,2020,,654826.0,E
+Crops,Burundi,Production,Oil palm fruit,2020,,7215663.77,E
+Crops,Burundi,Yield,Oil palm fruit,2020,,11019.2,E
+Crops,Burundi,Area harvested,Oil palm fruit,2021,,763018.0,E
+Crops,Burundi,Production,Oil palm fruit,2021,,9179375.4,E
+Crops,Burundi,Yield,Oil palm fruit,2021,,12030.4,E
+Crops,Burundi,Area harvested,Oil palm fruit,2022,,753429.0,E
+Crops,Burundi,Production,Oil palm fruit,2022,,9442964.86,E
+Crops,Burundi,Yield,Oil palm fruit,2022,,12533.3,E
+Crops,Burundi,Area harvested,Oil palm fruit,2023,,744757.0,E
+Crops,Burundi,Production,Oil palm fruit,2023,,8761781.73,E
+Crops,Burundi,Yield,Oil palm fruit,2023,,11764.6,E
+Crops,Burundi,Area harvested,Oil palm fruit,2024,,807573.0,E
+Crops,Burundi,Production,Oil palm fruit,2024,,10171535.59,E
+Crops,Burundi,Yield,Oil palm fruit,2024,,12595.2,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2018,,455846.0,E
+Crops,Cambodia,Production,Oil palm fruit,2018,,7073453.46,E
+Crops,Cambodia,Yield,Oil palm fruit,2018,,15517.2,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2019,,447633.0,E
+Crops,Cambodia,Production,Oil palm fruit,2019,,6813616.96,E
+Crops,Cambodia,Yield,Oil palm fruit,2019,,15221.4,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2020,,456651.0,E
+Crops,Cambodia,Production,Oil palm fruit,2020,,7304691.9,E
+Crops,Cambodia,Yield,Oil palm fruit,2020,,15996.2,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2021,,464827.0,E
+Crops,Cambodia,Production,Oil palm fruit,2021,,7249009.66,E
+Crops,Cambodia,Yield,Oil palm fruit,2021,,15595.1,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2022,,477621.0,E
+Crops,Cambodia,Production,Oil palm fruit,2022,,7788185.01,E
+Crops,Cambodia,Yield,Oil palm fruit,2022,,16306.2,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2023,,468727.0,E
+Crops,Cambodia,Production,Oil palm fruit,2023,,7472872.89,E
+Crops,Cambodia,Yield,Oil palm fruit,2023,,15942.9,E
+Crops,Cambodia,Area harvested,Oil palm fruit,2024,,496681.0,E
+Crops,Cambodia,Production,Oil palm fruit,2024,,7942316.22,E
+Crops,Cambodia,Yield,Oil palm fruit,2024,,15990.8,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2018,,504885.0,E
+Crops,Cameroon,Production,Oil palm fruit,2018,,3821236.76,E
+Crops,Cameroon,Yield,Oil palm fruit,2018,,7568.5,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2019,,490453.0,E
+Crops,Cameroon,Production,Oil palm fruit,2019,,3997120.03,E
+Crops,Cameroon,Yield,Oil palm fruit,2019,,8149.9,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2020,,488615.0,E
+Crops,Cameroon,Production,Oil palm fruit,2020,,4124840.49,E
+Crops,Cameroon,Yield,Oil palm fruit,2020,,8441.9,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2021,,517934.0,E
+Crops,Cameroon,Production,Oil palm fruit,2021,,4870930.15,E
+Crops,Cameroon,Yield,Oil palm fruit,2021,,9404.5,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2022,,528319.0,E
+Crops,Cameroon,Production,Oil palm fruit,2022,,5014244.46,E
+Crops,Cameroon,Yield,Oil palm fruit,2022,,9490.9,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2023,,505449.0,E
+Crops,Cameroon,Production,Oil palm fruit,2023,,5039234.0,E
+Crops,Cameroon,Yield,Oil palm fruit,2023,,9969.8,E
+Crops,Cameroon,Area harvested,Oil palm fruit,2024,,501409.0,E
+Crops,Cameroon,Production,Oil palm fruit,2024,,4763144.63,E
+Crops,Cameroon,Yield,Oil palm fruit,2024,,9499.5,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2018,,304273.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2018,,2542347.73,E
+Crops,Central African Republic,Yield,Oil palm fruit,2018,,8355.5,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2019,,294434.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2019,,2624766.29,E
+Crops,Central African Republic,Yield,Oil palm fruit,2019,,8914.6,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2020,,327511.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2020,,3007345.12,E
+Crops,Central African Republic,Yield,Oil palm fruit,2020,,9182.4,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2021,,347281.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2021,,2941933.83,E
+Crops,Central African Republic,Yield,Oil palm fruit,2021,,8471.3,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2022,,345937.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2022,,2859941.9,E
+Crops,Central African Republic,Yield,Oil palm fruit,2022,,8267.2,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2023,,324247.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2023,,2822362.21,E
+Crops,Central African Republic,Yield,Oil palm fruit,2023,,8704.4,E
+Crops,Central African Republic,Area harvested,Oil palm fruit,2024,,298677.0,E
+Crops,Central African Republic,Production,Oil palm fruit,2024,,2500430.0,E
+Crops,Central African Republic,Yield,Oil palm fruit,2024,,8371.7,E
+Crops,China,Area harvested,Oil palm fruit,2018,,1045884.0,E
+Crops,China,Production,Oil palm fruit,2018,,11997525.0,E
+Crops,China,Yield,Oil palm fruit,2018,,11471.2,E
+Crops,China,Area harvested,Oil palm fruit,2019,,983456.0,E
+Crops,China,Production,Oil palm fruit,2019,,11995095.78,E
+Crops,China,Yield,Oil palm fruit,2019,,12196.9,E
+Crops,China,Area harvested,Oil palm fruit,2020,,983210.0,E
+Crops,China,Production,Oil palm fruit,2020,,11889884.43,E
+Crops,China,Yield,Oil palm fruit,2020,,12092.9,E
+Crops,China,Area harvested,Oil palm fruit,2021,,960386.0,E
+Crops,China,Production,Oil palm fruit,2021,,11481086.17,E
+Crops,China,Yield,Oil palm fruit,2021,,11954.7,E
+Crops,China,Area harvested,Oil palm fruit,2022,,1011035.0,E
+Crops,China,Production,Oil palm fruit,2022,,12213245.64,E
+Crops,China,Yield,Oil palm fruit,2022,,12079.9,E
+Crops,China,Area harvested,Oil palm fruit,2023,,1059087.0,E
+Crops,China,Production,Oil palm fruit,2023,,13209267.9,E
+Crops,China,Yield,Oil palm fruit,2023,,12472.3,E
+Crops,China,Area harvested,Oil palm fruit,2024,,1165838.0,E
+Crops,China,Production,Oil palm fruit,2024,,14530733.94,E
+Crops,China,Yield,Oil palm fruit,2024,,12463.8,E
+Crops,Colombia,Area harvested,Oil palm fruit,2018,,782421.0,E
+Crops,Colombia,Production,Oil palm fruit,2018,,9672252.06,E
+Crops,Colombia,Yield,Oil palm fruit,2018,,12362.0,E
+Crops,Colombia,Area harvested,Oil palm fruit,2019,,836042.0,E
+Crops,Colombia,Production,Oil palm fruit,2019,,10703576.86,E
+Crops,Colombia,Yield,Oil palm fruit,2019,,12802.7,E
+Crops,Colombia,Area harvested,Oil palm fruit,2020,,877294.0,E
+Crops,Colombia,Production,Oil palm fruit,2020,,11191216.83,E
+Crops,Colombia,Yield,Oil palm fruit,2020,,12756.5,E
+Crops,Colombia,Area harvested,Oil palm fruit,2021,,876927.0,E
+Crops,Colombia,Production,Oil palm fruit,2021,,10358635.96,E
+Crops,Colombia,Yield,Oil palm fruit,2021,,11812.4,E
+Crops,Colombia,Area harvested,Oil palm fruit,2022,,919110.0,E
+Crops,Colombia,Production,Oil palm fruit,2022,,11084325.51,E
+Crops,Colombia,Yield,Oil palm fruit,2022,,12059.8,E
+Crops,Colombia,Area harvested,Oil palm fruit,2023,,973876.0,E
+Crops,Colombia,Production,Oil palm fruit,2023,,11215414.9,E
+Crops,Colombia,Yield,Oil palm fruit,2023,,11516.3,E
+Crops,Colombia,Area harvested,Oil palm fruit,2024,,1036428.0,E
+Crops,Colombia,Production,Oil palm fruit,2024,,13222910.46,E
+Crops,Colombia,Yield,Oil palm fruit,2024,,12758.2,E
+Crops,Congo,Area harvested,Oil palm fruit,2018,,104694.0,E
+Crops,Congo,Production,Oil palm fruit,2018,,947270.88,E
+Crops,Congo,Yield,Oil palm fruit,2018,,9048.0,E
+Crops,Congo,Area harvested,Oil palm fruit,2019,,100839.0,E
+Crops,Congo,Production,Oil palm fruit,2019,,881072.48,E
+Crops,Congo,Yield,Oil palm fruit,2019,,8737.4,E
+Crops,Congo,Area harvested,Oil palm fruit,2020,,100105.0,E
+Crops,Congo,Production,Oil palm fruit,2020,,907744.77,E
+Crops,Congo,Yield,Oil palm fruit,2020,,9067.9,E
+Crops,Congo,Area harvested,Oil palm fruit,2021,,109412.0,E
+Crops,Congo,Production,Oil palm fruit,2021,,1033517.36,E
+Crops,Congo,Yield,Oil palm fruit,2021,,9446.1,E
+Crops,Congo,Area harvested,Oil palm fruit,2022,,108567.0,E
+Crops,Congo,Production,Oil palm fruit,2022,,854778.1,E
+Crops,Congo,Yield,Oil palm fruit,2022,,7873.3,E
+Crops,Congo,Area harvested,Oil palm fruit,2023,,102413.0,E
+Crops,Congo,Production,Oil palm fruit,2023,,882889.29,E
+Crops,Congo,Yield,Oil palm fruit,2023,,8620.9,E
+Crops,Congo,Area harvested,Oil palm fruit,2024,,103436.0,E
+Crops,Congo,Production,Oil palm fruit,2024,,845475.96,E
+Crops,Congo,Yield,Oil palm fruit,2024,,8173.9,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2018,,124841.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2018,,1554401.89,E
+Crops,Costa Rica,Yield,Oil palm fruit,2018,,12451.1,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2019,,136341.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2019,,1716645.92,E
+Crops,Costa Rica,Yield,Oil palm fruit,2019,,12590.8,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2020,,133902.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2020,,1749082.1,E
+Crops,Costa Rica,Yield,Oil palm fruit,2020,,13062.4,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2021,,146728.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2021,,1916314.38,E
+Crops,Costa Rica,Yield,Oil palm fruit,2021,,13060.3,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2022,,152749.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2022,,1966360.96,E
+Crops,Costa Rica,Yield,Oil palm fruit,2022,,12873.2,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2023,,156782.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2023,,2026041.58,E
+Crops,Costa Rica,Yield,Oil palm fruit,2023,,12922.7,E
+Crops,Costa Rica,Area harvested,Oil palm fruit,2024,,161809.0,E
+Crops,Costa Rica,Production,Oil palm fruit,2024,,1977512.34,E
+Crops,Costa Rica,Yield,Oil palm fruit,2024,,12221.3,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2018,,672788.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2018,,3594486.65,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2018,,5342.7,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2019,,706089.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2019,,4107290.55,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2019,,5817.0,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2020,,681105.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2020,,4386526.49,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2020,,6440.3,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2021,,674321.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2021,,4626404.46,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2021,,6860.8,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2022,,694488.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2022,,4316418.11,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2022,,6215.3,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2023,,704413.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2023,,4606144.82,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2023,,6539.0,E
+Crops,Côte d'Ivoire,Area harvested,Oil palm fruit,2024,,748456.0,E
+Crops,Côte d'Ivoire,Production,Oil palm fruit,2024,,4911801.25,E
+Crops,Côte d'Ivoire,Yield,Oil palm fruit,2024,,6562.6,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2018,,111129.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2018,,973349.04,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2018,,8758.7,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2019,,121463.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2019,,1091718.98,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2019,,8988.1,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2020,,141628.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2020,,1298975.49,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2020,,9171.7,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2021,,143840.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2021,,1330209.3,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2021,,9247.8,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2022,,150134.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2022,,1430960.64,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2022,,9531.2,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2023,,171633.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2023,,1567872.57,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2023,,9135.0,E
+Crops,Democratic Republic of the Congo,Area harvested,Oil palm fruit,2024,,184622.0,E
+Crops,Democratic Republic of the Congo,Production,Oil palm fruit,2024,,1722138.05,E
+Crops,Democratic Republic of the Congo,Yield,Oil palm fruit,2024,,9327.9,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2018,,354558.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2018,,3111878.21,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2018,,8776.8,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2019,,370529.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2019,,3449993.61,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2019,,9311.0,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2020,,375425.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2020,,3639905.95,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2020,,9695.4,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2021,,390495.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2021,,3496298.07,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2021,,8953.5,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2022,,374899.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2022,,3578209.13,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2022,,9544.5,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2023,,410123.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2023,,3957575.71,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2023,,9649.7,E
+Crops,Dominican Republic,Area harvested,Oil palm fruit,2024,,455430.0,E
+Crops,Dominican Republic,Production,Oil palm fruit,2024,,4603878.71,E
+Crops,Dominican Republic,Yield,Oil palm fruit,2024,,10108.9,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2018,,307418.0,E
+Crops,Ecuador,Production,Oil palm fruit,2018,,3697667.48,E
+Crops,Ecuador,Yield,Oil palm fruit,2018,,12028.1,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2019,,305258.0,E
+Crops,Ecuador,Production,Oil palm fruit,2019,,3616639.09,E
+Crops,Ecuador,Yield,Oil palm fruit,2019,,11847.8,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2020,,322879.0,E
+Crops,Ecuador,Production,Oil palm fruit,2020,,3866021.34,E
+Crops,Ecuador,Yield,Oil palm fruit,2020,,11973.6,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2021,,329754.0,E
+Crops,Ecuador,Production,Oil palm fruit,2021,,4121809.26,E
+Crops,Ecuador,Yield,Oil palm fruit,2021,,12499.6,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2022,,337392.0,E
+Crops,Ecuador,Production,Oil palm fruit,2022,,4222031.73,E
+Crops,Ecuador,Yield,Oil palm fruit,2022,,12513.7,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2023,,355942.0,E
+Crops,Ecuador,Production,Oil palm fruit,2023,,4628487.37,E
+Crops,Ecuador,Yield,Oil palm fruit,2023,,13003.5,E
+Crops,Ecuador,Area harvested,Oil palm fruit,2024,,364095.0,E
+Crops,Ecuador,Production,Oil palm fruit,2024,,4780762.31,E
+Crops,Ecuador,Yield,Oil palm fruit,2024,,13130.5,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2018,,78375.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2018,,1019387.89,E
+Crops,Ecuador2,Yield,Oil palm fruit,2018,,13006.5,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2019,,78104.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2019,,1015564.04,E
+Crops,Ecuador2,Yield,Oil palm fruit,2019,,13002.7,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2020,,80241.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2020,,1166281.2,E
+Crops,Ecuador2,Yield,Oil palm fruit,2020,,14534.7,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2021,,78349.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2021,,1132212.55,E
+Crops,Ecuador2,Yield,Oil palm fruit,2021,,14450.9,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2022,,83262.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2022,,1187475.7,E
+Crops,Ecuador2,Yield,Oil palm fruit,2022,,14261.9,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2023,,86272.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2023,,1171316.49,E
+Crops,Ecuador2,Yield,Oil palm fruit,2023,,13577.0,E
+Crops,Ecuador2,Area harvested,Oil palm fruit,2024,,89374.0,E
+Crops,Ecuador2,Production,Oil palm fruit,2024,,1230722.32,E
+Crops,Ecuador2,Yield,Oil palm fruit,2024,,13770.5,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2018,,784490.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2018,,5091237.58,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2018,,6489.9,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2019,,846016.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2019,,5480746.84,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2019,,6478.3,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2020,,897669.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2020,,5710399.75,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2020,,6361.4,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2021,,894360.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2021,,5457440.75,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2021,,6102.1,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2022,,922473.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2022,,5532747.27,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2022,,5997.7,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2023,,865043.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2023,,4957079.11,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2023,,5730.4,E
+Crops,Equatorial Guinea,Area harvested,Oil palm fruit,2024,,893896.0,E
+Crops,Equatorial Guinea,Production,Oil palm fruit,2024,,4973716.97,E
+Crops,Equatorial Guinea,Yield,Oil palm fruit,2024,,5564.1,E
+Crops,Gabon,Area harvested,Oil palm fruit,2018,,753776.0,E
+Crops,Gabon,Production,Oil palm fruit,2018,,7765113.16,E
+Crops,Gabon,Yield,Oil palm fruit,2018,,10301.6,E
+Crops,Gabon,Area harvested,Oil palm fruit,2019,,741682.0,E
+Crops,Gabon,Production,Oil palm fruit,2019,,7237623.16,E
+Crops,Gabon,Yield,Oil palm fruit,2019,,9758.4,E
+Crops,Gabon,Area harvested,Oil palm fruit,2020,,762777.0,E
+Crops,Gabon,Production,Oil palm fruit,2020,,7457055.93,E
+Crops,Gabon,Yield,Oil palm fruit,2020,,9776.2,E
+Crops,Gabon,Area harvested,Oil palm fruit,2021,,751327.0,E
+Crops,Gabon,Production,Oil palm fruit,2021,,7277810.26,E
+Crops,Gabon,Yield,Oil palm fruit,2021,,9686.6,E
+Crops,Gabon,Area harvested,Oil palm fruit,2022,,823291.0,E
+Crops,Gabon,Production,Oil palm fruit,2022,,7708171.09,E
+Crops,Gabon,Yield,Oil palm fruit,2022,,9362.6,E
+Crops,Gabon,Area harvested,Oil palm fruit,2023,,791259.0,E
+Crops,Gabon,Production,Oil palm fruit,2023,,7884287.21,E
+Crops,Gabon,Yield,Oil palm fruit,2023,,9964.2,E
+Crops,Gabon,Area harvested,Oil palm fruit,2024,,835676.0,E
+Crops,Gabon,Production,Oil palm fruit,2024,,8103296.46,E
+Crops,Gabon,Yield,Oil palm fruit,2024,,9696.7,E
+Crops,Gambia,Area harvested,Oil palm fruit,2018,,152910.0,E
+Crops,Gambia,Production,Oil palm fruit,2018,,1418984.54,E
+Crops,Gambia,Yield,Oil palm fruit,2018,,9279.9,E
+Crops,Gambia,Area harvested,Oil palm fruit,2019,,166637.0,E
+Crops,Gambia,Production,Oil palm fruit,2019,,1506834.0,E
+Crops,Gambia,Yield,Oil palm fruit,2019,,9042.6,E
+Crops,Gambia,Area harvested,Oil palm fruit,2020,,164294.0,E
+Crops,Gambia,Production,Oil palm fruit,2020,,1551199.35,E
+Crops,Gambia,Yield,Oil palm fruit,2020,,9441.6,E
+Crops,Gambia,Area harvested,Oil palm fruit,2021,,160233.0,E
+Crops,Gambia,Production,Oil palm fruit,2021,,1486858.47,E
+Crops,Gambia,Yield,Oil palm fruit,2021,,9279.4,E
+Crops,Gambia,Area harvested,Oil palm fruit,2022,,164168.0,E
+Crops,Gambia,Production,Oil palm fruit,2022,,1653083.53,E
+Crops,Gambia,Yield,Oil palm fruit,2022,,10069.5,E
+Crops,Gambia,Area harvested,Oil palm fruit,2023,,166194.0,E
+Crops,Gambia,Production,Oil palm fruit,2023,,1452086.45,E
+Crops,Gambia,Yield,Oil palm fruit,2023,,8737.3,E
+Crops,Gambia,Area harvested,Oil palm fruit,2024,,175629.0,E
+Crops,Gambia,Production,Oil palm fruit,2024,,1490638.34,E
+Crops,Gambia,Yield,Oil palm fruit,2024,,8487.4,E
+Crops,Ghana,Area harvested,Oil palm fruit,2018,,342383.0,E
+Crops,Ghana,Production,Oil palm fruit,2018,,3709542.23,E
+Crops,Ghana,Yield,Oil palm fruit,2018,,10834.5,E
+Crops,Ghana,Area harvested,Oil palm fruit,2019,,343452.0,E
+Crops,Ghana,Production,Oil palm fruit,2019,,3821846.13,E
+Crops,Ghana,Yield,Oil palm fruit,2019,,11127.7,E
+Crops,Ghana,Area harvested,Oil palm fruit,2020,,337399.0,E
+Crops,Ghana,Production,Oil palm fruit,2020,,3824532.27,E
+Crops,Ghana,Yield,Oil palm fruit,2020,,11335.3,E
+Crops,Ghana,Area harvested,Oil palm fruit,2021,,326744.0,E
+Crops,Ghana,Production,Oil palm fruit,2021,,3660147.54,E
+Crops,Ghana,Yield,Oil palm fruit,2021,,11201.9,E
+Crops,Ghana,Area harvested,Oil palm fruit,2022,,338546.0,E
+Crops,Ghana,Production,Oil palm fruit,2022,,4206054.78,E
+Crops,Ghana,Yield,Oil palm fruit,2022,,12423.9,E
+Crops,Ghana,Area harvested,Oil palm fruit,2023,,325641.0,E
+Crops,Ghana,Production,Oil palm fruit,2023,,4229056.54,E
+Crops,Ghana,Yield,Oil palm fruit,2023,,12986.9,E
+Crops,Ghana,Area harvested,Oil palm fruit,2024,,338081.0,E
+Crops,Ghana,Production,Oil palm fruit,2024,,4376758.7,E
+Crops,Ghana,Yield,Oil palm fruit,2024,,12945.9,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2018,,426781.0,E
+Crops,Guatemala,Production,Oil palm fruit,2018,,3115005.47,E
+Crops,Guatemala,Yield,Oil palm fruit,2018,,7298.8,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2019,,472400.0,E
+Crops,Guatemala,Production,Oil palm fruit,2019,,3505531.39,E
+Crops,Guatemala,Yield,Oil palm fruit,2019,,7420.7,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2020,,501064.0,E
+Crops,Guatemala,Production,Oil palm fruit,2020,,3663654.7,E
+Crops,Guatemala,Yield,Oil palm fruit,2020,,7311.7,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2021,,508162.0,E
+Crops,Guatemala,Production,Oil palm fruit,2021,,3659177.12,E
+Crops,Guatemala,Yield,Oil palm fruit,2021,,7200.8,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2022,,488658.0,E
+Crops,Guatemala,Production,Oil palm fruit,2022,,3491346.43,E
+Crops,Guatemala,Yield,Oil palm fruit,2022,,7144.8,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2023,,511049.0,E
+Crops,Guatemala,Production,Oil palm fruit,2023,,4120963.77,E
+Crops,Guatemala,Yield,Oil palm fruit,2023,,8063.7,E
+Crops,Guatemala,Area harvested,Oil palm fruit,2024,,528882.0,E
+Crops,Guatemala,Production,Oil palm fruit,2024,,3569938.26,E
+Crops,Guatemala,Yield,Oil palm fruit,2024,,6750.0,E
+Crops,Guinea,Area harvested,Oil palm fruit,2018,,109481.0,E
+Crops,Guinea,Production,Oil palm fruit,2018,,559984.26,E
+Crops,Guinea,Yield,Oil palm fruit,2018,,5114.9,E
+Crops,Guinea,Area harvested,Oil palm fruit,2019,,121470.0,E
+Crops,Guinea,Production,Oil palm fruit,2019,,555750.06,E
+Crops,Guinea,Yield,Oil palm fruit,2019,,4575.2,E
+Crops,Guinea,Area harvested,Oil palm fruit,2020,,121547.0,E
+Crops,Guinea,Production,Oil palm fruit,2020,,555693.09,E
+Crops,Guinea,Yield,Oil palm fruit,2020,,4571.8,E
+Crops,Guinea,Area harvested,Oil palm fruit,2021,,130876.0,E
+Crops,Guinea,Production,Oil palm fruit,2021,,499201.55,E
+Crops,Guinea,Yield,Oil palm fruit,2021,,3814.3,E
+Crops,Guinea,Area harvested,Oil palm fruit,2022,,126310.0,E
+Crops,Guinea,Production,Oil palm fruit,2022,,366267.49,E
+Crops,Guinea,Yield,Oil palm fruit,2022,,2899.8,E
+Crops,Guinea,Area harvested,Oil palm fruit,2023,,130369.0,E
+Crops,Guinea,Production,Oil palm fruit,2023,,336564.91,E
+Crops,Guinea,Yield,Oil palm fruit,2023,,2581.6,E
+Crops,Guinea,Area harvested,Oil palm fruit,2024,,131781.0,E
+Crops,Guinea,Production,Oil palm fruit,2024,,421776.48,E
+Crops,Guinea,Yield,Oil palm fruit,2024,,3200.6,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2018,,1236518.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2018,,9011428.82,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2018,,7287.7,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2019,,1279682.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2019,,8964471.09,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2019,,7005.2,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2020,,1311041.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2020,,10338250.82,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2020,,7885.5,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2021,,1265836.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2021,,10129393.19,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2021,,8002.1,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2022,,1372962.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2022,,10978487.11,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2022,,7996.2,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2023,,1374771.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2023,,12074481.22,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2023,,8782.9,E
+Crops,Guinea-Bissau,Area harvested,Oil palm fruit,2024,,1395115.0,E
+Crops,Guinea-Bissau,Production,Oil palm fruit,2024,,13146111.82,E
+Crops,Guinea-Bissau,Yield,Oil palm fruit,2024,,9423.0,E
+Crops,Honduras,Area harvested,Oil palm fruit,2018,,183896.0,E
+Crops,Honduras,Production,Oil palm fruit,2018,,1218412.88,E
+Crops,Honduras,Yield,Oil palm fruit,2018,,6625.6,E
+Crops,Honduras,Area harvested,Oil palm fruit,2019,,180302.0,E
+Crops,Honduras,Production,Oil palm fruit,2019,,1106606.53,E
+Crops,Honduras,Yield,Oil palm fruit,2019,,6137.5,E
+Crops,Honduras,Area harvested,Oil palm fruit,2020,,180139.0,E
+Crops,Honduras,Production,Oil palm fruit,2020,,1031491.21,E
+Crops,Honduras,Yield,Oil palm fruit,2020,,5726.1,E
+Crops,Honduras,Area harvested,Oil palm fruit,2021,,171665.0,E
+Crops,Honduras,Production,Oil palm fruit,2021,,1030324.31,E
+Crops,Honduras,Yield,Oil palm fruit,2021,,6001.9,E
+Crops,Honduras,Area harvested,Oil palm fruit,2022,,178980.0,E
+Crops,Honduras,Production,Oil palm fruit,2022,,1248505.6,E
+Crops,Honduras,Yield,Oil palm fruit,2022,,6975.7,E
+Crops,Honduras,Area harvested,Oil palm fruit,2023,,178370.0,E
+Crops,Honduras,Production,Oil palm fruit,2023,,1266337.7,E
+Crops,Honduras,Yield,Oil palm fruit,2023,,7099.5,E
+Crops,Honduras,Area harvested,Oil palm fruit,2024,,186698.0,E
+Crops,Honduras,Production,Oil palm fruit,2024,,1293510.75,E
+Crops,Honduras,Yield,Oil palm fruit,2024,,6928.4,E
+Crops,India,Area harvested,Oil palm fruit,2018,,14820.0,E
+Crops,India,Production,Oil palm fruit,2018,,159960.06,E
+Crops,India,Yield,Oil palm fruit,2018,,10793.5,E
+Crops,India,Area harvested,Oil palm fruit,2019,,13361.0,E
+Crops,India,Production,Oil palm fruit,2019,,149379.26,E
+Crops,India,Yield,Oil palm fruit,2019,,11180.2,E
+Crops,India,Area harvested,Oil palm fruit,2020,,14885.0,E
+Crops,India,Production,Oil palm fruit,2020,,160205.81,E
+Crops,India,Yield,Oil palm fruit,2020,,10762.9,E
+Crops,India,Area harvested,Oil palm fruit,2021,,15050.0,E
+Crops,India,Production,Oil palm fruit,2021,,159680.9,E
+Crops,India,Yield,Oil palm fruit,2021,,10610.0,E
+Crops,India,Area harvested,Oil palm fruit,2022,,14830.0,E
+Crops,India,Production,Oil palm fruit,2022,,158810.62,E
+Crops,India,Yield,Oil palm fruit,2022,,10708.7,E
+Crops,India,Area harvested,Oil palm fruit,2023,,16413.0,E
+Crops,India,Production,Oil palm fruit,2023,,195133.69,E
+Crops,India,Yield,Oil palm fruit,2023,,11889.0,E
+Crops,India,Area harvested,Oil palm fruit,2024,,16631.0,E
+Crops,India,Production,Oil palm fruit,2024,,215232.75,E
+Crops,India,Yield,Oil palm fruit,2024,,12941.7,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2018,,14007072.0,E
+Crops,Indonesia,Production,Oil palm fruit,2018,,125680701.06,E
+Crops,Indonesia,Yield,Oil palm fruit,2018,,8972.7,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2019,,14796940.0,E
+Crops,Indonesia,Production,Oil palm fruit,2019,,136159068.53,E
+Crops,Indonesia,Yield,Oil palm fruit,2019,,9201.8,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2020,,15783178.0,E
+Crops,Indonesia,Production,Oil palm fruit,2020,,143797068.66,E
+Crops,Indonesia,Yield,Oil palm fruit,2020,,9110.8,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2021,,16393283.0,E
+Crops,Indonesia,Production,Oil palm fruit,2021,,156699776.11,E
+Crops,Indonesia,Yield,Oil palm fruit,2021,,9558.8,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2022,,16633261.0,E
+Crops,Indonesia,Production,Oil palm fruit,2022,,163906625.91,E
+Crops,Indonesia,Yield,Oil palm fruit,2022,,9854.1,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2023,,16581839.0,E
+Crops,Indonesia,Production,Oil palm fruit,2023,,160748921.02,E
+Crops,Indonesia,Yield,Oil palm fruit,2023,,9694.3,E
+Crops,Indonesia,Area harvested,Oil palm fruit,2024,,16763789.0,E
+Crops,Indonesia,Production,Oil palm fruit,2024,,153237274.3,E
+Crops,Indonesia,Yield,Oil palm fruit,2024,,9141.0,E
+Crops,Liberia,Area harvested,Oil palm fruit,2018,,596568.0,E
+Crops,Liberia,Production,Oil palm fruit,2018,,3999975.03,E
+Crops,Liberia,Yield,Oil palm fruit,2018,,6705.0,E
+Crops,Liberia,Area harvested,Oil palm fruit,2019,,593183.0,E
+Crops,Liberia,Production,Oil palm fruit,2019,,4191613.3,E
+Crops,Liberia,Yield,Oil palm fruit,2019,,7066.3,E
+Crops,Liberia,Area harvested,Oil palm fruit,2020,,602760.0,E
+Crops,Liberia,Production,Oil palm fruit,2020,,4055931.23,E
+Crops,Liberia,Yield,Oil palm fruit,2020,,6728.9,E
+Crops,Liberia,Area harvested,Oil palm fruit,2021,,666182.0,E
+Crops,Liberia,Production,Oil palm fruit,2021,,4111682.72,E
+Crops,Liberia,Yield,Oil palm fruit,2021,,6172.0,E
+Crops,Liberia,Area harvested,Oil palm fruit,2022,,659614.0,E
+Crops,Liberia,Production,Oil palm fruit,2022,,4172338.44,E
+Crops,Liberia,Yield,Oil palm fruit,2022,,6325.4,E
+Crops,Liberia,Area harvested,Oil palm fruit,2023,,693102.0,E
+Crops,Liberia,Production,Oil palm fruit,2023,,4571536.28,E
+Crops,Liberia,Yield,Oil palm fruit,2023,,6595.8,E
+Crops,Liberia,Area harvested,Oil palm fruit,2024,,747504.0,E
+Crops,Liberia,Production,Oil palm fruit,2024,,4988931.71,E
+Crops,Liberia,Yield,Oil palm fruit,2024,,6674.1,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2018,,115683.0,E
+Crops,Madagascar,Production,Oil palm fruit,2018,,1730449.16,E
+Crops,Madagascar,Yield,Oil palm fruit,2018,,14958.5,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2019,,119745.0,E
+Crops,Madagascar,Production,Oil palm fruit,2019,,1729164.24,E
+Crops,Madagascar,Yield,Oil palm fruit,2019,,14440.4,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2020,,123049.0,E
+Crops,Madagascar,Production,Oil palm fruit,2020,,1785889.68,E
+Crops,Madagascar,Yield,Oil palm fruit,2020,,14513.6,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2021,,134235.0,E
+Crops,Madagascar,Production,Oil palm fruit,2021,,2039690.03,E
+Crops,Madagascar,Yield,Oil palm fruit,2021,,15194.9,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2022,,136065.0,E
+Crops,Madagascar,Production,Oil palm fruit,2022,,2052021.86,E
+Crops,Madagascar,Yield,Oil palm fruit,2022,,15081.2,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2023,,144944.0,E
+Crops,Madagascar,Production,Oil palm fruit,2023,,2147609.02,E
+Crops,Madagascar,Yield,Oil palm fruit,2023,,14816.8,E
+Crops,Madagascar,Area harvested,Oil palm fruit,2024,,153819.0,E
+Crops,Madagascar,Production,Oil palm fruit,2024,,2285549.91,E
+Crops,Madagascar,Yield,Oil palm fruit,2024,,14858.7,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2018,,5110600.0,E
+Crops,Malaysia,Production,Oil palm fruit,2018,,42350225.06,E
+Crops,Malaysia,Yield,Oil palm fruit,2018,,8286.7,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2019,,5253429.0,E
+Crops,Malaysia,Production,Oil palm fruit,2019,,41947366.74,E
+Crops,Malaysia,Yield,Oil palm fruit,2019,,7984.8,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2020,,5093373.0,E
+Crops,Malaysia,Production,Oil palm fruit,2020,,39274045.97,E
+Crops,Malaysia,Yield,Oil palm fruit,2020,,7710.8,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2021,,5161535.0,E
+Crops,Malaysia,Production,Oil palm fruit,2021,,43228808.31,E
+Crops,Malaysia,Yield,Oil palm fruit,2021,,8375.2,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2022,,4977434.0,E
+Crops,Malaysia,Production,Oil palm fruit,2022,,42295555.84,E
+Crops,Malaysia,Yield,Oil palm fruit,2022,,8497.5,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2023,,5006344.0,E
+Crops,Malaysia,Production,Oil palm fruit,2023,,42165660.7,E
+Crops,Malaysia,Yield,Oil palm fruit,2023,,8422.4,E
+Crops,Malaysia,Area harvested,Oil palm fruit,2024,,5424056.0,E
+Crops,Malaysia,Production,Oil palm fruit,2024,,47687070.93,E
+Crops,Malaysia,Yield,Oil palm fruit,2024,,8791.8,E
+Crops,Mexico,Area harvested,Oil palm fruit,2018,,253804.0,E
+Crops,Mexico,Production,Oil palm fruit,2018,,4209334.18,E
+Crops,Mexico,Yield,Oil palm fruit,2018,,16585.0,E
+Crops,Mexico,Area harvested,Oil palm fruit,2019,,260836.0,E
+Crops,Mexico,Production,Oil palm fruit,2019,,4501653.85,E
+Crops,Mexico,Yield,Oil palm fruit,2019,,17258.6,E
+Crops,Mexico,Area harvested,Oil palm fruit,2020,,260615.0,E
+Crops,Mexico,Production,Oil palm fruit,2020,,4637534.11,E
+Crops,Mexico,Yield,Oil palm fruit,2020,,17794.6,E
+Crops,Mexico,Area harvested,Oil palm fruit,2021,,275881.0,E
+Crops,Mexico,Production,Oil palm fruit,2021,,4900943.68,E
+Crops,Mexico,Yield,Oil palm fruit,2021,,17764.7,E
+Crops,Mexico,Area harvested,Oil palm fruit,2022,,279841.0,E
+Crops,Mexico,Production,Oil palm fruit,2022,,5309222.74,E
+Crops,Mexico,Yield,Oil palm fruit,2022,,18972.3,E
+Crops,Mexico,Area harvested,Oil palm fruit,2023,,276821.0,E
+Crops,Mexico,Production,Oil palm fruit,2023,,5245188.15,E
+Crops,Mexico,Yield,Oil palm fruit,2023,,18947.9,E
+Crops,Mexico,Area harvested,Oil palm fruit,2024,,274750.0,E
+Crops,Mexico,Production,Oil palm fruit,2024,,5408361.54,E
+Crops,Mexico,Yield,Oil palm fruit,2024,,19684.7,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2018,,191735.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2018,,1895165.23,E
+Crops,Nicaragua,Yield,Oil palm fruit,2018,,9884.3,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2019,,197692.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2019,,2188151.6,E
+Crops,Nicaragua,Yield,Oil palm fruit,2019,,11068.5,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2020,,209699.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2020,,2142942.23,E
+Crops,Nicaragua,Yield,Oil palm fruit,2020,,10219.1,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2021,,184962.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2021,,1983531.32,E
+Crops,Nicaragua,Yield,Oil palm fruit,2021,,10724.0,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2022,,189680.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2022,,2153768.48,E
+Crops,Nicaragua,Yield,Oil palm fruit,2022,,11354.7,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2023,,187036.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2023,,2149577.52,E
+Crops,Nicaragua,Yield,Oil palm fruit,2023,,11492.9,E
+Crops,Nicaragua,Area harvested,Oil palm fruit,2024,,201062.0,E
+Crops,Nicaragua,Production,Oil palm fruit,2024,,2253672.13,E
+Crops,Nicaragua,Yield,Oil palm fruit,2024,,11208.8,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2018,,767171.0,E
+Crops,Nigeria,Production,Oil palm fruit,2018,,8802973.87,E
+Crops,Nigeria,Yield,Oil palm fruit,2018,,11474.6,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2019,,795730.0,E
+Crops,Nigeria,Production,Oil palm fruit,2019,,8700879.14,E
+Crops,Nigeria,Yield,Oil palm fruit,2019,,10934.5,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2020,,815478.0,E
+Crops,Nigeria,Production,Oil palm fruit,2020,,8940888.09,E
+Crops,Nigeria,Yield,Oil palm fruit,2020,,10964.0,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2021,,784885.0,E
+Crops,Nigeria,Production,Oil palm fruit,2021,,8542896.55,E
+Crops,Nigeria,Yield,Oil palm fruit,2021,,10884.3,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2022,,779324.0,E
+Crops,Nigeria,Production,Oil palm fruit,2022,,8893562.06,E
+Crops,Nigeria,Yield,Oil palm fruit,2022,,11411.9,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2023,,804449.0,E
+Crops,Nigeria,Production,Oil palm fruit,2023,,9059767.98,E
+Crops,Nigeria,Yield,Oil palm fruit,2023,,11262.1,E
+Crops,Nigeria,Area harvested,Oil palm fruit,2024,,824559.0,E
+Crops,Nigeria,Production,Oil palm fruit,2024,,9394185.28,E
+Crops,Nigeria,Yield,Oil palm fruit,2024,,11393.0,E
+Crops,Panama,Area harvested,Oil palm fruit,2018,,447057.0,E
+Crops,Panama,Production,Oil palm fruit,2018,,3668828.53,E
+Crops,Panama,Yield,Oil palm fruit,2018,,8206.6,E
+Crops,Panama,Area harvested,Oil palm fruit,2019,,487437.0,E
+Crops,Panama,Production,Oil palm fruit,2019,,3964546.93,E
+Crops,Panama,Yield,Oil palm fruit,2019,,8133.5,E
+Crops,Panama,Area harvested,Oil palm fruit,2020,,476410.0,E
+Crops,Panama,Production,Oil palm fruit,2020,,4001141.63,E
+Crops,Panama,Yield,Oil palm fruit,2020,,8398.5,E
+Crops,Panama,Area harvested,Oil palm fruit,2021,,482966.0,E
+Crops,Panama,Production,Oil palm fruit,2021,,4050859.17,E
+Crops,Panama,Yield,Oil palm fruit,2021,,8387.5,E
+Crops,Panama,Area harvested,Oil palm fruit,2022,,490467.0,E
+Crops,Panama,Production,Oil palm fruit,2022,,4699196.18,E
+Crops,Panama,Yield,Oil palm fruit,2022,,9581.1,E
+Crops,Panama,Area harvested,Oil palm fruit,2023,,451838.0,E
+Crops,Panama,Production,Oil palm fruit,2023,,4195136.85,E
+Crops,Panama,Yield,Oil palm fruit,2023,,9284.6,E
+Crops,Panama,Area harvested,Oil palm fruit,2024,,465512.0,E
+Crops,Panama,Production,Oil palm fruit,2024,,4115263.99,E
+Crops,Panama,Yield,Oil palm fruit,2024,,8840.3,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2018,,338014.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2018,,2826409.25,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2018,,8361.8,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2019,,369690.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2019,,3388096.49,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2019,,9164.7,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2020,,416907.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2020,,3822489.38,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2020,,9168.7,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2021,,422971.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2021,,4141136.09,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2021,,9790.6,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2022,,451672.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2022,,4138587.87,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2022,,9162.8,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2023,,441984.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2023,,4144360.19,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2023,,9376.7,E
+Crops,Papua New Guinea,Area harvested,Oil palm fruit,2024,,451426.0,E
+Crops,Papua New Guinea,Production,Oil palm fruit,2024,,4202620.27,E
+Crops,Papua New Guinea,Yield,Oil palm fruit,2024,,9309.7,E
+Crops,Peru,Area harvested,Oil palm fruit,2018,,970900.0,E
+Crops,Peru,Production,Oil palm fruit,2018,,17801515.78,E
+Crops,Peru,Yield,Oil palm fruit,2018,,18335.1,E
+Crops,Peru,Area harvested,Oil palm fruit,2019,,982145.0,E
+Crops,Peru,Production,Oil palm fruit,2019,,17857532.3,E
+Crops,Peru,Yield,Oil palm fruit,2019,,18182.2,E
+Crops,Peru,Area harvested,Oil palm fruit,2020,,907250.0,E
+Crops,Peru,Production,Oil palm fruit,2020,,17101855.84,E
+Crops,Peru,Yield,Oil palm fruit,2020,,18850.2,E
+Crops,Peru,Area harvested,Oil palm fruit,2021,,956072.0,E
+Crops,Peru,Production,Oil palm fruit,2021,,18031048.97,E
+Crops,Peru,Yield,Oil palm fruit,2021,,18859.5,E
+Crops,Peru,Area harvested,Oil palm fruit,2022,,978453.0,E
+Crops,Peru,Production,Oil palm fruit,2022,,18923736.83,E
+Crops,Peru,Yield,Oil palm fruit,2022,,19340.5,E
+Crops,Peru,Area harvested,Oil palm fruit,2023,,932843.0,E
+Crops,Peru,Production,Oil palm fruit,2023,,17818893.82,E
+Crops,Peru,Yield,Oil palm fruit,2023,,19101.7,E
+Crops,Peru,Area harvested,Oil palm fruit,2024,,908161.0,E
+Crops,Peru,Production,Oil palm fruit,2024,,18249381.38,E
+Crops,Peru,Yield,Oil palm fruit,2024,,20094.9,E
+Crops,Philippines,Area harvested,Oil palm fruit,2018,,940901.0,E
+Crops,Philippines,Production,Oil palm fruit,2018,,14659777.5,E
+Crops,Philippines,Yield,Oil palm fruit,2018,,15580.6,E
+Crops,Philippines,Area harvested,Oil palm fruit,2019,,1006072.0,E
+Crops,Philippines,Production,Oil palm fruit,2019,,15741479.2,E
+Crops,Philippines,Yield,Oil palm fruit,2019,,15646.5,E
+Crops,Philippines,Area harvested,Oil palm fruit,2020,,1003413.0,E
+Crops,Philippines,Production,Oil palm fruit,2020,,16128152.5,E
+Crops,Philippines,Yield,Oil palm fruit,2020,,16073.3,E
+Crops,Philippines,Area harvested,Oil palm fruit,2021,,1043736.0,E
+Crops,Philippines,Production,Oil palm fruit,2021,,16130466.85,E
+Crops,Philippines,Yield,Oil palm fruit,2021,,15454.5,E
+Crops,Philippines,Area harvested,Oil palm fruit,2022,,1071873.0,E
+Crops,Philippines,Production,Oil palm fruit,2022,,16936080.64,E
+Crops,Philippines,Yield,Oil palm fruit,2022,,15800.5,E
+Crops,Philippines,Area harvested,Oil palm fruit,2023,,1055931.0,E
+Crops,Philippines,Production,Oil palm fruit,2023,,16974230.96,E
+Crops,Philippines,Yield,Oil palm fruit,2023,,16075.1,E
+Crops,Philippines,Area harvested,Oil palm fruit,2024,,1011750.0,E
+Crops,Philippines,Production,Oil palm fruit,2024,,17097094.07,E
+Crops,Philippines,Yield,Oil palm fruit,2024,,16898.5,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2018,,305637.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2018,,2960045.94,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2018,,9684.8,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2019,,318688.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2019,,2921316.11,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2019,,9166.7,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2020,,324675.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2020,,3114919.31,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2020,,9594.0,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2021,,336270.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2021,,2984310.59,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2021,,8874.7,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2022,,324461.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2022,,2689502.85,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2022,,8289.1,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2023,,342659.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2023,,3263471.79,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2023,,9524.0,E
+Crops,Sao Tome and Principe,Area harvested,Oil palm fruit,2024,,377987.0,E
+Crops,Sao Tome and Principe,Production,Oil palm fruit,2024,,3252055.24,E
+Crops,Sao Tome and Principe,Yield,Oil palm fruit,2024,,8603.6,E
+Crops,Senegal,Area harvested,Oil palm fruit,2018,,481530.0,E
+Crops,Senegal,Production,Oil palm fruit,2018,,5919027.9,E
+Crops,Senegal,Yield,Oil palm fruit,2018,,12292.1,E
+Crops,Senegal,Area harvested,Oil palm fruit,2019,,482782.0,E
+Crops,Senegal,Production,Oil palm fruit,2019,,6320040.45,E
+Crops,Senegal,Yield,Oil palm fruit,2019,,13090.9,E
+Crops,Senegal,Area harvested,Oil palm fruit,2020,,511434.0,E
+Crops,Senegal,Production,Oil palm fruit,2020,,6797178.71,E
+Crops,Senegal,Yield,Oil palm fruit,2020,,13290.4,E
+Crops,Senegal,Area harvested,Oil palm fruit,2021,,554270.0,E
+Crops,Senegal,Production,Oil palm fruit,2021,,7532475.21,E
+Crops,Senegal,Yield,Oil palm fruit,2021,,13589.9,E
+Crops,Senegal,Area harvested,Oil palm fruit,2022,,607006.0,E
+Crops,Senegal,Production,Oil palm fruit,2022,,8543012.01,E
+Crops,Senegal,Yield,Oil palm fruit,2022,,14074.0,E
+Crops,Senegal,Area harvested,Oil palm fruit,2023,,674940.0,E
+Crops,Senegal,Production,Oil palm fruit,2023,,9595816.32,E
+Crops,Senegal,Yield,Oil palm fruit,2023,,14217.3,E
+Crops,Senegal,Area harvested,Oil palm fruit,2024,,727698.0,E
+Crops,Senegal,Production,Oil palm fruit,2024,,10201018.57,E
+Crops,Senegal,Yield,Oil palm fruit,2024,,14018.2,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2018,,329011.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2018,,1553701.26,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2018,,4722.3,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2019,,335057.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2019,,1550230.16,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2019,,4626.8,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2020,,347073.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2020,,1924707.04,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2020,,5545.5,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2021,,334460.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2021,,1960436.1,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2021,,5861.5,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2022,,313519.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2022,,1834752.19,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2022,,5852.1,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2023,,349538.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2023,,2089620.88,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2023,,5978.2,E
+Crops,Sierra Leone,Area harvested,Oil palm fruit,2024,,363269.0,E
+Crops,Sierra Leone,Production,Oil palm fruit,2024,,2019494.86,E
+Crops,Sierra Leone,Yield,Oil palm fruit,2024,,5559.2,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2018,,884672.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2018,,19209405.32,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2018,,21713.6,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2019,,945573.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2019,,20133038.28,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2019,,21291.9,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2020,,974612.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2020,,21178753.61,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2020,,21730.4,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2021,,1064038.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2021,,22567871.64,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2021,,21209.6,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2022,,1098130.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2022,,23098219.57,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2022,,21034.1,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2023,,1160538.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2023,,25338433.49,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2023,,21833.4,E
+Crops,Solomon Islands,Area harvested,Oil palm fruit,2024,,1275378.0,E
+Crops,Solomon Islands,Production,Oil palm fruit,2024,,27897264.87,E
+Crops,Solomon Islands,Yield,Oil palm fruit,2024,,21873.7,E
+Crops,Suriname,Area harvested,Oil palm fruit,2018,,501511.0,E
+Crops,Suriname,Production,Oil palm fruit,2018,,5704434.89,E
+Crops,Suriname,Yield,Oil palm fruit,2018,,11374.5,E
+Crops,Suriname,Area harvested,Oil palm fruit,2019,,527730.0,E
+Crops,Suriname,Production,Oil palm fruit,2019,,6180829.1,E
+Crops,Suriname,Yield,Oil palm fruit,2019,,11712.1,E
+Crops,Suriname,Area harvested,Oil palm fruit,2020,,574409.0,E
+Crops,Suriname,Production,Oil palm fruit,2020,,6648071.65,E
+Crops,Suriname,Yield,Oil palm fruit,2020,,11573.8,E
+Crops,Suriname,Area harvested,Oil palm fruit,2021,,592826.0,E
+Crops,Suriname,Production,Oil palm fruit,2021,,7011198.74,E
+Crops,Suriname,Yield,Oil palm fruit,2021,,11826.7,E
+Crops,Suriname,Area harvested,Oil palm fruit,2022,,602606.0,E
+Crops,Suriname,Production,Oil palm fruit,2022,,7152898.04,E
+Crops,Suriname,Yield,Oil palm fruit,2022,,11869.9,E
+Crops,Suriname,Area harvested,Oil palm fruit,2023,,623224.0,E
+Crops,Suriname,Production,Oil palm fruit,2023,,7561541.02,E
+Crops,Suriname,Yield,Oil palm fruit,2023,,12132.9,E
+Crops,Thailand,Area harvested,Oil palm fruit,2018,,150589.0,E
+Crops,Thailand,Production,Oil palm fruit,2018,,1780563.71,E
+Crops,Thailand,Yield,Oil palm fruit,2018,,11824.0,E
+Crops,Thailand,Area harvested,Oil palm fruit,2019,,143720.0,E
+Crops,Thailand,Production,Oil palm fruit,2019,,1745812.47,E
+Crops,Thailand,Yield,Oil palm fruit,2019,,12147.3,E
+Crops,Thailand,Area harvested,Oil palm fruit,2020,,145684.0,E
+Crops,Thailand,Production,Oil palm fruit,2020,,1741966.3,E
+Crops,Thailand,Yield,Oil palm fruit,2020,,11957.2,E
+Crops,Thailand,Area harvested,Oil palm fruit,2021,,142422.0,E
+Crops,Thailand,Production,Oil palm fruit,2021,,1660138.11,E
+Crops,Thailand,Yield,Oil palm fruit,2021,,11656.5,E
+Crops,Thailand,Area harvested,Oil palm fruit,2022,,156616.0,E
+Crops,Thailand,Production,Oil palm fruit,2022,,1856989.71,E
+Crops,Thailand,Yield,Oil palm fruit,2022,,11857.0,E
+Crops,Thailand,Area harvested,Oil palm fruit,2023,,175987.0,E
+Crops,Thailand,Production,Oil palm fruit,2023,,2168565.82,E
+Crops,Thailand,Yield,Oil palm fruit,2023,,12322.3,E
+Crops,Thailand,Area harvested,Oil palm fruit,2024,,185372.0,E
+Crops,Thailand,Production,Oil palm fruit,2024,,2409578.06,E
+Crops,Thailand,Yield,Oil palm fruit,2024,,12998.6,E
+Crops,Togo,Area harvested,Oil palm fruit,2018,,147220.0,E
+Crops,Togo,Production,Oil palm fruit,2018,,1108134.1,E
+Crops,Togo,Yield,Oil palm fruit,2018,,7527.1,E
+Crops,Togo,Area harvested,Oil palm fruit,2019,,148303.0,E
+Crops,Togo,Production,Oil palm fruit,2019,,1134155.53,E
+Crops,Togo,Yield,Oil palm fruit,2019,,7647.6,E
+Crops,Togo,Area harvested,Oil palm fruit,2020,,160855.0,E
+Crops,Togo,Production,Oil palm fruit,2020,,1213444.48,E
+Crops,Togo,Yield,Oil palm fruit,2020,,7543.7,E
+Crops,Togo,Area harvested,Oil palm fruit,2021,,161008.0,E
+Crops,Togo,Production,Oil palm fruit,2021,,1031284.7,E
+Crops,Togo,Yield,Oil palm fruit,2021,,6405.2,E
+Crops,Togo,Area harvested,Oil palm fruit,2022,,171315.0,E
+Crops,Togo,Production,Oil palm fruit,2022,,1117711.46,E
+Crops,Togo,Yield,Oil palm fruit,2022,,6524.3,E
+Crops,Togo,Area harvested,Oil palm fruit,2023,,167817.0,E
+Crops,Togo,Production,Oil palm fruit,2023,,1132938.0,E
+Crops,Togo,Yield,Oil palm fruit,2023,,6751.0,E
+Crops,Togo,Area harvested,Oil palm fruit,2024,,167954.0,E
+Crops,Togo,Production,Oil palm fruit,2024,,1112170.17,E
+Crops,Togo,Yield,Oil palm fruit,2024,,6621.9,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2018,,97815.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2018,,1666691.07,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2018,,17039.2,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2019,,99329.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2019,,1741810.29,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2019,,17535.8,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2020,,106898.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2020,,1861407.31,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2020,,17412.9,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2021,,111988.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2021,,2026112.47,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2021,,18092.2,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2022,,126839.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2022,,2341983.27,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2022,,18464.2,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2023,,130990.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2023,,2409668.56,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2023,,18395.8,E
+Crops,Venezuela (Bolivarian Republic of),Area harvested,Oil palm fruit,2024,,138794.0,E
+Crops,Venezuela (Bolivarian Republic of),Production,Oil palm fruit,2024,,2542763.47,E
+Crops,Venezuela (Bolivarian Republic of),Yield,Oil palm fruit,2024,,18320.4,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2018,,1045884.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2018,,11997525.0,E
+Crops,"China, mainland",Yield,Oil palm fruit,2018,,11471.2,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2019,,983456.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2019,,11995095.78,E
+Crops,"China, mainland",Yield,Oil palm fruit,2019,,12196.9,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2020,,983210.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2020,,11889884.43,E
+Crops,"China, mainland",Yield,Oil palm fruit,2020,,12092.9,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2021,,960386.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2021,,11481086.17,E
+Crops,"China, mainland",Yield,Oil palm fruit,2021,,11954.7,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2022,,1011035.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2022,,12213245.64,E
+Crops,"China, mainland",Yield,Oil palm fruit,2022,,12079.9,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2023,,1059087.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2023,,13209267.9,E
+Crops,"China, mainland",Yield,Oil palm fruit,2023,,12472.3,E
+Crops,"China, mainland",Area harvested,Oil palm fruit,2024,,1165838.0,E
+Crops,"China, mainland",Production,Oil palm fruit,2024,,14530733.94,E
+Crops,"China, mainland",Yield,Oil palm fruit,2024,,12463.8,E
+Crops,Angola,Area harvested,Coconuts,2018,,715526.0,E
+Crops,Angola,Production,Coconuts,2018,,4418795.7,E
+Crops,Angola,Yield,Coconuts,2018,,6175.6,E
