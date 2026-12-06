@@ -1,0 +1,7 @@
+{
+  "model_regresi": "Random Forest Regressor",
+  "regresi_pakai_scaler": false,
+  "model_klasifikasi": "Random Forest Classifier",
+  "klasifikasi_pakai_scaler": false,
+  "k_klaster": 5
+}

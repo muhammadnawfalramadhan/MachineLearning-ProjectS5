@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 macro
+Baseline (tahun lalu),0.9506,0.9482,0.9479,0.948
+Gaussian Naive Bayes,0.8289,0.8591,0.8181,0.8202
+KNN Classifier,0.9392,0.9393,0.9354,0.9369
+Decision Tree,0.924,0.9188,0.9183,0.9178
+Random Forest Classifier,0.9392,0.9408,0.9328,0.9361

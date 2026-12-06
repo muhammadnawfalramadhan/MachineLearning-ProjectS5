@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE (%),R2
+Baseline (tahun lalu),405.1612,844.6079,3.1504,0.9573
+Linear Regression,458.7867,826.9708,3.8195,0.959
+KNN Regressor,597.9349,1051.0658,4.8969,0.9338
+Random Forest Regressor,445.5264,809.1504,3.5381,0.9608
