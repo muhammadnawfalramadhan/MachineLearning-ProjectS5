@@ -1,0 +1,2606 @@
+Negara,Tahun,Luas_panen_ha,Produksi_ton,Produktivitas_kg_ha,Flag_Luas_panen,Flag_Produksi,Flag_Produktivitas,Benua,Kelas
+Angola,1961,22000.0,210000.0,9545.5,E,E,E,Afrika,Sedang
+Angola,1962,22000.0,210000.0,9545.5,E,E,E,Afrika,Sedang
+Angola,1963,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1964,22000.0,210000.0,9545.5,E,E,E,Afrika,Sedang
+Angola,1965,18000.0,170000.0,9444.4,E,E,E,Afrika,Sedang
+Angola,1966,19000.0,180000.0,9473.7,E,E,E,Afrika,Sedang
+Angola,1967,20000.0,190000.0,9500.0,E,E,E,Afrika,Sedang
+Angola,1968,20000.0,190000.0,9500.0,E,E,E,Afrika,Sedang
+Angola,1969,23000.0,220000.0,9565.2,E,E,E,Afrika,Sedang
+Angola,1970,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1971,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1972,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1973,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1974,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1975,21000.0,200000.0,9523.8,E,E,E,Afrika,Sedang
+Angola,1976,19000.0,190000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1977,18000.0,170000.0,9444.4,E,E,E,Afrika,Sedang
+Angola,1978,20000.0,190000.0,9500.0,E,E,E,Afrika,Sedang
+Angola,1979,20000.0,200000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1980,20000.0,200000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1981,19000.0,190000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1982,19000.0,190000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1983,20000.0,200000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1984,19000.0,190000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1985,18000.0,180000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1986,19000.0,190000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1987,20000.0,200000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1988,20000.0,210000.0,10500.0,E,E,E,Afrika,Sedang
+Angola,1989,21000.0,210000.0,10000.0,E,E,E,Afrika,Sedang
+Angola,1990,21000.0,220000.0,10476.2,E,E,E,Afrika,Sedang
+Angola,1991,21500.0,230000.0,10697.7,E,E,E,Afrika,Sedang
+Angola,1992,21500.0,240000.0,11162.8,E,E,E,Afrika,Sedang
+Angola,1993,21500.0,250000.0,11627.9,E,E,E,Afrika,Sedang
+Angola,1994,21500.0,260000.0,12093.0,E,E,E,Afrika,Sedang
+Angola,1995,22000.0,265000.0,12045.5,E,E,E,Afrika,Sedang
+Angola,1996,22400.0,270000.0,12053.6,E,E,E,Afrika,Sedang
+Angola,1997,22000.0,265000.0,12045.5,E,E,E,Afrika,Sedang
+Angola,1998,22400.0,270000.0,12053.6,E,E,E,Afrika,Sedang
+Angola,1999,22500.0,270000.0,12000.0,E,E,E,Afrika,Sedang
+Angola,2000,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2001,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2002,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2003,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2004,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2005,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2006,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2007,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2008,23000.0,250000.0,10869.6,E,E,E,Afrika,Sedang
+Angola,2009,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2010,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2011,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2012,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2013,23000.0,280000.0,12173.9,E,E,E,Afrika,Sedang
+Angola,2014,23067.0,279835.09,12131.6,I,I,E,Afrika,Sedang
+Angola,2015,23141.0,280042.33,12101.6,I,I,E,Afrika,Sedang
+Angola,2016,23166.0,280322.26,12100.5,I,I,E,Afrika,Sedang
+Angola,2017,23164.0,280439.44,12106.6,I,I,E,Afrika,Sedang
+Angola,2018,23141.0,280500.0,12121.4,I,E,E,Afrika,Sedang
+Angola,2019,23123.0,280390.77,12126.0,I,I,E,Afrika,Sedang
+Angola,2020,23152.0,280977.64,12136.1,I,I,E,Afrika,Sedang
+Angola,2021,23261.0,282391.61,12140.2,I,I,E,Afrika,Sedang
+Angola,2022,23265.0,281633.14,12105.5,I,I,E,Afrika,Sedang
+Angola,2023,23286.0,281928.4,12107.0,I,I,E,Afrika,Sedang
+Angola,2024,23308.0,282223.65,12108.4,I,I,E,Afrika,Sedang
+Benin,1961,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1962,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1963,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1964,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1965,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1966,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1967,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1968,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1969,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1970,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1971,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1972,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1973,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1974,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1975,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1976,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1977,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1978,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1979,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1980,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1981,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1982,30000.0,300000.0,10000.0,A,A,A,Afrika,Sedang
+Benin,1983,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1984,30000.0,300000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1985,24000.0,265000.0,11041.7,E,E,E,Afrika,Sedang
+Benin,1986,24000.0,200000.0,8333.3,E,E,E,Afrika,Rendah
+Benin,1987,24000.0,200000.0,8333.3,E,E,E,Afrika,Rendah
+Benin,1988,24000.0,200000.0,8333.3,E,E,E,Afrika,Rendah
+Benin,1989,18000.0,170000.0,9444.4,E,E,E,Afrika,Sedang
+Benin,1990,18000.0,170000.0,9444.4,E,E,E,Afrika,Sedang
+Benin,1991,15000.0,130000.0,8666.7,E,E,E,Afrika,Rendah
+Benin,1992,15000.0,130000.0,8666.7,E,E,E,Afrika,Rendah
+Benin,1993,15000.0,130000.0,8666.7,E,E,E,Afrika,Rendah
+Benin,1994,15000.0,130000.0,8666.7,E,E,E,Afrika,Rendah
+Benin,1995,18000.0,180000.0,10000.0,E,E,E,Afrika,Sedang
+Benin,1996,18000.0,190000.0,10555.6,X,E,E,Afrika,Sedang
+Benin,1997,19000.0,200000.0,10526.3,X,E,E,Afrika,Sedang
+Benin,1998,20000.0,220000.0,11000.0,X,E,E,Afrika,Sedang
+Benin,1999,20000.0,220000.0,11000.0,X,E,E,Afrika,Sedang
+Benin,2000,21000.0,220000.0,10476.2,X,E,E,Afrika,Sedang
+Benin,2001,18000.0,230000.0,12777.8,X,E,E,Afrika,Tinggi
+Benin,2002,18000.0,240000.0,13333.3,X,E,E,Afrika,Tinggi
+Benin,2003,20000.0,270000.0,13500.0,X,E,E,Afrika,Tinggi
+Benin,2004,21000.0,270000.0,12857.1,X,E,E,Afrika,Tinggi
+Benin,2005,22000.0,290000.0,13181.8,X,E,E,Afrika,Tinggi
+Benin,2006,22000.0,300000.0,13636.4,X,E,E,Afrika,Tinggi
+Benin,2007,23000.0,320000.0,13913.0,X,E,E,Afrika,Tinggi
+Benin,2008,24000.0,330000.0,13750.0,X,E,E,Afrika,Tinggi
+Benin,2009,25000.0,440000.0,17600.0,X,E,E,Afrika,Tinggi
+Benin,2010,26000.0,460000.0,17692.3,X,E,E,Afrika,Tinggi
+Benin,2011,29000.0,460000.0,15862.1,X,E,E,Afrika,Tinggi
+Benin,2012,32000.0,530000.0,16562.5,X,E,E,Afrika,Tinggi
+Benin,2013,36000.0,560000.0,15555.6,X,E,E,Afrika,Tinggi
+Benin,2014,36272.0,585937.5,16154.0,I,I,E,Afrika,Tinggi
+Benin,2015,34627.0,602169.63,17390.2,I,I,E,Afrika,Tinggi
+Benin,2016,35105.0,582702.38,16598.9,I,E,E,Afrika,Tinggi
+Benin,2017,34956.0,592071.1,16937.8,I,I,E,Afrika,Tinggi
+Benin,2018,35552.0,615045.03,17300.1,I,I,E,Afrika,Tinggi
+Benin,2019,35792.0,633570.91,17701.6,I,I,E,Afrika,Tinggi
+Benin,2020,36430.0,650000.0,17842.5,I,E,E,Afrika,Tinggi
+Benin,2021,39291.0,700000.0,17816.0,I,E,E,Afrika,Tinggi
+Benin,2022,40560.0,717323.66,17685.5,I,I,E,Afrika,Tinggi
+Benin,2023,41814.0,745000.0,17816.8,I,E,E,Afrika,Tinggi
+Benin,2024,42069.0,755056.96,17948.2,I,I,E,Afrika,Tinggi
+Brazil,1961,2000.0,20000.0,10000.0,E,E,E,Amerika,Sedang
+Brazil,1962,2300.0,25000.0,10869.6,E,E,E,Amerika,Sedang
+Brazil,1963,2400.0,27000.0,11250.0,E,E,E,Amerika,Sedang
+Brazil,1964,2900.0,32000.0,11034.5,E,E,E,Amerika,Sedang
+Brazil,1965,4000.0,42000.0,10500.0,E,E,E,Amerika,Sedang
+Brazil,1966,5200.0,55000.0,10576.9,E,E,E,Amerika,Sedang
+Brazil,1967,4600.0,49000.0,10652.2,E,E,E,Amerika,Sedang
+Brazil,1968,4900.0,51000.0,10408.2,E,E,E,Amerika,Sedang
+Brazil,1969,5500.0,58000.0,10545.5,E,E,E,Amerika,Sedang
+Brazil,1970,2200.0,23000.0,10454.5,E,E,E,Amerika,Sedang
+Brazil,1971,2500.0,26000.0,10400.0,E,E,E,Amerika,Sedang
+Brazil,1972,2700.0,27000.0,10000.0,E,E,E,Amerika,Sedang
+Brazil,1973,2900.0,30000.0,10344.8,E,E,E,Amerika,Sedang
+Brazil,1974,3100.0,32000.0,10322.6,E,E,E,Amerika,Sedang
+Brazil,1975,3300.0,35000.0,10606.1,E,E,E,Amerika,Sedang
+Brazil,1976,4300.0,45000.0,10465.1,E,E,E,Amerika,Sedang
+Brazil,1977,5700.0,60000.0,10526.3,E,E,E,Amerika,Sedang
+Brazil,1978,7100.0,75000.0,10563.4,E,E,E,Amerika,Sedang
+Brazil,1979,7600.0,80000.0,10526.3,E,E,E,Amerika,Sedang
+Brazil,1980,5700.0,60000.0,10526.3,E,E,E,Amerika,Sedang
+Brazil,1981,6600.0,70000.0,10606.1,E,E,E,Amerika,Sedang
+Brazil,1982,7600.0,80000.0,10526.3,E,E,E,Amerika,Sedang
+Brazil,1983,8600.0,90000.0,10465.1,E,E,E,Amerika,Sedang
+Brazil,1984,11000.0,115000.0,10454.5,E,E,E,Amerika,Sedang
+Brazil,1985,13500.0,145000.0,10740.7,E,E,E,Amerika,Sedang
+Brazil,1986,14500.0,155000.0,10689.7,E,E,E,Amerika,Sedang
+Brazil,1987,18000.0,195000.0,10833.3,E,E,E,Amerika,Sedang
+Brazil,1988,21000.0,230000.0,10952.4,E,E,E,Amerika,Sedang
+Brazil,1989,25000.0,268000.0,10720.0,E,E,E,Amerika,Sedang
+Brazil,1990,33000.0,328000.0,9939.4,E,E,E,Amerika,Sedang
+Brazil,1991,69316.0,525968.0,7588.0,A,A,A,Amerika,Rendah
+Brazil,1992,80932.0,652541.0,8062.8,A,A,A,Amerika,Rendah
+Brazil,1993,69714.0,656834.0,9421.8,A,A,A,Amerika,Sedang
+Brazil,1994,67388.0,661609.0,9817.9,A,A,A,Amerika,Sedang
+Brazil,1995,68003.0,680541.0,10007.5,A,A,A,Amerika,Sedang
+Brazil,1996,72929.0,740262.0,10150.4,A,A,A,Amerika,Sedang
+Brazil,1997,80345.0,790038.0,9833.1,A,A,A,Amerika,Sedang
+Brazil,1998,79021.0,752526.0,9523.1,A,A,A,Amerika,Sedang
+Brazil,1999,77773.0,663611.0,8532.7,A,A,A,Amerika,Rendah
+Brazil,2000,81881.0,678727.0,8289.2,A,A,A,Amerika,Rendah
+Brazil,2001,84636.0,772097.0,9122.6,A,A,A,Amerika,Rendah
+Brazil,2002,78363.0,717893.0,9161.1,A,A,A,Amerika,Rendah
+Brazil,2003,85889.0,896295.0,10435.5,A,A,A,Amerika,Sedang
+Brazil,2004,87542.0,909285.0,10386.8,A,A,A,Amerika,Sedang
+Brazil,2005,87925.0,903500.0,10275.8,A,A,A,Amerika,Sedang
+Brazil,2006,96509.0,1207276.0,12509.5,A,A,A,Amerika,Tinggi
+Brazil,2007,102042.0,1073727.0,10522.4,A,A,A,Amerika,Sedang
+Brazil,2008,103158.0,1091104.0,10577.0,A,A,A,Amerika,Sedang
+Brazil,2009,103904.0,1122399.0,10802.3,A,A,A,Amerika,Sedang
+Brazil,2010,106420.0,1292713.0,12147.3,A,A,A,Amerika,Sedang
+Brazil,2011,109080.0,1301192.0,11928.8,A,A,A,Amerika,Sedang
+Brazil,2012,113135.0,1240992.0,10969.1,A,A,A,Amerika,Sedang
+Brazil,2013,108635.0,1246835.0,11477.3,A,A,A,Amerika,Sedang
+Brazil,2014,126559.0,1393873.0,11013.6,A,A,A,Amerika,Sedang
+Brazil,2015,140082.0,1585088.0,11315.4,A,A,A,Amerika,Sedang
+Brazil,2016,135546.0,1621017.0,11959.2,A,A,A,Amerika,Sedang
+Brazil,2017,115133.0,1687371.0,14655.8,A,A,A,Amerika,Tinggi
+Brazil,2018,161558.0,2249770.0,13925.5,A,A,A,Amerika,Tinggi
+Brazil,2019,177475.0,2583293.0,14555.8,A,A,A,Amerika,Tinggi
+Brazil,2020,201702.0,2867986.0,14218.9,A,A,A,Amerika,Tinggi
+Brazil,2021,197165.0,2887696.0,14646.1,A,A,A,Amerika,Tinggi
+Brazil,2022,200624.0,2951584.0,14712.0,A,A,A,Amerika,Tinggi
+Brazil,2023,201222.0,2898435.0,14404.2,A,A,A,Amerika,Tinggi
+Brazil,2024,221828.0,3222018.0,14524.8,A,A,A,Amerika,Tinggi
+Burundi,1961,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1962,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1963,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1964,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1965,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1966,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1967,800.0,6000.0,7500.0,E,E,E,Afrika,Rendah
+Burundi,1968,900.0,8000.0,8888.9,E,E,E,Afrika,Rendah
+Burundi,1969,1100.0,10000.0,9090.9,E,E,E,Afrika,Rendah
+Burundi,1970,1200.0,11600.0,9666.7,E,A,E,Afrika,Sedang
+Burundi,1971,1200.0,11900.0,9916.7,E,A,E,Afrika,Sedang
+Burundi,1972,1100.0,10700.0,9727.3,E,A,E,Afrika,Sedang
+Burundi,1973,1300.0,12100.0,9307.7,E,A,E,Afrika,Rendah
+Burundi,1974,1000.0,9700.0,9700.0,E,A,E,Afrika,Sedang
+Burundi,1975,1200.0,11600.0,9666.7,E,A,E,Afrika,Sedang
+Burundi,1976,1200.0,11600.0,9666.7,E,A,E,Afrika,Sedang
+Burundi,1977,1200.0,11500.0,9583.3,E,A,E,Afrika,Sedang
+Burundi,1978,1600.0,16000.0,10000.0,E,A,E,Afrika,Sedang
+Burundi,1979,1200.0,11900.0,9916.7,E,A,E,Afrika,Sedang
+Burundi,1980,1200.0,12000.0,10000.0,E,A,E,Afrika,Sedang
+Burundi,1981,1200.0,12000.0,10000.0,E,A,E,Afrika,Sedang
+Burundi,1982,1200.0,12000.0,10000.0,E,A,E,Afrika,Sedang
+Burundi,1983,1200.0,12000.0,10000.0,E,A,E,Afrika,Sedang
+Burundi,1984,1200.0,12000.0,10000.0,E,A,E,Afrika,Sedang
+Burundi,1985,1250.0,13000.0,10400.0,E,A,E,Afrika,Sedang
+Burundi,1986,1250.0,13000.0,10400.0,E,A,E,Afrika,Sedang
+Burundi,1987,1250.0,13300.0,10640.0,E,A,E,Afrika,Sedang
+Burundi,1988,1250.0,13600.0,10880.0,E,A,E,Afrika,Sedang
+Burundi,1989,1250.0,10300.0,8240.0,E,A,E,Afrika,Rendah
+Burundi,1990,1250.0,14200.0,11360.0,E,A,E,Afrika,Sedang
+Burundi,1991,1250.0,14500.0,11600.0,E,A,E,Afrika,Sedang
+Burundi,1992,1250.0,14900.0,11920.0,E,A,E,Afrika,Sedang
+Burundi,1993,1250.0,14500.0,11600.0,E,A,E,Afrika,Sedang
+Burundi,1994,1250.0,13000.0,10400.0,E,E,E,Afrika,Sedang
+Burundi,1995,1250.0,14000.0,11200.0,E,E,E,Afrika,Sedang
+Burundi,1996,1250.0,14500.0,11600.0,E,E,E,Afrika,Sedang
+Burundi,1997,1250.0,15000.0,12000.0,E,E,E,Afrika,Sedang
+Burundi,1998,1250.0,14500.0,11600.0,E,E,E,Afrika,Sedang
+Burundi,1999,1250.0,14000.0,11200.0,E,E,E,Afrika,Sedang
+Burundi,2000,1200.0,13000.0,10833.3,E,E,E,Afrika,Sedang
+Burundi,2001,950.0,9500.0,10000.0,E,X,E,Afrika,Sedang
+Burundi,2002,1100.0,11000.0,10000.0,E,X,E,Afrika,Sedang
+Burundi,2003,1500.0,15000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2004,2000.0,20000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2005,3300.0,33000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2006,5500.0,55000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2007,8500.0,85000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2008,9500.0,95000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2009,9000.0,90000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2010,8400.0,84000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2011,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2012,7200.0,72000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2013,7900.0,79000.0,10000.0,E,E,E,Afrika,Sedang
+Burundi,2014,8636.0,85736.88,9928.0,I,I,E,Afrika,Sedang
+Burundi,2015,8741.0,86281.44,9871.2,I,I,E,Afrika,Sedang
+Burundi,2016,8752.0,85747.74,9797.0,I,I,E,Afrika,Sedang
+Burundi,2017,8791.0,85377.19,9711.9,I,I,E,Afrika,Sedang
+Burundi,2018,8817.0,85009.33,9641.7,I,I,E,Afrika,Sedang
+Burundi,2019,8840.0,84639.14,9574.5,I,I,E,Afrika,Sedang
+Burundi,2020,8857.0,84282.69,9515.4,I,I,E,Afrika,Sedang
+Burundi,2021,8838.0,88934.04,10062.6,E,I,E,Afrika,Sedang
+Burundi,2022,8845.0,88952.1,10056.5,E,I,E,Afrika,Sedang
+Burundi,2023,8847.0,87389.61,9878.0,E,E,E,Afrika,Sedang
+Burundi,2024,8843.0,88425.25,9999.0,E,E,E,Afrika,Sedang
+Cambodia,1991,13086.0,160000.0,12226.6,I,I,E,Asia,Sedang
+Cambodia,1992,13112.0,160000.0,12202.2,I,I,E,Asia,Sedang
+Cambodia,1993,13139.0,160000.0,12177.9,I,I,E,Asia,Sedang
+Cambodia,1994,13165.0,160000.0,12153.6,I,I,E,Asia,Sedang
+Cambodia,1995,13191.0,160000.0,12129.2,I,I,E,Asia,Sedang
+Cambodia,1996,13218.0,160000.0,12104.9,I,I,E,Asia,Sedang
+Cambodia,1997,13244.0,160000.0,12080.6,I,I,E,Asia,Sedang
+Cambodia,1998,13271.0,160000.0,12056.2,I,I,E,Asia,Sedang
+Cambodia,1999,13298.0,160000.0,12031.9,I,I,E,Asia,Sedang
+Cambodia,2000,13325.0,160000.0,12007.6,I,I,E,Asia,Sedang
+Cambodia,2001,13352.0,160000.0,11983.2,I,I,E,Asia,Sedang
+Cambodia,2002,13379.0,160000.0,11958.9,I,I,E,Asia,Sedang
+Cambodia,2003,13406.0,160000.0,11934.6,I,I,E,Asia,Sedang
+Cambodia,2004,13463.0,160000.0,11884.7,I,I,E,Asia,Sedang
+Cambodia,2005,13549.0,160000.0,11809.1,I,I,E,Asia,Sedang
+Cambodia,2006,13636.0,160000.0,11733.6,I,I,E,Asia,Sedang
+Cambodia,2007,13724.0,160000.0,11658.1,I,I,E,Asia,Sedang
+Cambodia,2008,13814.0,160000.0,11582.6,I,I,E,Asia,Sedang
+Cambodia,2009,13904.0,160000.0,11507.1,I,I,E,Asia,Sedang
+Cambodia,2010,13996.0,160000.0,11431.6,I,I,E,Asia,Sedang
+Cambodia,2011,14089.0,160000.0,11356.0,I,I,E,Asia,Sedang
+Cambodia,2012,14115.0,160000.0,11335.8,I,I,E,Asia,Sedang
+Cambodia,2013,14224.0,160000.0,11248.4,I,I,E,Asia,Sedang
+Cambodia,2014,14300.0,160000.0,11188.8,A,E,E,Asia,Sedang
+Cambodia,2015,17342.0,192794.92,11117.3,I,I,E,Asia,Sedang
+Cambodia,2016,21835.0,241107.81,11042.2,I,I,E,Asia,Sedang
+Cambodia,2017,28035.0,307524.65,10969.2,I,I,E,Asia,Sedang
+Cambodia,2018,34790.0,378888.59,10890.7,I,I,E,Asia,Sedang
+Cambodia,2019,41156.0,445000.0,10812.6,I,E,E,Asia,Sedang
+Cambodia,2020,46545.0,500000.0,10742.3,I,E,E,Asia,Sedang
+Cambodia,2021,51690.0,552981.25,10698.0,I,I,E,Asia,Sedang
+Cambodia,2022,52345.0,556281.92,10627.2,I,I,E,Asia,Sedang
+Cambodia,2023,57374.0,605793.33,10558.6,I,I,E,Asia,Sedang
+Cambodia,2024,41647.0,436878.9,10490.1,E,E,E,Asia,Sedang
+Cameroon,1961,30000.0,413000.0,13766.7,E,E,E,Afrika,Tinggi
+Cameroon,1962,28000.0,398000.0,14214.3,E,E,E,Afrika,Tinggi
+Cameroon,1963,35000.0,536000.0,15314.3,E,E,E,Afrika,Tinggi
+Cameroon,1964,37000.0,584000.0,15783.8,E,E,E,Afrika,Tinggi
+Cameroon,1965,45000.0,675000.0,15000.0,E,E,E,Afrika,Tinggi
+Cameroon,1966,33000.0,515000.0,15606.1,E,E,E,Afrika,Tinggi
+Cameroon,1967,45000.0,694000.0,15422.2,E,E,E,Afrika,Tinggi
+Cameroon,1968,47000.0,713000.0,15170.2,E,E,E,Afrika,Tinggi
+Cameroon,1969,43000.0,643000.0,14953.5,E,E,E,Afrika,Tinggi
+Cameroon,1970,37000.0,558000.0,15081.1,E,E,E,Afrika,Tinggi
+Cameroon,1971,34000.0,510000.0,15000.0,E,E,E,Afrika,Tinggi
+Cameroon,1972,35000.0,532000.0,15200.0,E,E,E,Afrika,Tinggi
+Cameroon,1973,36000.0,553000.0,15361.1,E,E,E,Afrika,Tinggi
+Cameroon,1974,37000.0,574000.0,15513.5,E,E,E,Afrika,Tinggi
+Cameroon,1975,42000.0,630000.0,15000.0,E,E,E,Afrika,Tinggi
+Cameroon,1976,33000.0,500000.0,15151.5,E,E,E,Afrika,Tinggi
+Cameroon,1977,33000.0,500000.0,15151.5,E,E,E,Afrika,Tinggi
+Cameroon,1978,36000.0,560000.0,15555.6,E,E,E,Afrika,Tinggi
+Cameroon,1979,38000.0,580000.0,15263.2,E,E,E,Afrika,Tinggi
+Cameroon,1980,43000.0,658000.0,15302.3,E,E,E,Afrika,Tinggi
+Cameroon,1981,35000.0,540000.0,15428.6,E,E,E,Afrika,Tinggi
+Cameroon,1982,40000.0,610000.0,15250.0,E,E,E,Afrika,Tinggi
+Cameroon,1983,33000.0,500000.0,15151.5,E,E,E,Afrika,Tinggi
+Cameroon,1984,45000.0,660000.0,14666.7,E,E,E,Afrika,Tinggi
+Cameroon,1985,45000.0,700000.0,15555.6,E,E,E,Afrika,Tinggi
+Cameroon,1986,45000.0,730000.0,16222.2,E,E,E,Afrika,Tinggi
+Cameroon,1987,45000.0,720000.0,16000.0,E,E,E,Afrika,Tinggi
+Cameroon,1988,45000.0,723000.0,16066.7,E,E,E,Afrika,Tinggi
+Cameroon,1989,55000.0,1060000.0,19272.7,E,E,E,Afrika,Tinggi
+Cameroon,1990,55000.0,1050000.0,19090.9,E,E,E,Afrika,Tinggi
+Cameroon,1991,52000.0,930000.0,17884.6,E,E,E,Afrika,Tinggi
+Cameroon,1992,52500.0,930000.0,17714.3,X,E,E,Afrika,Tinggi
+Cameroon,1993,48000.0,950000.0,19791.7,X,E,E,Afrika,Tinggi
+Cameroon,1994,49000.0,950000.0,19387.8,X,E,E,Afrika,Tinggi
+Cameroon,1995,50000.0,1000000.0,20000.0,X,E,E,Afrika,Tinggi
+Cameroon,1996,51000.0,1000000.0,19607.8,X,E,E,Afrika,Tinggi
+Cameroon,1997,52000.0,1050000.0,20192.3,X,E,E,Afrika,Tinggi
+Cameroon,1998,52000.0,1050000.0,20192.3,X,E,E,Afrika,Tinggi
+Cameroon,1999,55000.0,1100000.0,20000.0,E,E,E,Afrika,Tinggi
+Cameroon,2000,56075.0,1100000.0,19616.6,A,E,E,Afrika,Tinggi
+Cameroon,2001,55000.0,1150000.0,20909.1,X,E,E,Afrika,Tinggi
+Cameroon,2002,56000.0,1150000.0,20535.7,X,E,E,Afrika,Tinggi
+Cameroon,2003,57000.0,1200000.0,21052.6,X,E,E,Afrika,Tinggi
+Cameroon,2004,57000.0,1200000.0,21052.6,X,E,E,Afrika,Tinggi
+Cameroon,2005,70000.0,1450000.0,20714.3,X,E,E,Afrika,Tinggi
+Cameroon,2006,72000.0,1500000.0,20833.3,X,E,E,Afrika,Tinggi
+Cameroon,2007,72857.0,1550000.0,21274.6,A,E,E,Afrika,Tinggi
+Cameroon,2008,78202.0,1555000.0,19884.4,A,E,E,Afrika,Tinggi
+Cameroon,2009,102109.0,1600000.0,15669.5,A,E,E,Afrika,Tinggi
+Cameroon,2010,112430.0,2200000.0,19567.7,A,E,E,Afrika,Tinggi
+Cameroon,2011,121770.0,2000000.0,16424.4,A,E,E,Afrika,Tinggi
+Cameroon,2012,128000.0,2000000.0,15625.0,X,E,E,Afrika,Tinggi
+Cameroon,2013,135000.0,2000000.0,14814.8,X,E,E,Afrika,Tinggi
+Cameroon,2014,136356.0,2100000.0,15400.9,I,E,E,Afrika,Tinggi
+Cameroon,2015,145919.0,2100000.0,14391.5,I,E,E,Afrika,Tinggi
+Cameroon,2016,170761.0,2300000.0,13469.1,I,E,E,Afrika,Tinggi
+Cameroon,2017,183103.0,2400000.0,13107.4,I,E,E,Afrika,Tinggi
+Cameroon,2018,197561.0,2500000.0,12654.3,I,E,E,Afrika,Tinggi
+Cameroon,2019,197150.0,2400000.0,12173.5,I,E,E,Afrika,Sedang
+Cameroon,2020,260102.0,3000000.0,11533.9,I,E,E,Afrika,Sedang
+Cameroon,2021,265980.0,2872148.52,10798.4,I,I,E,Afrika,Sedang
+Cameroon,2022,215058.0,2829984.34,13159.2,E,I,E,Afrika,Tinggi
+Cameroon,2023,218160.0,2870801.53,13159.2,E,I,E,Afrika,Tinggi
+Cameroon,2024,223979.0,2947379.72,13159.2,E,I,E,Afrika,Tinggi
+Central African Republic,1961,2800.0,25000.0,8928.6,E,E,E,Afrika,Rendah
+Central African Republic,1962,2800.0,25000.0,8928.6,E,E,E,Afrika,Rendah
+Central African Republic,1963,2800.0,25000.0,8928.6,E,E,E,Afrika,Rendah
+Central African Republic,1964,2800.0,25000.0,8928.6,E,E,E,Afrika,Rendah
+Central African Republic,1965,2800.0,25000.0,8928.6,E,E,E,Afrika,Rendah
+Central African Republic,1966,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1967,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1968,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1969,6500.0,60000.0,9230.8,E,E,E,Afrika,Rendah
+Central African Republic,1970,6500.0,60000.0,9230.8,E,E,E,Afrika,Rendah
+Central African Republic,1971,6500.0,60000.0,9230.8,E,E,E,Afrika,Rendah
+Central African Republic,1972,8500.0,80000.0,9411.8,E,E,E,Afrika,Sedang
+Central African Republic,1973,8500.0,80000.0,9411.8,E,E,E,Afrika,Sedang
+Central African Republic,1974,8500.0,80000.0,9411.8,E,E,E,Afrika,Sedang
+Central African Republic,1975,11000.0,100000.0,9090.9,E,E,E,Afrika,Rendah
+Central African Republic,1976,11000.0,100000.0,9090.9,E,E,E,Afrika,Rendah
+Central African Republic,1977,9200.0,90000.0,9782.6,E,E,E,Afrika,Sedang
+Central African Republic,1978,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1979,8000.0,70000.0,8750.0,E,E,E,Afrika,Rendah
+Central African Republic,1980,8000.0,70000.0,8750.0,E,E,E,Afrika,Rendah
+Central African Republic,1981,8000.0,70000.0,8750.0,E,E,E,Afrika,Rendah
+Central African Republic,1982,8000.0,70000.0,8750.0,E,E,E,Afrika,Rendah
+Central African Republic,1983,8000.0,75000.0,9375.0,E,E,E,Afrika,Sedang
+Central African Republic,1984,8000.0,75000.0,9375.0,E,E,E,Afrika,Sedang
+Central African Republic,1985,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1986,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1987,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1988,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1989,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1990,8000.0,80000.0,10000.0,E,E,E,Afrika,Sedang
+Central African Republic,1991,8000.0,70000.0,8750.0,E,E,E,Afrika,Rendah
+Central African Republic,1992,7000.0,60000.0,8571.4,E,E,E,Afrika,Rendah
+Central African Republic,1993,5700.0,50000.0,8771.9,E,E,E,Afrika,Rendah
+Central African Republic,1994,5700.0,50000.0,8771.9,E,E,E,Afrika,Rendah
+Central African Republic,1995,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1996,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1997,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1998,4500.0,40000.0,8888.9,E,E,E,Afrika,Rendah
+Central African Republic,1999,4500.0,35000.0,7777.8,E,E,E,Afrika,Rendah
+Central African Republic,2000,4000.0,30000.0,7500.0,E,E,E,Afrika,Rendah
+Central African Republic,2001,4000.0,30000.0,7500.0,E,E,E,Afrika,Rendah
+Central African Republic,2002,4000.0,30000.0,7500.0,E,E,E,Afrika,Rendah
+Central African Republic,2003,3700.0,28000.0,7567.6,E,E,E,Afrika,Rendah
+Central African Republic,2004,3700.0,28000.0,7567.6,E,E,E,Afrika,Rendah
+Central African Republic,2005,3500.0,26250.0,7500.0,E,E,E,Afrika,Rendah
+Central African Republic,2006,3000.0,22500.0,7500.0,E,E,E,Afrika,Rendah
+Central African Republic,2007,2500.0,18750.0,7500.0,E,E,E,Afrika,Rendah
+Central African Republic,2008,1900.0,14414.0,7586.3,E,A,E,Afrika,Rendah
+Central African Republic,2009,1220.0,9200.0,7541.0,E,A,E,Afrika,Rendah
+Central African Republic,2010,625.0,4721.0,7553.6,E,A,E,Afrika,Rendah
+Central African Republic,2011,630.0,5000.0,7936.5,E,E,E,Afrika,Rendah
+Central African Republic,2012,630.0,5500.0,8730.2,E,E,E,Afrika,Rendah
+Central African Republic,2013,650.0,5800.0,8923.1,E,E,E,Afrika,Rendah
+Central African Republic,2014,649.0,5819.52,8969.6,I,I,E,Afrika,Rendah
+Central African Republic,2015,650.0,5900.0,9076.9,E,E,E,Afrika,Rendah
+Central African Republic,2016,660.0,6000.0,9090.9,E,E,E,Afrika,Rendah
+Central African Republic,2017,650.0,5800.0,8923.1,E,E,E,Afrika,Rendah
+Central African Republic,2018,625.0,5900.0,9445.6,I,E,E,Afrika,Sedang
+Central African Republic,2019,645.0,5785.2,8971.0,E,I,E,Afrika,Rendah
+Central African Republic,2020,647.0,5619.52,8687.3,I,I,E,Afrika,Rendah
+Central African Republic,2021,639.0,5768.24,9029.9,E,E,E,Afrika,Rendah
+Central African Republic,2022,655.0,5716.9,8722.7,I,I,E,Afrika,Rendah
+Central African Republic,2023,647.0,5926.31,9159.4,E,I,E,Afrika,Rendah
+Central African Republic,2024,647.0,6135.72,9482.3,E,I,E,Afrika,Sedang
+China,1985,55000.0,720000.0,13090.9,E,E,E,Asia,Tinggi
+China,1986,53000.0,720000.0,13584.9,E,E,E,Asia,Tinggi
+China,1987,50500.0,670000.0,13267.3,E,E,E,Asia,Tinggi
+China,1988,50500.0,640000.0,12673.3,E,E,E,Asia,Tinggi
+China,1989,47000.0,610000.0,12978.7,E,E,E,Asia,Tinggi
+China,1990,43000.0,530000.0,12325.6,E,E,E,Asia,Sedang
+China,1991,41000.0,560000.0,13658.5,E,E,E,Asia,Tinggi
+China,1992,41000.0,575000.0,14024.4,E,E,E,Asia,Tinggi
+China,1993,41000.0,600000.0,14634.1,E,E,E,Asia,Tinggi
+China,1994,41000.0,600000.0,14634.1,E,E,E,Asia,Tinggi
+China,1995,41000.0,600000.0,14634.1,E,E,E,Asia,Tinggi
+China,1996,42000.0,608000.0,14476.2,E,E,E,Asia,Tinggi
+China,1997,42000.0,615000.0,14642.9,E,E,E,Asia,Tinggi
+China,1998,43000.0,622000.0,14465.1,E,E,E,Asia,Tinggi
+China,1999,43000.0,630000.0,14651.2,E,E,E,Asia,Tinggi
+China,2000,45000.0,640000.0,14222.2,E,E,E,Asia,Tinggi
+China,2001,47000.0,650000.0,13829.8,E,E,E,Asia,Tinggi
+China,2002,47000.0,660000.0,14042.6,E,E,E,Asia,Tinggi
+China,2003,47000.0,670000.0,14255.3,E,E,E,Asia,Tinggi
+China,2004,47000.0,675000.0,14361.7,E,E,E,Asia,Tinggi
+China,2005,47000.0,675000.0,14361.7,E,E,E,Asia,Tinggi
+China,2006,45000.0,650000.0,14444.4,E,E,E,Asia,Tinggi
+China,2007,48000.0,665000.0,13854.2,E,E,E,Asia,Tinggi
+China,2008,48000.0,668000.0,13916.7,E,E,E,Asia,Tinggi
+China,2009,50000.0,670000.0,13400.0,E,E,E,Asia,Tinggi
+China,2010,47000.0,660000.0,14042.6,E,E,E,Asia,Tinggi
+China,2011,48000.0,650000.0,13541.7,E,E,E,Asia,Tinggi
+China,2012,49000.0,660000.0,13469.4,E,E,E,Asia,Tinggi
+China,2013,50000.0,670000.0,13400.0,E,E,E,Asia,Tinggi
+China,2014,50352.0,675887.72,13423.3,I,I,E,Asia,Tinggi
+China,2015,49576.0,666329.26,13440.5,I,I,E,Asia,Tinggi
+China,2016,49416.0,665109.6,13459.5,I,I,E,Asia,Tinggi
+China,2017,49407.0,665381.46,13467.4,I,I,E,Asia,Tinggi
+China,2018,50057.0,667282.98,13330.5,I,I,E,Asia,Tinggi
+China,2019,50413.0,668724.78,13264.9,I,I,E,Asia,Tinggi
+China,2020,50571.0,669458.9,13237.9,I,I,E,Asia,Tinggi
+China,2021,50383.0,667578.13,13250.0,I,I,E,Asia,Tinggi
+China,2022,50437.0,666783.43,13220.2,I,I,E,Asia,Tinggi
+China,2023,50554.0,666997.61,13193.7,I,I,E,Asia,Tinggi
+China,2024,50672.0,667211.78,13167.2,I,I,E,Asia,Tinggi
+Colombia,1961,800.0,12000.0,15000.0,E,E,E,Amerika,Tinggi
+Colombia,1962,1100.0,17000.0,15454.5,E,E,E,Amerika,Tinggi
+Colombia,1963,1250.0,19000.0,15200.0,E,E,E,Amerika,Tinggi
+Colombia,1964,1350.0,21000.0,15555.6,E,E,E,Amerika,Tinggi
+Colombia,1965,1500.0,23000.0,15333.3,E,E,E,Amerika,Tinggi
+Colombia,1966,1650.0,25000.0,15151.5,E,E,E,Amerika,Tinggi
+Colombia,1967,5600.0,85000.0,15178.6,E,E,E,Amerika,Tinggi
+Colombia,1968,10000.0,146000.0,14600.0,E,E,E,Amerika,Tinggi
+Colombia,1969,10000.0,150000.0,15000.0,E,E,E,Amerika,Tinggi
+Colombia,1970,11500.0,175000.0,15217.4,E,E,E,Amerika,Tinggi
+Colombia,1971,13800.0,200000.0,14492.8,A,E,E,Amerika,Tinggi
+Colombia,1972,15000.0,230000.0,15333.3,A,X,E,Amerika,Tinggi
+Colombia,1973,16500.0,244400.0,14812.1,A,X,E,Amerika,Tinggi
+Colombia,1974,18200.0,282200.0,15505.5,A,X,E,Amerika,Tinggi
+Colombia,1975,15700.0,258000.0,16433.1,A,X,E,Amerika,Tinggi
+Colombia,1976,16000.0,244800.0,15300.0,A,X,E,Amerika,Tinggi
+Colombia,1977,17400.0,263700.0,15155.2,A,X,E,Amerika,Tinggi
+Colombia,1978,19200.0,302200.0,15739.6,A,X,E,Amerika,Tinggi
+Colombia,1979,22600.0,359000.0,15885.0,A,X,E,Amerika,Tinggi
+Colombia,1980,25400.0,381000.0,15000.0,X,X,X,Amerika,Tinggi
+Colombia,1981,27700.0,415000.0,14981.9,X,X,X,Amerika,Tinggi
+Colombia,1982,31600.0,479400.0,15170.9,A,X,E,Amerika,Tinggi
+Colombia,1983,35400.0,580400.0,16395.5,A,X,E,Amerika,Tinggi
+Colombia,1984,38746.0,644600.0,16636.6,A,X,E,Amerika,Tinggi
+Colombia,1985,43840.0,734400.0,16751.8,A,X,E,Amerika,Tinggi
+Colombia,1986,48790.0,750000.0,15372.0,A,X,E,Amerika,Tinggi
+Colombia,1987,51560.0,859000.0,16660.2,A,X,E,Amerika,Tinggi
+Colombia,1988,62870.0,1222000.0,19436.9,A,X,E,Amerika,Tinggi
+Colombia,1989,76135.0,1244444.0,16345.2,A,A,A,Amerika,Tinggi
+Colombia,1990,89671.0,1399784.0,15610.2,A,A,A,Amerika,Tinggi
+Colombia,1991,97604.0,1615866.0,16555.3,A,A,A,Amerika,Tinggi
+Colombia,1992,108510.0,1691644.0,15589.8,A,A,A,Amerika,Tinggi
+Colombia,1993,113395.0,1750000.0,15432.8,A,E,E,Amerika,Tinggi
+Colombia,1994,108040.0,1681700.0,15565.5,A,A,A,Amerika,Tinggi
+Colombia,1995,113367.0,1842900.0,16256.1,A,A,A,Amerika,Tinggi
+Colombia,1996,117853.0,1914300.0,16243.1,A,A,A,Amerika,Tinggi
+Colombia,1997,120192.0,2042900.0,16997.0,A,A,A,Amerika,Tinggi
+Colombia,1998,123130.0,2057200.0,16707.5,A,A,A,Amerika,Tinggi
+Colombia,1999,128423.0,2400000.0,18688.2,A,X,E,Amerika,Tinggi
+Colombia,2000,134772.0,2470000.0,18327.2,A,X,E,Amerika,Tinggi
+Colombia,2001,138457.0,2600000.0,18778.4,A,E,E,Amerika,Tinggi
+Colombia,2002,145026.0,2600000.0,17927.8,A,E,E,Amerika,Tinggi
+Colombia,2003,150399.0,2579459.0,17150.8,A,A,A,Amerika,Tinggi
+Colombia,2004,157328.0,3106500.0,19745.4,A,A,A,Amerika,Tinggi
+Colombia,2005,169564.0,3272500.0,19299.5,A,A,A,Amerika,Tinggi
+Colombia,2006,165000.0,3200000.0,19393.9,E,E,E,Amerika,Tinggi
+Colombia,2007,165000.0,3200000.0,19393.9,E,E,E,Amerika,Tinggi
+Colombia,2008,165000.0,3200000.0,19393.9,E,E,E,Amerika,Tinggi
+Colombia,2009,165000.0,3200000.0,19393.9,E,E,E,Amerika,Tinggi
+Colombia,2010,203415.0,3994523.34,19637.3,I,I,E,Amerika,Tinggi
+Colombia,2011,231172.0,4613805.0,19958.3,I,A,E,Amerika,Tinggi
+Colombia,2012,235014.0,4670860.0,19874.8,I,A,E,Amerika,Tinggi
+Colombia,2013,252742.0,5053170.02,19993.4,I,A,E,Amerika,Tinggi
+Colombia,2014,283900.0,5531894.53,19485.4,I,A,E,Amerika,Tinggi
+Colombia,2015,333145.0,6249380.48,18758.8,I,A,E,Amerika,Tinggi
+Colombia,2016,310647.0,5612266.78,18066.4,I,A,E,Amerika,Tinggi
+Colombia,2017,455149.0,7914444.0,17388.7,A,A,A,Amerika,Tinggi
+Colombia,2018,487214.0,8267513.0,16969.0,A,A,A,Amerika,Tinggi
+Colombia,2019,504117.0,8390314.0,16643.6,A,A,A,Amerika,Tinggi
+Colombia,2020,478045.0,7172978.0,15004.8,A,A,A,Amerika,Tinggi
+Colombia,2021,482649.0,7886314.0,16339.6,A,A,A,Amerika,Tinggi
+Colombia,2022,487076.0,8022886.52,16471.5,A,A,A,Amerika,Tinggi
+Colombia,2023,502624.0,8316826.3,16546.8,A,A,A,Amerika,Tinggi
+Colombia,2024,511583.0,7824755.58,15295.2,A,A,A,Amerika,Tinggi
+Congo,1961,10000.0,111000.0,11100.0,E,E,E,Afrika,Sedang
+Congo,1962,10000.0,115000.0,11500.0,E,E,E,Afrika,Sedang
+Congo,1963,12000.0,143000.0,11916.7,E,E,E,Afrika,Sedang
+Congo,1964,9000.0,112000.0,12444.4,E,E,E,Afrika,Tinggi
+Congo,1965,6500.0,80000.0,12307.7,E,E,E,Afrika,Sedang
+Congo,1966,5000.0,61000.0,12200.0,E,E,E,Afrika,Sedang
+Congo,1967,5000.0,67000.0,13400.0,E,E,E,Afrika,Tinggi
+Congo,1968,5000.0,76000.0,15200.0,E,E,E,Afrika,Tinggi
+Congo,1969,5500.0,78000.0,14181.8,E,E,E,Afrika,Tinggi
+Congo,1970,5500.0,78000.0,14181.8,E,E,E,Afrika,Tinggi
+Congo,1971,5500.0,78000.0,14181.8,E,E,E,Afrika,Tinggi
+Congo,1972,5500.0,78000.0,14181.8,E,E,E,Afrika,Tinggi
+Congo,1973,5883.0,78000.0,13258.5,A,E,E,Afrika,Tinggi
+Congo,1974,6000.0,78000.0,13000.0,E,E,E,Afrika,Tinggi
+Congo,1975,6000.0,78000.0,13000.0,E,E,E,Afrika,Tinggi
+Congo,1976,6000.0,78000.0,13000.0,E,E,E,Afrika,Tinggi
+Congo,1977,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1978,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1979,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1980,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1981,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1982,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1983,7000.0,85000.0,12142.9,E,E,E,Afrika,Sedang
+Congo,1984,7000.0,85000.0,12142.9,E,E,E,Afrika,Sedang
+Congo,1985,7000.0,85000.0,12142.9,E,E,E,Afrika,Sedang
+Congo,1986,7000.0,87000.0,12428.6,E,E,E,Afrika,Sedang
+Congo,1987,7000.0,87000.0,12428.6,E,E,E,Afrika,Sedang
+Congo,1988,7000.0,88000.0,12571.4,E,E,E,Afrika,Tinggi
+Congo,1989,7000.0,88000.0,12571.4,E,E,E,Afrika,Tinggi
+Congo,1990,7000.0,88000.0,12571.4,E,E,E,Afrika,Tinggi
+Congo,1991,7000.0,85000.0,12142.9,E,E,E,Afrika,Sedang
+Congo,1992,7000.0,81000.0,11571.4,E,E,E,Afrika,Sedang
+Congo,1993,7000.0,83000.0,11857.1,E,E,E,Afrika,Sedang
+Congo,1994,7000.0,85000.0,12142.9,E,E,E,Afrika,Sedang
+Congo,1995,7000.0,87000.0,12428.6,E,E,E,Afrika,Sedang
+Congo,1996,7200.0,90000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,1997,7000.0,85000.0,12142.9,E,E,E,Afrika,Sedang
+Congo,1998,7100.0,87000.0,12253.5,E,E,E,Afrika,Sedang
+Congo,1999,7200.0,90000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2000,7200.0,90000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2001,7200.0,90000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2002,7200.0,90000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2003,7200.0,90000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2004,8000.0,100000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2005,8400.0,105000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2006,10800.0,135000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2007,11100.0,139000.0,12522.5,E,E,E,Afrika,Tinggi
+Congo,2008,11150.0,139500.0,12511.2,E,E,E,Afrika,Tinggi
+Congo,2009,11200.0,140000.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2010,11300.0,141250.0,12500.0,E,E,E,Afrika,Tinggi
+Congo,2011,11300.0,142000.0,12566.4,E,E,E,Afrika,Tinggi
+Congo,2012,11500.0,143500.0,12478.3,E,E,E,Afrika,Tinggi
+Congo,2013,11600.0,144000.0,12413.8,E,E,E,Afrika,Sedang
+Congo,2014,11599.0,144522.76,12460.4,I,I,E,Afrika,Tinggi
+Congo,2015,12013.0,149950.88,12482.3,I,I,E,Afrika,Tinggi
+Congo,2016,12106.0,151144.99,12484.8,I,I,E,Afrika,Tinggi
+Congo,2017,12084.0,150955.96,12492.3,I,I,E,Afrika,Tinggi
+Congo,2018,12056.0,150685.85,12499.2,I,I,E,Afrika,Tinggi
+Congo,2019,11996.0,150054.1,12509.2,I,I,E,Afrika,Tinggi
+Congo,2020,11953.0,149512.85,12508.9,I,I,E,Afrika,Tinggi
+Congo,2021,12343.0,154258.06,12497.1,I,I,E,Afrika,Tinggi
+Congo,2022,12322.0,153701.7,12474.0,I,I,E,Afrika,Tinggi
+Congo,2023,12380.0,154392.79,12471.4,I,I,E,Afrika,Tinggi
+Congo,2024,12438.0,155083.88,12468.8,I,I,E,Afrika,Tinggi
+Costa Rica,1961,1500.0,21500.0,14333.3,E,E,E,Amerika,Tinggi
+Costa Rica,1962,1900.0,26500.0,13947.4,E,E,E,Amerika,Tinggi
+Costa Rica,1963,3250.0,46000.0,14153.8,E,E,E,Amerika,Tinggi
+Costa Rica,1964,3250.0,44500.0,13692.3,E,E,E,Amerika,Tinggi
+Costa Rica,1965,3250.0,46000.0,14153.8,E,E,E,Amerika,Tinggi
+Costa Rica,1966,3220.0,45500.0,14130.4,E,E,E,Amerika,Tinggi
+Costa Rica,1967,3350.0,47500.0,14179.1,E,E,E,Amerika,Tinggi
+Costa Rica,1968,3600.0,51000.0,14166.7,E,E,E,Amerika,Tinggi
+Costa Rica,1969,4240.0,60000.0,14150.9,E,E,E,Amerika,Tinggi
+Costa Rica,1970,4600.0,65000.0,14130.4,E,E,E,Amerika,Tinggi
+Costa Rica,1971,5000.0,70000.0,14000.0,E,E,E,Amerika,Tinggi
+Costa Rica,1972,5000.0,70000.0,14000.0,E,E,E,Amerika,Tinggi
+Costa Rica,1973,7900.0,112000.0,14177.2,E,E,E,Amerika,Tinggi
+Costa Rica,1974,7900.0,110000.0,13924.1,E,E,E,Amerika,Tinggi
+Costa Rica,1975,7900.0,110000.0,13924.1,E,E,E,Amerika,Tinggi
+Costa Rica,1976,8100.0,115000.0,14197.5,E,E,E,Amerika,Tinggi
+Costa Rica,1977,8100.0,115000.0,14197.5,E,E,E,Amerika,Tinggi
+Costa Rica,1978,9800.0,148000.0,15102.0,E,E,E,Amerika,Tinggi
+Costa Rica,1979,11200.0,154000.0,13750.0,E,E,E,Amerika,Tinggi
+Costa Rica,1980,11000.0,156500.0,14227.3,E,E,E,Amerika,Tinggi
+Costa Rica,1981,12000.0,186500.0,15541.7,E,E,E,Amerika,Tinggi
+Costa Rica,1982,12300.0,199000.0,16178.9,E,E,E,Amerika,Tinggi
+Costa Rica,1983,14923.0,215000.0,14407.3,A,E,E,Amerika,Tinggi
+Costa Rica,1984,13831.0,224150.0,16206.3,A,A,A,Amerika,Tinggi
+Costa Rica,1985,13816.0,176047.0,12742.3,A,A,A,Amerika,Tinggi
+Costa Rica,1986,14290.0,225450.0,15776.8,A,A,A,Amerika,Tinggi
+Costa Rica,1987,16464.0,235796.0,14321.9,A,A,A,Amerika,Tinggi
+Costa Rica,1988,18657.0,303548.0,16269.9,A,A,A,Amerika,Tinggi
+Costa Rica,1989,20000.0,251637.0,12581.9,A,A,A,Amerika,Tinggi
+Costa Rica,1990,23183.0,332600.0,14346.7,A,A,A,Amerika,Tinggi
+Costa Rica,1991,23891.0,359389.0,15042.9,A,A,A,Amerika,Tinggi
+Costa Rica,1992,24600.0,356890.0,14507.7,A,A,A,Amerika,Tinggi
+Costa Rica,1993,26600.0,364000.0,13684.2,A,A,A,Amerika,Tinggi
+Costa Rica,1994,26652.0,474598.0,17807.2,A,A,A,Amerika,Tinggi
+Costa Rica,1995,28190.0,490000.0,17382.1,A,A,A,Amerika,Tinggi
+Costa Rica,1996,27239.0,422000.0,15492.5,A,A,A,Amerika,Tinggi
+Costa Rica,1997,26586.0,489000.0,18393.1,A,A,A,Amerika,Tinggi
+Costa Rica,1998,26455.0,444000.0,16783.2,A,A,A,Amerika,Tinggi
+Costa Rica,1999,37503.0,492000.0,13119.0,A,A,A,Amerika,Tinggi
+Costa Rica,2000,39790.0,609117.0,15308.3,A,A,A,Amerika,Tinggi
+Costa Rica,2001,39790.0,666084.0,16740.0,A,A,A,Amerika,Tinggi
+Costa Rica,2002,42480.0,571200.0,13446.3,A,A,A,Amerika,Tinggi
+Costa Rica,2003,43200.0,581000.0,13449.1,A,A,A,Amerika,Tinggi
+Costa Rica,2004,46600.0,670000.0,14377.7,A,A,A,Amerika,Tinggi
+Costa Rica,2005,50125.0,780000.0,15561.1,A,A,A,Amerika,Tinggi
+Costa Rica,2006,48406.0,872444.0,18023.5,A,A,A,Amerika,Tinggi
+Costa Rica,2007,48406.0,825000.0,17043.3,A,A,A,Amerika,Tinggi
+Costa Rica,2008,52600.0,863200.0,16410.6,A,A,A,Amerika,Tinggi
+Costa Rica,2009,55000.0,897750.0,16322.7,A,A,A,Amerika,Tinggi
+Costa Rica,2010,57000.0,985800.0,17294.7,A,A,A,Amerika,Tinggi
+Costa Rica,2011,60000.0,1050000.0,17500.0,A,A,A,Amerika,Tinggi
+Costa Rica,2012,63500.0,1111250.0,17500.0,A,A,A,Amerika,Tinggi
+Costa Rica,2013,74512.0,1303960.0,17500.0,A,A,A,Amerika,Tinggi
+Costa Rica,2014,77750.0,884406.0,11375.0,A,A,A,Amerika,Sedang
+Costa Rica,2015,69426.0,816000.0,11753.5,A,A,A,Amerika,Sedang
+Costa Rica,2016,72456.0,1089448.0,15036.0,A,A,A,Amerika,Tinggi
+Costa Rica,2017,76860.0,1095800.0,14257.1,A,A,A,Amerika,Tinggi
+Costa Rica,2018,76910.0,1087800.0,14143.8,A,A,A,Amerika,Tinggi
+Costa Rica,2019,76720.0,1081800.0,14100.6,A,A,A,Amerika,Tinggi
+Costa Rica,2020,67996.0,1138887.0,16749.3,A,A,A,Amerika,Tinggi
+Costa Rica,2021,75700.0,1161995.0,15350.0,A,A,A,Amerika,Tinggi
+Costa Rica,2022,75850.0,1227253.0,16180.0,A,A,A,Amerika,Tinggi
+Costa Rica,2023,75865.0,1219406.0,16073.4,A,A,A,Amerika,Tinggi
+Costa Rica,2024,74742.0,1225773.66,16400.0,A,A,A,Amerika,Tinggi
+Côte d'Ivoire,1961,45000.0,261627.0,5813.9,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1962,45000.0,302424.0,6720.5,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1963,45000.0,303580.0,6746.2,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1964,45000.0,327339.0,7274.2,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1965,45000.0,329300.0,7317.8,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1966,45000.0,318400.0,7075.6,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1967,45000.0,342225.0,7605.0,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1968,45000.0,351117.0,7802.6,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1969,45000.0,373532.0,8300.7,E,A,E,Afrika,Rendah
+Côte d'Ivoire,1970,45000.0,480445.0,10676.6,E,A,E,Afrika,Sedang
+Côte d'Ivoire,1971,50000.0,537973.0,10759.5,E,A,E,Afrika,Sedang
+Côte d'Ivoire,1972,50810.0,677251.0,13329.1,A,A,A,Afrika,Tinggi
+Côte d'Ivoire,1973,59855.0,684519.0,11436.3,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1974,66502.0,915233.0,13762.5,A,A,A,Afrika,Tinggi
+Côte d'Ivoire,1975,69287.0,963235.0,13902.1,A,A,A,Afrika,Tinggi
+Côte d'Ivoire,1976,71693.0,968570.0,13510.0,A,A,A,Afrika,Tinggi
+Côte d'Ivoire,1977,74057.0,854824.0,11542.8,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1978,77362.0,924407.0,11949.1,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1979,80023.0,849319.0,10613.4,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1980,88134.0,1083260.0,12291.1,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1981,91151.0,914833.0,10036.5,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1982,94626.0,991036.0,10473.2,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1983,90852.0,969403.0,10670.1,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1984,89601.0,956079.0,10670.4,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1985,90438.0,909667.0,10058.5,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1986,91033.0,1138703.0,12508.7,A,A,A,Afrika,Tinggi
+Côte d'Ivoire,1987,89372.0,1189304.0,13307.3,A,A,A,Afrika,Tinggi
+Côte d'Ivoire,1988,101885.0,1051066.0,10316.2,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1989,102623.0,1044213.0,10175.2,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1990,116202.0,1286430.0,11070.6,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1991,130000.0,1359131.0,10454.9,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1992,133965.0,1480940.0,11054.7,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1993,133693.0,1503020.0,11242.3,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1994,133706.0,1521701.0,11380.9,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1995,133641.0,1451360.0,10860.1,A,A,A,Afrika,Sedang
+Côte d'Ivoire,1996,133000.0,1642835.0,12352.1,E,A,E,Afrika,Sedang
+Côte d'Ivoire,1997,134000.0,1010800.0,7543.3,X,A,E,Afrika,Rendah
+Côte d'Ivoire,1998,146500.0,1228200.0,8383.6,A,A,A,Afrika,Rendah
+Côte d'Ivoire,1999,158282.0,1325400.0,8373.7,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2000,159000.0,1133606.0,7129.6,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2001,163565.0,993438.0,6073.7,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2002,176297.0,1160122.0,6580.5,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2003,171779.0,1029141.0,5991.1,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2004,203031.0,1311035.0,6457.3,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2005,197156.0,1231754.0,6247.6,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2006,219233.0,1328443.0,6059.5,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2007,203006.0,1359470.0,6696.7,A,A,A,Afrika,Rendah
+Côte d'Ivoire,2008,215000.0,1424043.0,6623.5,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2009,245000.0,1748754.0,7137.8,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2010,260000.0,1566711.0,6025.8,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2011,265000.0,1636000.0,6173.6,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2012,267000.0,1838540.0,6885.9,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2013,270000.0,1743775.0,6458.4,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2014,270000.0,1722766.07,6380.6,X,I,E,Afrika,Rendah
+Côte d'Ivoire,2015,274000.0,1800000.0,6569.3,X,A,E,Afrika,Rendah
+Côte d'Ivoire,2016,314294.0,2019000.0,6423.9,I,A,E,Afrika,Rendah
+Côte d'Ivoire,2017,354898.0,2227000.0,6275.0,I,A,E,Afrika,Rendah
+Côte d'Ivoire,2018,343111.0,2130842.0,6210.3,I,A,E,Afrika,Rendah
+Côte d'Ivoire,2019,387832.0,2486704.0,6411.8,I,A,E,Afrika,Rendah
+Côte d'Ivoire,2020,361918.0,2346698.0,6484.1,I,A,E,Afrika,Rendah
+Côte d'Ivoire,2021,400000.0,2762606.0,6906.5,E,A,E,Afrika,Rendah
+Côte d'Ivoire,2022,400000.0,2489376.0,6223.4,E,A,E,Afrika,Rendah
+Côte d'Ivoire,2023,422097.0,2605246.0,6172.1,I,A,E,Afrika,Rendah
+Côte d'Ivoire,2024,359423.0,2298984.69,6396.3,I,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1961,229000.0,1580000.0,6899.6,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1962,221000.0,1525000.0,6900.5,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1963,207000.0,1428000.0,6898.6,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1964,188000.0,1297000.0,6898.9,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1965,143000.0,987000.0,6902.1,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1966,145000.0,1001000.0,6903.4,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1967,171000.0,1180000.0,6900.6,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1968,220000.0,1518000.0,6900.0,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1969,222700.0,1532000.0,6879.2,A,E,E,Afrika,Rendah
+Democratic Republic of the Congo,1970,214500.0,1475900.0,6880.7,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1971,205400.0,1405400.0,6842.3,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1972,196600.0,1324700.0,6738.0,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1973,185600.0,1238100.0,6670.8,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1974,176700.0,1174500.0,6646.9,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1975,173300.0,1155500.0,6667.6,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1976,167400.0,1117000.0,6672.6,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1977,166000.0,1103800.0,6649.4,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1978,164200.0,1088800.0,6630.9,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1979,179500.0,1064000.0,5927.6,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1980,184400.0,1044000.0,5661.6,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1981,189700.0,1081000.0,5698.5,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1982,195200.0,1026000.0,5256.1,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1983,201000.0,994000.0,4945.3,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1984,206400.0,1033000.0,5004.8,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1985,211100.0,1038000.0,4917.1,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1986,215900.0,1010000.0,4678.1,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1987,220810.0,956000.0,4329.5,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1988,225830.0,1029000.0,4556.5,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1989,230960.0,1020000.0,4416.3,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1990,232120.0,1025410.0,4417.6,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1991,233350.0,1030840.0,4417.6,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,1992,235000.0,1036000.0,4408.5,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1993,236000.0,1041000.0,4411.0,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1994,237000.0,1046000.0,4413.5,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1995,238000.0,1061000.0,4458.0,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1996,239000.0,1072000.0,4485.4,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1997,220000.0,1109786.0,5044.5,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1998,210000.0,1144819.0,5451.5,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,1999,200000.0,1099440.0,5497.2,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2000,200000.0,1119190.0,5595.9,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2001,180000.0,1085070.0,6028.2,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2002,170000.0,1052040.0,6188.5,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2003,160000.0,1065300.0,6658.1,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2004,159581.0,1078770.0,6760.0,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,2005,161605.0,1092450.0,6760.0,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,2006,169654.0,1106300.0,6520.9,A,A,A,Afrika,Rendah
+Democratic Republic of the Congo,2007,172000.0,1120350.0,6513.7,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2008,175000.0,1134580.0,6483.3,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2009,177000.0,1149900.0,6496.6,E,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2010,178229.0,1163583.0,6528.6,I,A,E,Afrika,Rendah
+Democratic Republic of the Congo,2011,179148.0,1186074.29,6620.6,I,I,E,Afrika,Rendah
+Democratic Republic of the Congo,2012,224836.0,1476935.9,6568.9,I,I,E,Afrika,Rendah
+Democratic Republic of the Congo,2013,267977.0,1763591.08,6581.1,I,I,E,Afrika,Rendah
+Democratic Republic of the Congo,2014,273023.0,1800000.0,6592.9,I,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2015,278001.0,1830000.0,6582.7,I,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2016,285821.0,1880000.0,6577.5,I,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2017,285823.0,1880000.0,6577.5,I,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2018,287281.0,1890000.0,6578.9,I,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2019,306901.0,2020000.0,6581.9,I,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2020,293335.0,1930000.0,6579.5,E,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2021,295839.0,1946666.67,6580.2,E,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2022,298692.0,1965555.56,6580.5,E,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2023,295955.0,1947407.41,6580.1,E,E,E,Afrika,Rendah
+Democratic Republic of the Congo,2024,296829.0,1953209.88,6580.3,E,E,E,Afrika,Rendah
+Dominican Republic,1989,1000.0,15000.0,15000.0,X,X,X,Amerika,Tinggi
+Dominican Republic,1990,3000.0,50000.0,16666.7,X,X,X,Amerika,Tinggi
+Dominican Republic,1991,5000.0,70000.0,14000.0,X,X,X,Amerika,Tinggi
+Dominican Republic,1992,6000.0,90000.0,15000.0,X,X,X,Amerika,Tinggi
+Dominican Republic,1993,8000.0,115000.0,14375.0,X,X,X,Amerika,Tinggi
+Dominican Republic,1994,9000.0,128000.0,14222.2,X,X,X,Amerika,Tinggi
+Dominican Republic,1995,9000.0,136000.0,15111.1,X,X,X,Amerika,Tinggi
+Dominican Republic,1996,9000.0,132082.34,14675.8,X,I,E,Amerika,Tinggi
+Dominican Republic,1997,8935.0,130104.72,14561.1,I,I,E,Amerika,Tinggi
+Dominican Republic,1998,11747.0,171421.89,14593.4,I,I,E,Amerika,Tinggi
+Dominican Republic,1999,12553.0,182735.23,14557.6,I,I,E,Amerika,Tinggi
+Dominican Republic,2000,13527.0,196443.61,14521.9,I,I,E,Amerika,Tinggi
+Dominican Republic,2001,14507.0,210151.99,14486.2,I,I,E,Amerika,Tinggi
+Dominican Republic,2002,15492.0,223860.38,14450.5,I,I,E,Amerika,Tinggi
+Dominican Republic,2003,16481.0,237568.76,14414.8,I,I,E,Amerika,Tinggi
+Dominican Republic,2004,17475.0,251277.14,14378.9,I,I,E,Amerika,Tinggi
+Dominican Republic,2005,18475.0,264985.52,14342.7,I,I,E,Amerika,Tinggi
+Dominican Republic,2006,19480.0,278693.91,14306.5,I,I,E,Amerika,Tinggi
+Dominican Republic,2007,20490.0,292402.29,14270.2,I,I,E,Amerika,Tinggi
+Dominican Republic,2008,21506.0,306110.67,14234.0,I,I,E,Amerika,Tinggi
+Dominican Republic,2009,22526.0,319819.05,14197.8,I,I,E,Amerika,Tinggi
+Dominican Republic,2010,16857.0,236000.0,14000.1,E,E,E,Amerika,Tinggi
+Dominican Republic,2011,18464.0,258500.0,14000.2,E,E,E,Amerika,Tinggi
+Dominican Republic,2012,18714.0,262000.0,14000.2,E,E,E,Amerika,Tinggi
+Dominican Republic,2013,18714.0,262000.0,14000.2,E,E,E,Amerika,Tinggi
+Dominican Republic,2014,18717.0,263000.0,14051.5,I,E,E,Amerika,Tinggi
+Dominican Republic,2015,19066.0,268000.0,14056.3,I,E,E,Amerika,Tinggi
+Dominican Republic,2016,18000.0,252550.63,14030.6,X,I,E,Amerika,Tinggi
+Dominican Republic,2017,18000.0,251332.12,13962.9,X,I,E,Amerika,Tinggi
+Dominican Republic,2018,19000.0,264700.7,13931.6,X,I,E,Amerika,Tinggi
+Dominican Republic,2019,20000.0,278114.94,13905.7,X,I,E,Amerika,Tinggi
+Dominican Republic,2020,21000.0,291329.05,13872.8,X,I,E,Amerika,Tinggi
+Dominican Republic,2021,22000.0,304985.05,13863.0,X,I,E,Amerika,Tinggi
+Dominican Republic,2022,23000.0,318349.74,13841.3,X,I,E,Amerika,Tinggi
+Dominican Republic,2023,24000.0,331601.83,13816.7,X,I,E,Amerika,Tinggi
+Dominican Republic,2024,25000.0,344921.99,13796.9,X,I,E,Amerika,Tinggi
+Ecuador,1961,28000.0,167000.0,5964.3,E,E,E,Amerika,Rendah
+Ecuador,1962,30000.0,183000.0,6100.0,E,E,E,Amerika,Rendah
+Ecuador,1963,30000.0,183000.0,6100.0,E,E,E,Amerika,Rendah
+Ecuador,1964,32000.0,194000.0,6062.5,E,E,E,Amerika,Rendah
+Ecuador,1965,38000.0,227000.0,5973.7,E,E,E,Amerika,Rendah
+Ecuador,1966,34000.0,206000.0,6058.8,E,E,E,Amerika,Rendah
+Ecuador,1967,42000.0,250000.0,5952.4,E,E,E,Amerika,Rendah
+Ecuador,1968,50000.0,300000.0,6000.0,E,E,E,Amerika,Rendah
+Ecuador,1969,33000.0,200000.0,6060.6,E,E,E,Amerika,Rendah
+Ecuador,1970,25000.0,150000.0,6000.0,E,E,E,Amerika,Rendah
+Ecuador,1971,36000.0,216000.0,6000.0,E,E,E,Amerika,Rendah
+Ecuador,1972,33000.0,200000.0,6060.6,E,E,E,Amerika,Rendah
+Ecuador,1973,27000.0,166000.0,6148.1,E,E,E,Amerika,Rendah
+Ecuador,1974,14000.0,90000.0,6428.6,E,E,E,Amerika,Rendah
+Ecuador,1975,14750.0,94512.0,6407.6,X,A,E,Amerika,Rendah
+Ecuador,1976,18750.0,111587.0,5951.3,X,A,E,Amerika,Rendah
+Ecuador,1977,14263.0,124801.0,8750.0,A,A,A,Amerika,Rendah
+Ecuador,1978,26150.0,162100.0,6198.9,X,X,X,Amerika,Rendah
+Ecuador,1979,17642.0,164712.0,9336.4,A,A,A,Amerika,Sedang
+Ecuador,1980,25674.0,244930.0,9540.0,A,A,A,Amerika,Sedang
+Ecuador,1981,26000.0,300000.0,11538.5,A,A,A,Amerika,Sedang
+Ecuador,1982,26799.0,309288.0,11541.0,A,A,A,Amerika,Sedang
+Ecuador,1983,28538.0,354225.0,12412.4,A,A,A,Amerika,Sedang
+Ecuador,1984,29195.0,372473.0,12758.1,A,A,A,Amerika,Tinggi
+Ecuador,1985,34244.0,457895.0,13371.5,A,A,A,Amerika,Tinggi
+Ecuador,1986,44000.0,657740.0,14948.6,A,A,A,Amerika,Tinggi
+Ecuador,1987,48100.0,687661.0,14296.5,A,A,A,Amerika,Tinggi
+Ecuador,1988,52520.0,674147.0,12836.0,A,A,A,Amerika,Tinggi
+Ecuador,1989,55360.0,903170.0,16314.5,A,A,A,Amerika,Tinggi
+Ecuador,1990,58560.0,835697.0,14270.8,A,A,A,Amerika,Tinggi
+Ecuador,1991,56190.0,541962.0,9645.2,A,A,A,Amerika,Sedang
+Ecuador,1992,65350.0,902063.0,13803.6,A,A,A,Amerika,Tinggi
+Ecuador,1993,65380.0,947231.0,14488.1,A,A,A,Amerika,Tinggi
+Ecuador,1994,86410.0,1081600.0,12517.1,A,A,A,Amerika,Tinggi
+Ecuador,1995,91010.0,999627.0,10983.7,A,A,A,Amerika,Sedang
+Ecuador,1996,90890.0,1103732.0,12143.6,A,A,A,Amerika,Sedang
+Ecuador,1997,95980.0,1146434.0,11944.5,A,A,A,Amerika,Sedang
+Ecuador,1998,96000.0,1503020.0,15656.5,E,A,E,Amerika,Tinggi
+Ecuador,1999,90000.0,952140.0,10579.3,E,A,E,Amerika,Sedang
+Ecuador,2000,113686.0,1339400.0,11781.6,X,X,X,Amerika,Sedang
+Ecuador,2001,125000.0,1424000.0,11392.0,E,E,E,Amerika,Sedang
+Ecuador,2002,101696.0,909392.0,8942.3,A,A,A,Amerika,Rendah
+Ecuador,2003,95303.0,991145.0,10399.9,A,A,A,Amerika,Sedang
+Ecuador,2004,123158.0,1221346.0,9916.9,A,A,A,Amerika,Sedang
+Ecuador,2005,140561.0,1554391.0,11058.5,A,A,A,Amerika,Sedang
+Ecuador,2006,143348.0,1673088.0,11671.5,A,A,A,Amerika,Sedang
+Ecuador,2007,145255.0,1809473.0,12457.2,A,A,A,Amerika,Tinggi
+Ecuador,2008,149501.0,2204314.0,14744.5,A,A,A,Amerika,Tinggi
+Ecuador,2009,195550.0,2226775.0,11387.2,A,A,A,Amerika,Sedang
+Ecuador,2010,193502.0,2850465.0,14730.9,A,A,A,Amerika,Tinggi
+Ecuador,2011,202651.0,2097356.0,10349.6,A,A,A,Amerika,Sedang
+Ecuador,2012,198578.0,2649051.0,13340.1,A,A,A,Amerika,Tinggi
+Ecuador,2013,218833.0,2316838.0,10587.2,A,A,A,Amerika,Sedang
+Ecuador,2014,272011.0,3468510.34,12751.4,A,A,A,Amerika,Tinggi
+Ecuador,2015,290343.0,4175658.55,14381.8,A,A,A,Amerika,Tinggi
+Ecuador,2016,263839.0,3124068.81,11840.8,A,A,A,Amerika,Sedang
+Ecuador,2017,260292.0,3275993.0,12585.8,A,A,A,Amerika,Tinggi
+Ecuador,2018,223962.0,2785756.0,12438.5,A,A,A,Amerika,Sedang
+Ecuador,2019,200908.0,2275948.06,11328.3,A,A,A,Amerika,Sedang
+Ecuador,2020,188469.0,2446312.17,12979.9,A,A,A,Amerika,Tinggi
+Ecuador,2021,152529.0,2418855.36,15858.3,A,A,A,Amerika,Tinggi
+Ecuador,2022,141381.0,2296402.23,16242.6,A,A,A,Amerika,Tinggi
+Ecuador,2023,137678.0,2049699.57,14887.6,A,A,A,Amerika,Tinggi
+Ecuador,2024,157204.0,2651973.05,16869.6,A,A,A,Amerika,Tinggi
+Equatorial Guinea,1961,2300.0,23000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1962,2400.0,24500.0,10208.3,E,E,E,Afrika,Sedang
+Equatorial Guinea,1963,2500.0,25500.0,10200.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1964,3000.0,30500.0,10166.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,1965,3000.0,30500.0,10166.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,1966,3000.0,28000.0,9333.3,E,E,E,Afrika,Sedang
+Equatorial Guinea,1967,3000.0,28500.0,9500.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1968,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1969,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1970,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1971,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1972,3100.0,31000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1973,3100.0,31500.0,10161.3,E,E,E,Afrika,Sedang
+Equatorial Guinea,1974,3100.0,32000.0,10322.6,E,E,E,Afrika,Sedang
+Equatorial Guinea,1975,3100.0,31500.0,10161.3,E,E,E,Afrika,Sedang
+Equatorial Guinea,1976,3500.0,34000.0,9714.3,E,E,E,Afrika,Sedang
+Equatorial Guinea,1977,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1978,3500.0,36000.0,10285.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,1979,3500.0,36000.0,10285.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,1980,3700.0,37000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1981,3700.0,37000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1982,3700.0,38000.0,10270.3,E,E,E,Afrika,Sedang
+Equatorial Guinea,1983,3700.0,39000.0,10540.5,E,E,E,Afrika,Sedang
+Equatorial Guinea,1984,3700.0,41000.0,11081.1,E,E,E,Afrika,Sedang
+Equatorial Guinea,1985,3700.0,39000.0,10540.5,E,E,E,Afrika,Sedang
+Equatorial Guinea,1986,3700.0,40000.0,10810.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1987,3700.0,40000.0,10810.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1988,3700.0,40000.0,10810.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1989,3700.0,40000.0,10810.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1990,3700.0,40000.0,10810.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1991,3700.0,40000.0,10810.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1992,3700.0,39000.0,10540.5,E,E,E,Afrika,Sedang
+Equatorial Guinea,1993,3700.0,38500.0,10405.4,E,E,E,Afrika,Sedang
+Equatorial Guinea,1994,3600.0,37500.0,10416.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,1995,3600.0,36000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1996,3600.0,37000.0,10277.8,E,E,E,Afrika,Sedang
+Equatorial Guinea,1997,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,1998,3400.0,34500.0,10147.1,E,E,E,Afrika,Sedang
+Equatorial Guinea,1999,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2000,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2001,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2002,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2003,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2004,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2005,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2006,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2007,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2008,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2009,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2010,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2011,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Equatorial Guinea,2012,3500.0,36000.0,10285.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,2013,3500.0,36000.0,10285.7,E,E,E,Afrika,Sedang
+Equatorial Guinea,2014,3533.0,36077.71,10213.0,I,I,E,Afrika,Sedang
+Equatorial Guinea,2015,3512.0,35622.32,10144.0,I,I,E,Afrika,Sedang
+Equatorial Guinea,2016,3490.0,35399.38,10144.2,I,I,E,Afrika,Sedang
+Equatorial Guinea,2017,3726.0,37815.26,10149.9,I,I,E,Afrika,Sedang
+Equatorial Guinea,2018,3943.0,40098.66,10168.8,I,I,E,Afrika,Sedang
+Equatorial Guinea,2019,4148.0,42235.0,10181.4,I,E,E,Afrika,Sedang
+Equatorial Guinea,2020,4125.0,42000.0,10180.8,I,E,E,Afrika,Sedang
+Equatorial Guinea,2021,4104.0,41820.64,10191.2,I,I,E,Afrika,Sedang
+Equatorial Guinea,2022,3982.0,40667.48,10212.3,I,I,E,Afrika,Sedang
+Equatorial Guinea,2023,3964.0,40524.49,10222.1,I,I,E,Afrika,Sedang
+Equatorial Guinea,2024,3945.0,40362.86,10232.0,I,I,E,Afrika,Sedang
+Gabon,1961,1600.0,9000.0,5625.0,E,E,E,Afrika,Rendah
+Gabon,1962,1600.0,9000.0,5625.0,E,E,E,Afrika,Rendah
+Gabon,1963,1600.0,9600.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1964,2100.0,10400.0,4952.4,E,E,E,Afrika,Rendah
+Gabon,1965,2200.0,15600.0,7090.9,E,E,E,Afrika,Rendah
+Gabon,1966,2100.0,14400.0,6857.1,E,E,E,Afrika,Rendah
+Gabon,1967,2100.0,15000.0,7142.9,E,E,E,Afrika,Rendah
+Gabon,1968,2100.0,17400.0,8285.7,E,E,E,Afrika,Rendah
+Gabon,1969,2100.0,14400.0,6857.1,E,E,E,Afrika,Rendah
+Gabon,1970,2100.0,13200.0,6285.7,E,E,E,Afrika,Rendah
+Gabon,1971,2100.0,14400.0,6857.1,E,E,E,Afrika,Rendah
+Gabon,1972,2100.0,14400.0,6857.1,E,E,E,Afrika,Rendah
+Gabon,1973,2100.0,14400.0,6857.1,E,E,E,Afrika,Rendah
+Gabon,1974,2100.0,15000.0,7142.9,E,E,E,Afrika,Rendah
+Gabon,1975,2000.0,12000.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1976,2000.0,12000.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1977,1600.0,9600.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1978,1600.0,8400.0,5250.0,E,E,E,Afrika,Rendah
+Gabon,1979,1600.0,9600.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1980,2000.0,12000.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1981,2000.0,12000.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1982,2000.0,12000.0,6000.0,E,E,E,Afrika,Rendah
+Gabon,1983,2400.0,16000.0,6666.7,E,E,E,Afrika,Rendah
+Gabon,1984,2500.0,18000.0,7200.0,E,E,E,Afrika,Rendah
+Gabon,1985,2500.0,17000.0,6800.0,E,E,E,Afrika,Rendah
+Gabon,1986,2600.0,25000.0,9615.4,E,E,E,Afrika,Sedang
+Gabon,1987,2600.0,26000.0,10000.0,E,E,E,Afrika,Sedang
+Gabon,1988,2600.0,23000.0,8846.2,E,X,E,Afrika,Rendah
+Gabon,1989,2000.0,12500.0,6250.0,E,X,E,Afrika,Rendah
+Gabon,1990,2400.0,23000.0,9583.3,E,X,E,Afrika,Sedang
+Gabon,1991,3500.0,34000.0,9714.3,E,X,E,Afrika,Sedang
+Gabon,1992,3500.0,32800.0,9371.4,E,X,E,Afrika,Sedang
+Gabon,1993,4000.0,40700.0,10175.0,E,X,E,Afrika,Sedang
+Gabon,1994,4000.0,37700.0,9425.0,E,X,E,Afrika,Sedang
+Gabon,1995,4000.0,37000.0,9250.0,E,X,E,Afrika,Rendah
+Gabon,1996,4000.0,33500.0,8375.0,E,X,E,Afrika,Rendah
+Gabon,1997,4000.0,35000.0,8750.0,E,X,E,Afrika,Rendah
+Gabon,1998,5293.0,47101.59,8899.5,I,I,E,Afrika,Rendah
+Gabon,1999,5826.0,51857.45,8900.7,I,I,E,Afrika,Rendah
+Gabon,2000,6401.0,56985.95,8902.7,I,I,E,Afrika,Rendah
+Gabon,2001,7014.0,62455.91,8905.1,I,I,E,Afrika,Rendah
+Gabon,2002,7660.0,68235.88,8907.6,I,I,E,Afrika,Rendah
+Gabon,2003,8338.0,74293.47,8910.4,I,I,E,Afrika,Rendah
+Gabon,2004,9042.0,80596.33,8913.2,I,I,E,Afrika,Rendah
+Gabon,2005,9770.0,87113.51,8916.0,I,I,E,Afrika,Rendah
+Gabon,2006,10511.0,93816.87,8925.8,I,I,E,Afrika,Rendah
+Gabon,2007,11289.0,101740.41,9012.2,I,I,E,Afrika,Rendah
+Gabon,2008,13099.0,116841.26,8919.6,I,I,E,Afrika,Rendah
+Gabon,2009,13980.0,124783.08,8926.1,I,I,E,Afrika,Rendah
+Gabon,2010,14871.0,132837.66,8932.6,I,I,E,Afrika,Rendah
+Gabon,2011,15773.0,140997.58,8939.1,I,I,E,Afrika,Rendah
+Gabon,2012,16685.0,149256.56,8945.6,I,I,E,Afrika,Rendah
+Gabon,2013,17606.0,157609.81,8952.1,I,I,E,Afrika,Rendah
+Gabon,2014,18536.0,166053.44,8958.6,I,I,E,Afrika,Rendah
+Gabon,2015,19474.0,174584.06,8965.1,I,I,E,Afrika,Rendah
+Gabon,2016,20420.0,183198.36,8971.6,I,I,E,Afrika,Rendah
+Gabon,2017,21373.0,191892.94,8978.1,I,I,E,Afrika,Rendah
+Gabon,2018,22334.0,200664.25,8984.6,I,I,E,Afrika,Rendah
+Gabon,2019,26688.0,238184.0,8924.8,I,A,E,Afrika,Rendah
+Gabon,2020,32814.0,291741.0,8890.8,I,A,E,Afrika,Rendah
+Gabon,2021,50516.0,449748.0,8903.2,I,A,E,Afrika,Rendah
+Gabon,2022,69463.0,619630.0,8920.3,I,A,E,Afrika,Rendah
+Gabon,2023,69277.0,617917.0,8919.6,I,A,E,Afrika,Rendah
+Gabon,2024,68166.0,607940.7,8918.5,I,I,E,Afrika,Rendah
+Gambia,1961,2500.0,25000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1962,2500.0,25000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1963,2500.0,25000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1964,2500.0,25000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1965,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1966,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1967,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1968,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1969,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1970,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1971,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1972,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1973,3000.0,30000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1974,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1975,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1976,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1977,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1978,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1979,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1980,3800.0,35000.0,9210.5,E,E,E,Afrika,Rendah
+Gambia,1981,3800.0,35000.0,9210.5,E,E,E,Afrika,Rendah
+Gambia,1982,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1983,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1984,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1985,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1986,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1987,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1988,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1989,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1990,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1991,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1992,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1993,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1994,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1995,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1996,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1997,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1998,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,1999,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2000,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2001,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2002,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2003,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2004,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2005,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2006,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2007,3600.0,36000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2008,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2009,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2010,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2011,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2012,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2013,3500.0,35000.0,10000.0,E,E,E,Afrika,Sedang
+Gambia,2014,3507.0,35064.18,9997.3,I,I,E,Afrika,Sedang
+Gambia,2015,3509.0,35071.59,9995.2,I,I,E,Afrika,Sedang
+Gambia,2016,3510.0,35061.73,9989.9,I,I,E,Afrika,Sedang
+Gambia,2017,3511.0,35063.91,9988.3,I,I,E,Afrika,Sedang
+Gambia,2018,3512.0,35083.96,9990.1,I,I,E,Afrika,Sedang
+Gambia,2019,3513.0,35089.47,9988.5,I,I,E,Afrika,Sedang
+Gambia,2020,3513.0,35084.35,9986.9,I,I,E,Afrika,Sedang
+Gambia,2021,3512.0,35079.85,9988.1,I,I,E,Afrika,Sedang
+Gambia,2022,3512.0,35073.5,9985.6,I,I,E,Afrika,Sedang
+Gambia,2023,3513.0,35074.64,9984.6,I,I,E,Afrika,Sedang
+Gambia,2024,3513.0,35075.79,9983.5,I,I,E,Afrika,Sedang
+Ghana,1961,60000.0,500000.0,8333.3,E,E,E,Afrika,Rendah
+Ghana,1962,60000.0,500000.0,8333.3,E,E,E,Afrika,Rendah
+Ghana,1963,60000.0,500000.0,8333.3,E,E,E,Afrika,Rendah
+Ghana,1964,85000.0,500000.0,5882.4,E,E,E,Afrika,Rendah
+Ghana,1965,88900.0,550000.0,6186.7,E,E,E,Afrika,Rendah
+Ghana,1966,89000.0,550000.0,6179.8,E,E,E,Afrika,Rendah
+Ghana,1967,90900.0,600000.0,6600.7,E,E,E,Afrika,Rendah
+Ghana,1968,100000.0,600000.0,6000.0,E,E,E,Afrika,Rendah
+Ghana,1969,100000.0,600000.0,6000.0,E,E,E,Afrika,Rendah
+Ghana,1970,110900.0,696000.0,6275.9,A,A,A,Afrika,Rendah
+Ghana,1971,110900.0,696000.0,6275.9,A,A,A,Afrika,Rendah
+Ghana,1972,113300.0,711000.0,6275.4,A,A,A,Afrika,Rendah
+Ghana,1973,124600.0,782000.0,6276.1,A,A,A,Afrika,Rendah
+Ghana,1974,146100.0,916500.0,6273.1,A,A,A,Afrika,Rendah
+Ghana,1975,143700.0,901300.0,6272.1,A,A,A,Afrika,Rendah
+Ghana,1976,143300.0,901000.0,6287.5,A,A,A,Afrika,Rendah
+Ghana,1977,140000.0,739000.0,5278.6,A,A,A,Afrika,Rendah
+Ghana,1978,150000.0,935000.0,6233.3,A,A,A,Afrika,Rendah
+Ghana,1979,169900.0,1012000.0,5956.4,A,A,A,Afrika,Rendah
+Ghana,1980,145700.0,914000.0,6273.2,A,A,A,Afrika,Rendah
+Ghana,1981,143300.0,890000.0,6210.7,A,A,A,Afrika,Rendah
+Ghana,1982,143300.0,889400.0,6206.6,A,A,A,Afrika,Rendah
+Ghana,1983,143300.0,889400.0,6206.6,A,A,A,Afrika,Rendah
+Ghana,1984,123000.0,768000.0,6243.9,A,A,A,Afrika,Rendah
+Ghana,1985,98000.0,643000.0,6561.2,A,A,A,Afrika,Rendah
+Ghana,1986,100000.0,640000.0,6400.0,A,E,E,Afrika,Rendah
+Ghana,1987,100000.0,640000.0,6400.0,E,E,E,Afrika,Rendah
+Ghana,1988,110000.0,700000.0,6363.6,E,E,E,Afrika,Rendah
+Ghana,1989,130000.0,860000.0,6615.4,E,E,E,Afrika,Rendah
+Ghana,1990,130000.0,850000.0,6538.5,E,E,E,Afrika,Rendah
+Ghana,1991,130000.0,850000.0,6538.5,E,E,E,Afrika,Rendah
+Ghana,1992,135000.0,870000.0,6444.4,E,E,E,Afrika,Rendah
+Ghana,1993,135000.0,870000.0,6444.4,E,E,E,Afrika,Rendah
+Ghana,1994,135000.0,879278.0,6513.2,E,A,E,Afrika,Rendah
+Ghana,1995,140000.0,901170.0,6436.9,E,A,E,Afrika,Rendah
+Ghana,1996,150000.0,984394.0,6562.6,E,A,E,Afrika,Rendah
+Ghana,1997,150000.0,955505.0,6370.0,E,A,E,Afrika,Rendah
+Ghana,1998,160000.0,1022010.0,6387.6,E,A,E,Afrika,Rendah
+Ghana,1999,160000.0,1031919.0,6449.5,E,A,E,Afrika,Rendah
+Ghana,2000,160000.0,1066426.0,6665.2,E,A,E,Afrika,Rendah
+Ghana,2001,180000.0,1102087.0,6122.7,E,A,E,Afrika,Rendah
+Ghana,2002,180000.0,1100000.0,6111.1,E,E,E,Afrika,Rendah
+Ghana,2003,240000.0,1600000.0,6666.7,E,E,E,Afrika,Rendah
+Ghana,2004,317600.0,1955300.0,6156.5,A,A,A,Afrika,Rendah
+Ghana,2005,325200.0,2024600.0,6225.7,A,A,A,Afrika,Rendah
+Ghana,2006,333000.0,2097400.0,6298.5,A,A,A,Afrika,Rendah
+Ghana,2007,299900.0,1684500.0,5616.9,A,A,A,Afrika,Rendah
+Ghana,2008,337800.0,1896760.0,5615.0,A,A,A,Afrika,Rendah
+Ghana,2009,352800.0,2103600.0,5962.6,A,A,A,Afrika,Rendah
+Ghana,2010,360000.0,2004300.0,5567.5,X,A,E,Afrika,Rendah
+Ghana,2011,354577.0,2125600.0,5994.8,I,A,E,Afrika,Rendah
+Ghana,2012,387000.0,2196100.0,5674.7,A,A,A,Afrika,Rendah
+Ghana,2013,318760.0,2326920.0,7299.9,A,A,A,Afrika,Rendah
+Ghana,2014,349040.0,2443270.0,7000.0,A,A,A,Afrika,Rendah
+Ghana,2015,349040.0,2443000.0,6999.2,A,A,A,Afrika,Rendah
+Ghana,2016,349040.0,2443000.0,6999.2,X,X,X,Afrika,Rendah
+Ghana,2017,361082.0,2485557.02,6883.6,I,I,E,Afrika,Rendah
+Ghana,2018,366728.0,2543860.08,6936.6,I,I,E,Afrika,Rendah
+Ghana,2019,372777.0,2605833.27,6990.3,I,I,E,Afrika,Rendah
+Ghana,2020,386503.0,2707530.38,7005.2,I,I,E,Afrika,Rendah
+Ghana,2021,394698.0,2799735.94,7093.4,I,I,E,Afrika,Rendah
+Ghana,2022,401916.0,2900000.0,7215.4,I,E,E,Afrika,Rendah
+Ghana,2023,425263.0,3100000.0,7289.6,I,E,E,Afrika,Rendah
+Ghana,2024,435934.0,3210394.04,7364.4,I,I,E,Afrika,Rendah
+Guatemala,1983,2500.0,14920.0,5968.0,X,X,X,Amerika,Rendah
+Guatemala,1984,2500.0,14920.0,5968.0,X,X,X,Amerika,Rendah
+Guatemala,1985,2500.0,23500.0,9400.0,X,E,E,Amerika,Sedang
+Guatemala,1986,4500.0,44000.0,9777.8,X,E,E,Amerika,Sedang
+Guatemala,1987,4500.0,52800.0,11733.3,X,E,E,Amerika,Sedang
+Guatemala,1988,3000.0,38700.0,12900.0,X,E,E,Amerika,Tinggi
+Guatemala,1989,3000.0,41500.0,13833.3,X,E,E,Amerika,Tinggi
+Guatemala,1990,5000.0,54000.0,10800.0,X,E,E,Amerika,Sedang
+Guatemala,1991,7000.0,66670.0,9524.3,X,E,E,Amerika,Sedang
+Guatemala,1992,7500.0,100000.0,13333.3,X,E,E,Amerika,Tinggi
+Guatemala,1993,9000.0,105000.0,11666.7,X,E,E,Amerika,Sedang
+Guatemala,1994,10000.0,147000.0,14700.0,X,E,E,Amerika,Tinggi
+Guatemala,1995,12000.0,160000.0,13333.3,X,E,E,Amerika,Tinggi
+Guatemala,1996,15000.0,240000.0,16000.0,X,E,E,Amerika,Tinggi
+Guatemala,1997,16000.0,220000.0,13750.0,X,E,E,Amerika,Tinggi
+Guatemala,1998,17000.0,240000.0,14117.6,X,E,E,Amerika,Tinggi
+Guatemala,1999,19000.0,300000.0,15789.5,X,E,E,Amerika,Tinggi
+Guatemala,2000,21000.0,320000.0,15238.1,X,E,E,Amerika,Tinggi
+Guatemala,2001,23000.0,400000.0,17391.3,X,E,E,Amerika,Tinggi
+Guatemala,2002,24000.0,400000.0,16666.7,X,E,E,Amerika,Tinggi
+Guatemala,2003,25000.0,420000.0,16800.0,X,E,E,Amerika,Tinggi
+Guatemala,2004,26000.0,420000.0,16153.8,X,E,E,Amerika,Tinggi
+Guatemala,2005,27000.0,540000.0,20000.0,X,E,E,Amerika,Tinggi
+Guatemala,2006,45000.0,800000.0,17777.8,X,E,E,Amerika,Tinggi
+Guatemala,2007,48000.0,880000.0,18333.3,X,E,E,Amerika,Tinggi
+Guatemala,2008,50000.0,840000.0,16800.0,X,E,E,Amerika,Tinggi
+Guatemala,2009,52000.0,880000.0,16923.1,X,E,E,Amerika,Tinggi
+Guatemala,2010,59500.0,940000.0,15798.3,A,E,E,Amerika,Tinggi
+Guatemala,2011,70000.0,1260000.0,18000.0,X,E,E,Amerika,Tinggi
+Guatemala,2012,90000.0,1440000.0,16000.0,X,E,E,Amerika,Tinggi
+Guatemala,2013,105000.0,1480000.0,14095.2,X,E,E,Amerika,Tinggi
+Guatemala,2014,120000.0,1500000.0,12500.0,X,E,E,Amerika,Tinggi
+Guatemala,2015,145000.0,2215088.52,15276.5,X,I,E,Amerika,Tinggi
+Guatemala,2016,150000.0,2463000.0,16420.0,X,E,E,Amerika,Tinggi
+Guatemala,2017,169000.0,2721000.0,16100.6,X,E,E,Amerika,Tinggi
+Guatemala,2018,172000.0,2659200.85,15460.5,X,I,E,Amerika,Tinggi
+Guatemala,2019,181000.0,2771151.97,15310.2,X,I,E,Amerika,Tinggi
+Guatemala,2020,198000.0,3410655.65,17225.5,X,I,E,Amerika,Tinggi
+Guatemala,2021,210000.0,3824243.78,18210.7,X,I,E,Amerika,Tinggi
+Guatemala,2022,215000.0,4789496.0,22276.7,X,A,E,Amerika,Tinggi
+Guatemala,2023,220000.0,4052653.0,18421.2,X,A,E,Amerika,Tinggi
+Guatemala,2024,230000.0,4175082.12,18152.5,X,I,E,Amerika,Tinggi
+Guinea,1961,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1962,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1963,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1964,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1965,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1966,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1967,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1968,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1969,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1970,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1971,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1972,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1973,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1974,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1975,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1976,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1977,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1978,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1979,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1980,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1981,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1982,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1983,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1984,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1985,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1986,225000.0,600000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1987,225000.0,600000.0,2666.7,A,A,A,Afrika,Rendah
+Guinea,1988,230000.0,610000.0,2652.2,E,E,E,Afrika,Rendah
+Guinea,1989,240000.0,630000.0,2625.0,E,E,E,Afrika,Rendah
+Guinea,1990,250000.0,660000.0,2640.0,E,E,E,Afrika,Rendah
+Guinea,1991,260000.0,690000.0,2653.8,E,E,E,Afrika,Rendah
+Guinea,1992,285000.0,640000.0,2245.6,E,E,E,Afrika,Rendah
+Guinea,1993,295000.0,770000.0,2610.2,E,E,E,Afrika,Rendah
+Guinea,1994,300000.0,800000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1995,300000.0,800000.0,2666.7,E,E,E,Afrika,Rendah
+Guinea,1996,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,1997,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,1998,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,1999,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2000,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2001,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2002,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2003,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2004,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2005,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2006,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2007,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2008,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2009,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2010,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2011,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2012,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2013,310000.0,830000.0,2677.4,E,E,E,Afrika,Rendah
+Guinea,2014,313532.0,839936.89,2679.0,I,I,E,Afrika,Rendah
+Guinea,2015,315882.0,846463.89,2679.7,I,I,E,Afrika,Rendah
+Guinea,2016,315639.0,846503.99,2681.9,I,I,E,Afrika,Rendah
+Guinea,2017,318182.0,853235.67,2681.6,I,I,E,Afrika,Rendah
+Guinea,2018,320801.0,860445.74,2682.2,I,I,E,Afrika,Rendah
+Guinea,2019,322013.0,864000.0,2683.1,I,E,E,Afrika,Rendah
+Guinea,2020,330699.0,887500.0,2683.7,I,E,E,Afrika,Rendah
+Guinea,2021,328957.0,883000.0,2684.2,I,E,E,Afrika,Rendah
+Guinea,2022,330963.0,886000.0,2677.0,I,E,E,Afrika,Rendah
+Guinea,2023,331000.0,886020.0,2676.8,I,I,E,Afrika,Rendah
+Guinea,2024,333229.0,891908.74,2676.6,I,I,E,Afrika,Rendah
+Guinea-Bissau,1961,19500.0,150000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1962,19500.0,160000.0,8205.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,1963,13000.0,110000.0,8461.5,E,E,E,Afrika,Rendah
+Guinea-Bissau,1964,13000.0,100000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1965,13000.0,100000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1966,13000.0,100000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1967,13000.0,110000.0,8461.5,E,E,E,Afrika,Rendah
+Guinea-Bissau,1968,12000.0,90000.0,7500.0,E,E,E,Afrika,Rendah
+Guinea-Bissau,1969,12500.0,100000.0,8000.0,E,E,E,Afrika,Rendah
+Guinea-Bissau,1970,9500.0,70000.0,7368.4,E,E,E,Afrika,Rendah
+Guinea-Bissau,1971,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,1972,8500.0,70000.0,8235.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1973,8500.0,60000.0,7058.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1974,12000.0,100000.0,8333.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1975,10000.0,80000.0,8000.0,E,E,E,Afrika,Rendah
+Guinea-Bissau,1976,10000.0,80000.0,8000.0,E,E,E,Afrika,Rendah
+Guinea-Bissau,1977,13000.0,110000.0,8461.5,E,E,E,Afrika,Rendah
+Guinea-Bissau,1978,13000.0,130000.0,10000.0,E,E,E,Afrika,Sedang
+Guinea-Bissau,1979,13000.0,110000.0,8461.5,E,E,E,Afrika,Rendah
+Guinea-Bissau,1980,13000.0,100000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1981,13000.0,100000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1982,13000.0,100000.0,7692.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1983,9000.0,75000.0,8333.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1984,11000.0,100000.0,9090.9,E,E,E,Afrika,Rendah
+Guinea-Bissau,1985,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1986,13000.0,115000.0,8846.2,E,E,E,Afrika,Rendah
+Guinea-Bissau,1987,12000.0,100000.0,8333.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1988,12000.0,100000.0,8333.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1989,12000.0,100000.0,8333.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,1990,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1991,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1992,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1993,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1994,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1995,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1996,9000.0,70000.0,7777.8,E,E,E,Afrika,Rendah
+Guinea-Bissau,1997,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,1998,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,1999,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2000,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2001,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2002,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2003,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2004,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2005,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2006,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2007,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2008,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2009,9500.0,81000.0,8526.3,E,E,E,Afrika,Rendah
+Guinea-Bissau,2010,9500.0,80000.0,8421.1,E,E,E,Afrika,Rendah
+Guinea-Bissau,2011,9500.0,80500.0,8473.7,E,E,E,Afrika,Rendah
+Guinea-Bissau,2012,9500.0,80500.0,8473.7,E,E,E,Afrika,Rendah
+Guinea-Bissau,2013,9500.0,80500.0,8473.7,E,E,E,Afrika,Rendah
+Guinea-Bissau,2014,9501.0,80500.0,8473.1,I,E,E,Afrika,Rendah
+Guinea-Bissau,2015,9511.0,80500.0,8463.5,I,E,E,Afrika,Rendah
+Guinea-Bissau,2016,9520.0,80500.0,8455.5,I,E,E,Afrika,Rendah
+Guinea-Bissau,2017,9527.0,80500.0,8449.9,I,E,E,Afrika,Rendah
+Guinea-Bissau,2018,9522.0,80500.0,8454.0,I,E,E,Afrika,Rendah
+Guinea-Bissau,2019,9530.0,80650.16,8462.7,I,I,E,Afrika,Rendah
+Guinea-Bissau,2020,9537.0,80752.39,8467.0,I,I,E,Afrika,Rendah
+Guinea-Bissau,2021,9556.0,80812.34,8456.5,I,I,E,Afrika,Rendah
+Guinea-Bissau,2022,9559.0,80696.18,8441.6,I,I,E,Afrika,Rendah
+Guinea-Bissau,2023,9565.0,80728.25,8440.3,I,I,E,Afrika,Rendah
+Guinea-Bissau,2024,9570.0,80760.32,8439.1,I,I,E,Afrika,Rendah
+Honduras,1961,1991.0,16123.0,8097.9,A,A,A,Amerika,Rendah
+Honduras,1962,2019.0,17018.0,8428.9,A,A,A,Amerika,Rendah
+Honduras,1963,1973.0,17301.0,8768.9,A,A,A,Amerika,Rendah
+Honduras,1964,1943.0,19084.0,9821.9,A,A,A,Amerika,Sedang
+Honduras,1965,1889.0,21506.0,11384.9,A,A,A,Amerika,Sedang
+Honduras,1966,2074.0,23599.0,11378.5,A,A,A,Amerika,Sedang
+Honduras,1967,2302.0,26193.0,11378.4,A,A,A,Amerika,Sedang
+Honduras,1968,2555.0,29072.0,11378.5,A,A,A,Amerika,Sedang
+Honduras,1969,2836.0,32269.0,11378.3,A,A,A,Amerika,Sedang
+Honduras,1970,3148.0,35819.0,11378.3,A,A,A,Amerika,Sedang
+Honduras,1971,3317.0,32578.0,9821.5,A,A,A,Amerika,Sedang
+Honduras,1972,3876.0,37929.0,9785.6,A,A,A,Amerika,Sedang
+Honduras,1973,5436.0,45000.0,8278.1,A,A,A,Amerika,Rendah
+Honduras,1974,5962.0,50557.0,8479.9,A,A,A,Amerika,Rendah
+Honduras,1975,7671.0,50002.0,6518.3,A,A,A,Amerika,Rendah
+Honduras,1976,7710.0,47656.0,6181.1,A,A,A,Amerika,Rendah
+Honduras,1977,13255.0,50600.0,3817.4,A,A,A,Amerika,Rendah
+Honduras,1978,15298.0,56745.0,3709.3,A,A,A,Amerika,Rendah
+Honduras,1979,18557.0,61871.0,3334.1,A,A,A,Amerika,Rendah
+Honduras,1980,17787.0,60918.0,3424.9,A,A,A,Amerika,Rendah
+Honduras,1981,20234.0,85685.0,4234.7,A,A,A,Amerika,Rendah
+Honduras,1982,20386.0,156000.0,7652.3,A,A,A,Amerika,Rendah
+Honduras,1983,20520.0,171000.0,8333.3,A,A,A,Amerika,Rendah
+Honduras,1984,20523.0,259000.0,12620.0,A,A,A,Amerika,Tinggi
+Honduras,1985,22327.0,311660.0,13958.9,A,A,A,Amerika,Tinggi
+Honduras,1986,23112.0,329912.0,14274.5,A,A,A,Amerika,Tinggi
+Honduras,1987,20301.0,297666.0,14662.6,A,A,A,Amerika,Tinggi
+Honduras,1988,22618.0,314364.0,13898.8,A,A,A,Amerika,Tinggi
+Honduras,1989,23788.0,335248.0,14093.2,A,A,A,Amerika,Tinggi
+Honduras,1990,24569.0,345184.0,14049.6,A,A,A,Amerika,Tinggi
+Honduras,1991,26734.0,343273.0,12840.3,A,A,A,Amerika,Tinggi
+Honduras,1992,30133.0,403000.0,13374.0,A,A,A,Amerika,Tinggi
+Honduras,1993,20528.0,367870.0,17920.4,A,A,A,Amerika,Tinggi
+Honduras,1994,31000.0,410826.0,13252.5,X,A,E,Amerika,Tinggi
+Honduras,1995,31000.0,463752.0,14959.7,X,A,E,Amerika,Tinggi
+Honduras,1996,31000.0,496048.0,16001.5,X,A,E,Amerika,Tinggi
+Honduras,1997,32000.0,555469.0,17358.4,X,A,E,Amerika,Tinggi
+Honduras,1998,33000.0,659205.0,19975.9,X,A,E,Amerika,Tinggi
+Honduras,1999,33000.0,609400.0,18466.7,X,A,E,Amerika,Tinggi
+Honduras,2000,34000.0,618600.0,18194.1,X,A,E,Amerika,Tinggi
+Honduras,2001,51000.0,668794.0,13113.6,X,A,E,Amerika,Tinggi
+Honduras,2002,56000.0,797410.0,14239.5,X,A,E,Amerika,Tinggi
+Honduras,2003,61000.0,929752.0,15241.8,X,A,E,Amerika,Tinggi
+Honduras,2004,69000.0,951142.0,13784.7,X,A,E,Amerika,Tinggi
+Honduras,2005,75000.0,972394.0,12965.3,X,A,E,Amerika,Tinggi
+Honduras,2006,80000.0,1420414.0,17755.2,X,A,E,Amerika,Tinggi
+Honduras,2007,86000.0,1427552.0,16599.4,X,A,E,Amerika,Tinggi
+Honduras,2008,93000.0,1432287.0,15400.9,X,A,E,Amerika,Tinggi
+Honduras,2009,100000.0,1578952.0,15789.5,X,A,E,Amerika,Tinggi
+Honduras,2010,105000.0,1768216.0,16840.2,X,A,E,Amerika,Tinggi
+Honduras,2011,110000.0,1866912.0,16971.9,X,A,E,Amerika,Tinggi
+Honduras,2012,117000.0,1988723.0,16997.6,X,A,E,Amerika,Tinggi
+Honduras,2013,125000.0,1929411.86,15435.3,X,I,E,Amerika,Tinggi
+Honduras,2014,130000.0,1865850.72,14352.7,X,I,E,Amerika,Tinggi
+Honduras,2015,155000.0,1947200.0,12562.6,X,A,E,Amerika,Tinggi
+Honduras,2016,175000.0,2045700.0,11689.7,X,A,E,Amerika,Sedang
+Honduras,2017,180000.0,2408148.0,13378.6,X,A,E,Amerika,Tinggi
+Honduras,2018,190000.0,2495403.87,13133.7,X,A,E,Amerika,Tinggi
+Honduras,2019,190000.0,2337393.84,12302.1,X,A,E,Amerika,Sedang
+Honduras,2020,200000.0,2358430.17,11792.2,X,A,E,Amerika,Sedang
+Honduras,2021,210000.0,2141666.63,10198.4,X,A,E,Amerika,Sedang
+Honduras,2022,217000.0,2124100.0,9788.5,X,A,E,Amerika,Sedang
+Honduras,2023,225000.0,1987700.0,8834.2,X,A,E,Amerika,Rendah
+Honduras,2024,186555.0,1907400.0,10224.3,I,A,E,Amerika,Sedang
+Indonesia,1961,70000.0,935000.0,13357.1,E,E,E,Asia,Tinggi
+Indonesia,1962,70000.0,895000.0,12785.7,E,E,E,Asia,Tinggi
+Indonesia,1963,75000.0,895000.0,11933.3,E,E,E,Asia,Sedang
+Indonesia,1964,80000.0,932000.0,11650.0,E,E,E,Asia,Sedang
+Indonesia,1965,80000.0,895000.0,11187.5,E,E,E,Asia,Sedang
+Indonesia,1966,85000.0,954000.0,11223.5,E,E,E,Asia,Sedang
+Indonesia,1967,85000.0,933000.0,10976.5,E,E,E,Asia,Sedang
+Indonesia,1968,90000.0,1000000.0,11111.1,E,E,E,Asia,Sedang
+Indonesia,1969,90000.0,1200000.0,13333.3,E,E,E,Asia,Tinggi
+Indonesia,1970,100000.0,1300000.0,13000.0,A,E,E,Asia,Tinggi
+Indonesia,1971,95000.0,1500000.0,15789.5,E,E,E,Asia,Tinggi
+Indonesia,1972,100000.0,1600000.0,16000.0,E,E,E,Asia,Tinggi
+Indonesia,1973,100000.0,1750000.0,17500.0,E,E,E,Asia,Tinggi
+Indonesia,1974,110000.0,2000000.0,18181.8,E,E,E,Asia,Tinggi
+Indonesia,1975,142000.0,2300000.0,16197.2,A,E,E,Asia,Tinggi
+Indonesia,1976,130000.0,2300000.0,17692.3,E,E,E,Asia,Tinggi
+Indonesia,1977,140000.0,2400000.0,17142.9,E,E,E,Asia,Tinggi
+Indonesia,1978,180000.0,2500000.0,13888.9,E,E,E,Asia,Tinggi
+Indonesia,1979,200000.0,3300000.0,16500.0,E,E,E,Asia,Tinggi
+Indonesia,1980,204000.0,3400000.0,16666.7,A,E,E,Asia,Tinggi
+Indonesia,1981,230000.0,3800000.0,16521.7,A,E,E,Asia,Tinggi
+Indonesia,1982,239700.0,4300000.0,17939.1,A,E,E,Asia,Tinggi
+Indonesia,1983,255300.0,4600000.0,18018.0,A,E,E,Asia,Tinggi
+Indonesia,1984,296300.0,6280000.0,21194.7,A,E,E,Asia,Tinggi
+Indonesia,1985,348700.0,6550000.0,18784.1,A,E,E,Asia,Tinggi
+Indonesia,1986,374100.0,7725000.0,20649.6,A,E,E,Asia,Tinggi
+Indonesia,1987,421600.0,8859147.0,21013.2,A,A,A,Asia,Tinggi
+Indonesia,1988,535000.0,10785847.0,20160.5,A,A,A,Asia,Tinggi
+Indonesia,1989,590000.0,10232890.0,17343.9,A,A,A,Asia,Tinggi
+Indonesia,1990,673033.0,11151795.0,16569.5,A,A,A,Asia,Tinggi
+Indonesia,1991,772245.0,12153216.0,15737.5,A,A,A,Asia,Tinggi
+Indonesia,1992,875100.0,13244564.0,15134.9,A,A,A,Asia,Tinggi
+Indonesia,1993,921000.0,17110000.0,18577.6,A,E,E,Asia,Tinggi
+Indonesia,1994,1045000.0,20040000.0,19177.0,A,E,E,Asia,Tinggi
+Indonesia,1995,1190000.0,22400000.0,18823.5,A,E,E,Asia,Tinggi
+Indonesia,1996,1428350.0,24490000.0,17145.7,A,E,E,Asia,Tinggi
+Indonesia,1997,1622503.0,26930000.0,16597.8,A,E,E,Asia,Tinggi
+Indonesia,1998,1795081.0,29510000.0,16439.4,A,E,E,Asia,Tinggi
+Indonesia,1999,1847000.0,32775000.0,17745.0,X,E,E,Asia,Tinggi
+Indonesia,2000,2014000.0,36380000.0,18063.6,X,E,E,Asia,Tinggi
+Indonesia,2001,2200000.0,40950000.0,18613.6,X,E,E,Asia,Tinggi
+Indonesia,2002,2790000.0,46800000.0,16774.2,X,E,E,Asia,Tinggi
+Indonesia,2003,3040000.0,52600000.0,17302.6,X,E,E,Asia,Tinggi
+Indonesia,2004,3320000.0,60500000.0,18222.9,X,E,E,Asia,Tinggi
+Indonesia,2005,3690000.0,70000000.0,18970.2,X,E,E,Asia,Tinggi
+Indonesia,2006,4110000.0,80250000.0,19525.5,X,E,E,Asia,Tinggi
+Indonesia,2007,4560000.0,78000000.0,17105.3,X,E,E,Asia,Tinggi
+Indonesia,2008,4980000.0,85000000.0,17068.3,X,E,E,Asia,Tinggi
+Indonesia,2009,5000000.0,90000000.0,18000.0,E,E,E,Asia,Tinggi
+Indonesia,2010,5780000.0,111000000.0,19204.2,X,E,E,Asia,Tinggi
+Indonesia,2011,6170000.0,117000000.0,18962.7,X,E,E,Asia,Tinggi
+Indonesia,2012,6650000.0,132000000.0,19849.6,X,E,E,Asia,Tinggi
+Indonesia,2013,7720000.0,141000000.0,18264.2,X,E,E,Asia,Tinggi
+Indonesia,2014,8150000.0,148000000.0,18159.5,X,E,E,Asia,Tinggi
+Indonesia,2015,8650000.0,158000000.0,18265.9,X,E,E,Asia,Tinggi
+Indonesia,2016,9720000.0,161000000.0,16563.8,X,E,E,Asia,Tinggi
+Indonesia,2017,11000000.0,193000000.0,17545.5,X,E,E,Asia,Tinggi
+Indonesia,2018,12200000.0,206000000.0,16885.2,X,E,E,Asia,Tinggi
+Indonesia,2019,12880000.0,217000000.0,16847.8,X,E,E,Asia,Tinggi
+Indonesia,2020,13250000.0,227000000.0,17132.1,X,E,E,Asia,Tinggi
+Indonesia,2021,13670000.0,252000000.0,18434.5,X,E,E,Asia,Tinggi
+Indonesia,2022,13940000.0,238000000.0,17073.2,X,E,E,Asia,Tinggi
+Indonesia,2023,14170000.0,240000000.0,16937.2,X,E,E,Asia,Tinggi
+Indonesia,2024,14320000.0,243000000.0,16969.3,X,E,E,Asia,Tinggi
+Liberia,1961,10000.0,100000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1962,11000.0,110000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1963,12000.0,120000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1964,13000.0,130000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1965,13500.0,135000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1966,14000.0,140000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1967,14000.0,140000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1968,14000.0,140000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1969,12500.0,125000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1970,13000.0,130000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1971,18000.0,180000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1972,15000.0,150000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1973,14000.0,140000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1974,17000.0,170000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1975,18000.0,180000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1976,17000.0,170000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1977,14000.0,140000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1978,12500.0,125000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1979,11000.0,110000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1980,11000.0,110000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1981,10000.0,100000.0,10000.0,E,E,E,Afrika,Sedang
+Liberia,1982,11000.0,120000.0,10909.1,E,E,E,Afrika,Sedang
+Liberia,1983,11000.0,120000.0,10909.1,E,E,E,Afrika,Sedang
+Liberia,1984,11500.0,127000.0,11043.5,E,E,E,Afrika,Sedang
+Liberia,1985,11500.0,127000.0,11043.5,E,E,E,Afrika,Sedang
+Liberia,1986,10000.0,110000.0,11000.0,E,E,E,Afrika,Sedang
+Liberia,1987,9500.0,100000.0,10526.3,E,E,E,Afrika,Sedang
+Liberia,1988,9000.0,95000.0,10555.6,E,E,E,Afrika,Sedang
+Liberia,1989,8500.0,90000.0,10588.2,E,E,E,Afrika,Sedang
+Liberia,1990,8000.0,85000.0,10625.0,E,E,E,Afrika,Sedang
+Liberia,1991,11900.0,127000.0,10672.3,E,E,E,Afrika,Sedang
+Liberia,1992,11900.0,127000.0,10672.3,E,E,E,Afrika,Sedang
+Liberia,1993,11900.0,127000.0,10672.3,E,E,E,Afrika,Sedang
+Liberia,1994,11900.0,127000.0,10672.3,E,E,E,Afrika,Sedang
+Liberia,1995,11900.0,127000.0,10672.3,E,E,E,Afrika,Sedang
+Liberia,1996,11900.0,127000.0,10672.3,E,E,E,Afrika,Sedang
+Liberia,1997,16200.0,174000.0,10740.7,E,E,E,Afrika,Sedang
+Liberia,1998,16200.0,174000.0,10740.7,E,E,E,Afrika,Sedang
+Liberia,1999,16200.0,174000.0,10740.7,E,E,E,Afrika,Sedang
+Liberia,2000,16200.0,174000.0,10740.7,E,X,E,Afrika,Sedang
+Liberia,2001,16200.0,174000.0,10740.7,E,X,E,Afrika,Sedang
+Liberia,2002,16200.0,174000.0,10740.7,E,X,E,Afrika,Sedang
+Liberia,2003,16200.0,174000.0,10740.7,E,X,E,Afrika,Sedang
+Liberia,2004,16200.0,174000.0,10740.7,E,X,E,Afrika,Sedang
+Liberia,2005,17000.0,174000.0,10235.3,E,X,E,Afrika,Sedang
+Liberia,2006,17000.0,174000.0,10235.3,E,X,E,Afrika,Sedang
+Liberia,2007,17000.0,174000.0,10235.3,E,X,E,Afrika,Sedang
+Liberia,2008,17000.0,174000.0,10235.3,E,X,E,Afrika,Sedang
+Liberia,2009,17000.0,174000.0,10235.3,E,X,E,Afrika,Sedang
+Liberia,2010,17000.0,174000.0,10235.3,E,X,E,Afrika,Sedang
+Liberia,2011,17000.0,173029.04,10178.2,E,I,E,Afrika,Sedang
+Liberia,2012,17000.0,172003.31,10117.8,E,I,E,Afrika,Sedang
+Liberia,2013,17000.0,171067.81,10062.8,E,I,E,Afrika,Sedang
+Liberia,2014,17661.0,177000.0,10022.1,E,E,E,Afrika,Sedang
+Liberia,2015,17629.0,177000.0,10040.3,E,E,E,Afrika,Sedang
+Liberia,2016,17674.0,177000.0,10014.7,I,E,E,Afrika,Sedang
+Liberia,2017,17728.0,177000.0,9984.1,I,E,E,Afrika,Sedang
+Liberia,2018,17686.0,176000.0,9951.4,I,E,E,Afrika,Sedang
+Liberia,2019,18338.0,181752.59,9911.3,I,I,E,Afrika,Sedang
+Liberia,2020,19052.0,188000.0,9867.8,I,E,E,Afrika,Sedang
+Liberia,2021,19161.0,189000.0,9863.6,I,E,E,Afrika,Sedang
+Liberia,2022,19323.0,190115.13,9838.9,I,I,E,Afrika,Sedang
+Liberia,2023,19407.0,190472.35,9814.8,I,I,E,Afrika,Sedang
+Liberia,2024,19512.0,191032.68,9790.7,I,I,E,Afrika,Sedang
+Madagascar,1973,250.0,2150.0,8600.0,E,E,E,Afrika,Rendah
+Madagascar,1974,450.0,4630.0,10288.9,E,E,E,Afrika,Sedang
+Madagascar,1975,1300.0,13500.0,10384.6,E,E,E,Afrika,Sedang
+Madagascar,1976,1000.0,5180.0,5180.0,E,E,E,Afrika,Rendah
+Madagascar,1977,1100.0,11450.0,10409.1,E,E,E,Afrika,Sedang
+Madagascar,1978,1100.0,11500.0,10454.5,E,E,E,Afrika,Sedang
+Madagascar,1979,1100.0,11500.0,10454.5,E,E,E,Afrika,Sedang
+Madagascar,1980,1200.0,12300.0,10250.0,E,E,E,Afrika,Sedang
+Madagascar,1981,1200.0,12000.0,10000.0,E,E,E,Afrika,Sedang
+Madagascar,1982,1450.0,15000.0,10344.8,E,E,E,Afrika,Sedang
+Madagascar,1983,1450.0,15000.0,10344.8,E,E,E,Afrika,Sedang
+Madagascar,1984,1450.0,15000.0,10344.8,E,E,E,Afrika,Sedang
+Madagascar,1985,1450.0,15500.0,10689.7,E,E,E,Afrika,Sedang
+Madagascar,1986,1600.0,16000.0,10000.0,E,E,E,Afrika,Sedang
+Madagascar,1987,1600.0,17000.0,10625.0,E,E,E,Afrika,Sedang
+Madagascar,1988,1600.0,18500.0,11562.5,E,E,E,Afrika,Sedang
+Madagascar,1989,1950.0,20000.0,10256.4,E,E,E,Afrika,Sedang
+Madagascar,1990,1950.0,22000.0,11282.1,E,E,E,Afrika,Sedang
+Madagascar,1991,1950.0,22500.0,11538.5,E,E,E,Afrika,Sedang
+Madagascar,1992,1950.0,23500.0,12051.3,E,E,E,Afrika,Sedang
+Madagascar,1993,2000.0,24500.0,12250.0,E,E,E,Afrika,Sedang
+Madagascar,1994,1800.0,21500.0,11944.4,E,E,E,Afrika,Sedang
+Madagascar,1995,1800.0,21500.0,11944.4,E,E,E,Afrika,Sedang
+Madagascar,1996,1800.0,20000.0,11111.1,E,E,E,Afrika,Sedang
+Madagascar,1997,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,1998,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,1999,1800.0,22000.0,12222.2,E,E,E,Afrika,Sedang
+Madagascar,2000,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2001,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2002,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2003,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2004,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2005,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2006,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2007,1800.0,21000.0,11666.7,E,E,E,Afrika,Sedang
+Madagascar,2008,1810.0,21100.0,11657.5,E,E,E,Afrika,Sedang
+Madagascar,2009,1810.0,21100.0,11657.5,E,E,E,Afrika,Sedang
+Madagascar,2010,1820.0,21200.0,11648.4,E,E,E,Afrika,Sedang
+Madagascar,2011,1820.0,21200.0,11648.4,E,E,E,Afrika,Sedang
+Madagascar,2012,1850.0,22000.0,11891.9,E,E,E,Afrika,Sedang
+Madagascar,2013,1850.0,21200.0,11459.5,E,E,E,Afrika,Sedang
+Madagascar,2014,1808.0,20931.64,11578.2,I,I,E,Afrika,Sedang
+Madagascar,2015,1811.0,21064.04,11632.9,I,I,E,Afrika,Sedang
+Madagascar,2016,1807.0,21133.49,11697.3,I,I,E,Afrika,Sedang
+Madagascar,2017,1805.0,21122.8,11705.1,I,I,E,Afrika,Sedang
+Madagascar,2018,1811.0,21018.21,11603.4,I,I,E,Afrika,Sedang
+Madagascar,2019,1807.0,20958.59,11597.3,I,I,E,Afrika,Sedang
+Madagascar,2020,1805.0,20923.56,11592.2,I,I,E,Afrika,Sedang
+Madagascar,2021,1808.0,20966.1,11594.5,I,I,E,Afrika,Sedang
+Madagascar,2022,1812.0,21011.35,11598.7,I,I,E,Afrika,Sedang
+Madagascar,2023,1812.0,21001.13,11592.9,I,I,E,Afrika,Sedang
+Madagascar,2024,1812.0,20990.91,11587.1,I,I,E,Afrika,Sedang
+Malaysia,1961,43302.0,500000.0,11546.8,A,E,E,Asia,Sedang
+Malaysia,1962,46175.0,570000.0,12344.3,A,E,E,Asia,Sedang
+Malaysia,1963,49073.0,662000.0,13490.1,A,E,E,Asia,Tinggi
+Malaysia,1964,52900.0,647000.0,12230.6,X,E,E,Asia,Sedang
+Malaysia,1965,59000.0,792000.0,13423.7,X,E,E,Asia,Tinggi
+Malaysia,1966,67400.0,949000.0,14080.1,X,E,E,Asia,Tinggi
+Malaysia,1967,78500.0,1129000.0,14382.2,X,E,E,Asia,Tinggi
+Malaysia,1968,99100.0,1415000.0,14278.5,X,E,E,Asia,Tinggi
+Malaysia,1969,125400.0,1761000.0,14043.1,X,E,E,Asia,Tinggi
+Malaysia,1970,149900.0,2155000.0,14376.3,X,E,E,Asia,Tinggi
+Malaysia,1971,184000.0,2902000.0,15771.7,X,E,E,Asia,Tinggi
+Malaysia,1972,235100.0,3422000.0,14555.5,X,E,E,Asia,Tinggi
+Malaysia,1973,278300.0,3870000.0,13905.9,X,E,E,Asia,Tinggi
+Malaysia,1974,329800.0,4981000.0,15103.1,X,E,E,Asia,Tinggi
+Malaysia,1975,385666.0,6200000.0,16076.1,A,E,E,Asia,Tinggi
+Malaysia,1976,454009.0,6500000.0,14316.9,A,E,E,Asia,Tinggi
+Malaysia,1977,521486.0,7500000.0,14382.0,A,E,E,Asia,Tinggi
+Malaysia,1978,603087.0,9900000.0,16415.5,A,E,E,Asia,Tinggi
+Malaysia,1979,670299.0,10700000.0,15963.0,A,E,E,Asia,Tinggi
+Malaysia,1980,777388.0,12800000.0,16465.4,A,E,E,Asia,Tinggi
+Malaysia,1981,848143.0,14400000.0,16978.3,A,E,E,Asia,Tinggi
+Malaysia,1982,888619.0,17900000.0,20143.6,A,E,E,Asia,Tinggi
+Malaysia,1983,1010879.0,15400000.0,15234.3,A,E,E,Asia,Tinggi
+Malaysia,1984,1072451.0,19500000.0,18182.6,A,E,E,Asia,Tinggi
+Malaysia,1985,1201010.0,21400000.0,17818.3,A,E,E,Asia,Tinggi
+Malaysia,1986,1360579.0,23100000.0,16978.1,A,E,E,Asia,Tinggi
+Malaysia,1987,1373147.0,22800000.0,16604.2,A,E,E,Asia,Tinggi
+Malaysia,1988,1530905.0,25300000.0,16526.2,A,E,E,Asia,Tinggi
+Malaysia,1989,1672096.0,30600000.0,18300.4,A,E,E,Asia,Tinggi
+Malaysia,1990,1746054.0,31000000.0,17754.3,A,E,E,Asia,Tinggi
+Malaysia,1991,2094028.0,31500000.0,15042.8,A,E,E,Asia,Tinggi
+Malaysia,1992,2197660.0,33200000.0,15107.0,A,E,E,Asia,Tinggi
+Malaysia,1993,2305925.0,39700000.0,17216.5,A,E,E,Asia,Tinggi
+Malaysia,1994,2411999.0,38800000.0,16086.2,A,E,E,Asia,Tinggi
+Malaysia,1995,2540087.0,42200000.0,16613.6,A,E,E,Asia,Tinggi
+Malaysia,1996,2692286.0,44030000.0,16354.1,A,E,E,Asia,Tinggi
+Malaysia,1997,2893089.0,47670000.0,16477.2,A,E,E,Asia,Tinggi
+Malaysia,1998,3078116.0,43840000.0,14242.5,A,E,E,Asia,Tinggi
+Malaysia,1999,3313393.0,55000000.0,16599.3,A,E,E,Asia,Tinggi
+Malaysia,2000,3376664.0,56600000.0,16762.1,A,E,E,Asia,Tinggi
+Malaysia,2001,3499012.0,58950000.0,16847.6,A,E,E,Asia,Tinggi
+Malaysia,2002,3670243.0,59546000.0,16224.0,A,E,E,Asia,Tinggi
+Malaysia,2003,3802040.0,66775000.0,17562.9,A,E,E,Asia,Tinggi
+Malaysia,2004,3875327.0,69881000.0,18032.3,A,E,E,Asia,Tinggi
+Malaysia,2005,4051374.0,74800000.0,18462.9,A,E,E,Asia,Tinggi
+Malaysia,2006,4165215.0,79400000.0,19062.6,A,E,E,Asia,Tinggi
+Malaysia,2007,4304913.0,79014140.0,18354.4,A,A,A,Asia,Tinggi
+Malaysia,2008,4487957.0,87749840.0,19552.3,A,A,A,Asia,Tinggi
+Malaysia,2009,4691160.0,85705499.0,18269.6,A,A,A,Asia,Tinggi
+Malaysia,2010,4853766.0,83090935.0,17118.9,A,A,A,Asia,Tinggi
+Malaysia,2011,5000109.0,92917496.0,18583.1,A,A,A,Asia,Tinggi
+Malaysia,2012,5076929.0,94917736.0,18695.9,A,A,A,Asia,Tinggi
+Malaysia,2013,5229739.0,94917736.0,18149.6,A,A,A,Asia,Tinggi
+Malaysia,2014,4689321.0,95380438.0,20339.9,A,A,A,Asia,Tinggi
+Malaysia,2015,4859397.0,98344073.0,20237.9,A,A,A,Asia,Tinggi
+Malaysia,2016,5001438.0,86325309.0,17260.1,A,A,A,Asia,Tinggi
+Malaysia,2017,5110713.0,101740900.0,19907.4,A,A,A,Asia,Tinggi
+Malaysia,2018,5189344.0,98419438.0,18965.7,A,A,A,Asia,Tinggi
+Malaysia,2019,5216822.0,99065364.0,18989.6,A,A,A,Asia,Tinggi
+Malaysia,2020,5231743.0,96969316.0,18534.8,A,A,A,Asia,Tinggi
+Malaysia,2021,5144180.0,91393666.0,17766.4,A,A,A,Asia,Tinggi
+Malaysia,2022,5127290.0,94814456.0,18492.1,A,A,A,Asia,Tinggi
+Malaysia,2023,5130172.0,94952547.0,18508.6,A,A,A,Asia,Tinggi
+Malaysia,2024,5066524.0,100163525.0,19769.7,A,A,A,Asia,Tinggi
+Mexico,1961,19419.0,253000.0,13028.5,A,E,E,Amerika,Tinggi
+Mexico,1962,22193.0,292000.0,13157.3,A,E,E,Amerika,Tinggi
+Mexico,1963,19729.0,235000.0,11911.4,A,E,E,Amerika,Sedang
+Mexico,1964,20927.0,257000.0,12280.8,A,E,E,Amerika,Sedang
+Mexico,1965,20941.0,259000.0,12368.1,A,E,E,Amerika,Sedang
+Mexico,1966,20971.0,260000.0,12398.1,A,E,E,Amerika,Sedang
+Mexico,1967,18668.0,232000.0,12427.7,A,E,E,Amerika,Sedang
+Mexico,1968,20514.0,252000.0,12284.3,A,E,E,Amerika,Sedang
+Mexico,1969,17496.0,186000.0,10631.0,A,E,E,Amerika,Sedang
+Mexico,1970,13188.0,140000.0,10615.7,A,E,E,Amerika,Sedang
+Mexico,1971,10916.0,149000.0,13649.7,A,E,E,Amerika,Tinggi
+Mexico,1972,12780.0,110000.0,8607.2,A,E,E,Amerika,Rendah
+Mexico,1973,13371.0,130000.0,9722.5,A,E,E,Amerika,Sedang
+Mexico,1974,13755.0,136000.0,9887.3,A,E,E,Amerika,Sedang
+Mexico,1975,7737.0,104000.0,13441.9,A,E,E,Amerika,Tinggi
+Mexico,1976,12276.0,149000.0,12137.5,A,E,E,Amerika,Sedang
+Mexico,1977,6243.0,138000.0,22104.8,A,E,E,Amerika,Tinggi
+Mexico,1978,4068.0,84000.0,20649.0,A,E,E,Amerika,Tinggi
+Mexico,1979,3620.0,75100.0,20745.9,A,E,E,Amerika,Tinggi
+Mexico,1980,4560.0,84000.0,18421.1,A,E,E,Amerika,Tinggi
+Mexico,1981,2500.0,50000.0,20000.0,E,E,E,Amerika,Tinggi
+Mexico,1982,2000.0,40000.0,20000.0,E,E,E,Amerika,Tinggi
+Mexico,1983,875.0,40000.0,45714.3,A,E,E,Amerika,Tinggi
+Mexico,1984,1000.0,20000.0,20000.0,X,E,E,Amerika,Tinggi
+Mexico,1985,970.0,20000.0,20618.6,A,E,E,Amerika,Tinggi
+Mexico,1986,970.0,20000.0,20618.6,A,E,E,Amerika,Tinggi
+Mexico,1987,970.0,30000.0,30927.8,A,E,E,Amerika,Tinggi
+Mexico,1988,780.0,20000.0,25641.0,A,E,E,Amerika,Tinggi
+Mexico,1989,1000.0,20000.0,20000.0,X,E,E,Amerika,Tinggi
+Mexico,1990,1745.0,25414.0,14563.9,A,A,A,Amerika,Tinggi
+Mexico,1991,1150.0,17250.0,15000.0,A,A,A,Amerika,Tinggi
+Mexico,1992,1150.0,17350.0,15087.0,A,A,A,Amerika,Tinggi
+Mexico,1993,2683.0,42659.0,15899.7,A,A,A,Amerika,Tinggi
+Mexico,1994,1950.0,27300.0,14000.0,A,A,A,Amerika,Tinggi
+Mexico,1995,3076.0,32000.0,10403.1,A,E,E,Amerika,Sedang
+Mexico,1996,2748.0,40098.0,14591.7,A,A,A,Amerika,Tinggi
+Mexico,1997,2748.0,35646.0,12971.6,A,A,A,Amerika,Tinggi
+Mexico,1998,5000.0,65000.0,13000.0,X,E,E,Amerika,Tinggi
+Mexico,1999,6000.0,95000.0,15833.3,X,E,E,Amerika,Tinggi
+Mexico,2000,9000.0,138000.0,15333.3,X,E,E,Amerika,Tinggi
+Mexico,2001,12000.0,184000.0,15333.3,X,E,E,Amerika,Tinggi
+Mexico,2002,14000.0,200000.0,14285.7,X,E,E,Amerika,Tinggi
+Mexico,2003,13558.0,217063.0,16010.0,A,A,A,Amerika,Tinggi
+Mexico,2004,17836.0,247905.0,13899.1,A,A,A,Amerika,Tinggi
+Mexico,2005,18376.0,219270.0,11932.4,A,A,A,Amerika,Sedang
+Mexico,2006,22033.0,309582.0,14050.8,A,A,A,Amerika,Tinggi
+Mexico,2007,23804.0,292499.0,12287.8,A,A,A,Amerika,Sedang
+Mexico,2008,25918.0,307757.0,11874.3,A,A,A,Amerika,Sedang
+Mexico,2009,28239.0,367084.0,12999.2,A,A,A,Amerika,Tinggi
+Mexico,2010,31804.0,438172.0,13777.3,A,A,A,Amerika,Tinggi
+Mexico,2011,32701.0,507011.0,15504.4,A,A,A,Amerika,Tinggi
+Mexico,2012,34249.0,462662.0,13508.8,A,A,A,Amerika,Tinggi
+Mexico,2013,46094.0,567554.0,12313.0,A,A,A,Amerika,Sedang
+Mexico,2014,50868.0,678934.89,13347.1,A,A,A,Amerika,Tinggi
+Mexico,2015,54601.0,666237.75,12202.0,A,A,A,Amerika,Sedang
+Mexico,2016,58609.0,755221.72,12885.8,A,A,A,Amerika,Tinggi
+Mexico,2017,65805.0,873518.21,13274.3,A,A,A,Amerika,Tinggi
+Mexico,2018,72841.0,983676.04,13504.4,A,A,A,Amerika,Tinggi
+Mexico,2019,85530.0,1194210.19,13962.4,A,A,A,Amerika,Tinggi
+Mexico,2020,114938.0,1571230.97,13670.2,A,A,A,Amerika,Tinggi
+Mexico,2021,115238.0,1600558.76,13889.2,A,A,A,Amerika,Tinggi
+Mexico,2022,98132.0,1719177.75,17519.1,A,A,A,Amerika,Tinggi
+Mexico,2023,101633.0,1392671.63,13703.0,A,A,A,Amerika,Tinggi
+Mexico,2024,102610.0,1463244.27,14260.2,A,A,A,Amerika,Tinggi
+Nicaragua,1968,1050.0,9000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1969,1050.0,9000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1970,1050.0,9000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1971,1050.0,9000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1972,1050.0,9000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1973,1400.0,12000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1974,1400.0,12000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1975,1400.0,12000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1976,1400.0,12000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1977,1400.0,12000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1978,2100.0,18000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1979,2100.0,18000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1980,2100.0,18000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1981,2100.0,18000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1982,2100.0,18000.0,8571.4,E,E,E,Amerika,Rendah
+Nicaragua,1983,2200.0,19000.0,8636.4,E,E,E,Amerika,Rendah
+Nicaragua,1984,2300.0,20000.0,8695.7,E,E,E,Amerika,Rendah
+Nicaragua,1985,2300.0,20000.0,8695.7,E,E,E,Amerika,Rendah
+Nicaragua,1986,2400.0,20500.0,8541.7,E,E,E,Amerika,Rendah
+Nicaragua,1987,2500.0,21000.0,8400.0,E,E,E,Amerika,Rendah
+Nicaragua,1988,2500.0,21500.0,8600.0,E,E,E,Amerika,Rendah
+Nicaragua,1989,2600.0,22000.0,8461.5,E,E,E,Amerika,Rendah
+Nicaragua,1990,2700.0,23000.0,8518.5,E,E,E,Amerika,Rendah
+Nicaragua,1991,2800.0,23500.0,8392.9,E,E,E,Amerika,Rendah
+Nicaragua,1992,2000.0,24500.0,12250.0,X,E,E,Amerika,Sedang
+Nicaragua,1993,2000.0,30000.0,15000.0,X,E,E,Amerika,Tinggi
+Nicaragua,1994,2000.0,40000.0,20000.0,X,E,E,Amerika,Tinggi
+Nicaragua,1995,2000.0,41000.0,20500.0,X,E,E,Amerika,Tinggi
+Nicaragua,1996,2000.0,50000.0,25000.0,X,E,E,Amerika,Tinggi
+Nicaragua,1997,2000.0,53000.0,26500.0,X,E,E,Amerika,Tinggi
+Nicaragua,1998,2000.0,53000.0,26500.0,X,E,E,Amerika,Tinggi
+Nicaragua,1999,2000.0,53000.0,26500.0,X,E,E,Amerika,Tinggi
+Nicaragua,2000,2000.0,53000.0,26500.0,X,E,E,Amerika,Tinggi
+Nicaragua,2001,2000.0,53000.0,26500.0,X,E,E,Amerika,Tinggi
+Nicaragua,2002,2000.0,53000.0,26500.0,E,E,E,Amerika,Tinggi
+Nicaragua,2003,2200.0,53500.0,24318.2,E,E,E,Amerika,Tinggi
+Nicaragua,2004,2500.0,56000.0,22400.0,E,E,E,Amerika,Tinggi
+Nicaragua,2005,2500.0,57300.0,22920.0,E,E,E,Amerika,Tinggi
+Nicaragua,2006,2500.0,58700.0,23480.0,E,E,E,Amerika,Tinggi
+Nicaragua,2007,3000.0,60000.0,20000.0,X,E,E,Amerika,Tinggi
+Nicaragua,2008,3000.0,63300.0,21100.0,X,E,E,Amerika,Tinggi
+Nicaragua,2009,3000.0,73000.0,24333.3,X,A,E,Amerika,Tinggi
+Nicaragua,2010,4000.0,86700.0,21675.0,X,E,E,Amerika,Tinggi
+Nicaragua,2011,4000.0,86700.0,21675.0,X,E,E,Amerika,Tinggi
+Nicaragua,2012,4000.0,80000.0,20000.0,X,E,E,Amerika,Tinggi
+Nicaragua,2013,17000.0,221000.0,13000.0,X,E,E,Amerika,Tinggi
+Nicaragua,2014,19000.0,247000.0,13000.0,X,E,E,Amerika,Tinggi
+Nicaragua,2015,22000.0,286000.0,13000.0,X,E,E,Amerika,Tinggi
+Nicaragua,2016,21625.0,285000.0,13179.2,A,E,E,Amerika,Tinggi
+Nicaragua,2017,25218.0,330000.0,13085.9,A,E,E,Amerika,Tinggi
+Nicaragua,2018,26767.0,342000.0,12776.9,A,E,E,Amerika,Tinggi
+Nicaragua,2019,32008.0,416000.0,12996.8,A,E,E,Amerika,Tinggi
+Nicaragua,2020,33459.0,480000.0,14345.9,A,E,E,Amerika,Tinggi
+Nicaragua,2021,35132.0,500000.0,14232.1,A,E,E,Amerika,Tinggi
+Nicaragua,2022,34894.0,520000.0,14902.3,A,E,E,Amerika,Tinggi
+Nicaragua,2023,29980.0,460410.56,15357.3,A,I,E,Amerika,Tinggi
+Nigeria,1961,2700000.0,6750000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1962,2500000.0,6250000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1963,2600000.0,6500000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1964,2600000.0,6500000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1965,2700000.0,6750000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1966,2600000.0,6500000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1967,2100000.0,5250000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1968,2100000.0,5250000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1969,2200000.0,5500000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1970,2150000.0,5375000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1971,2150000.0,5375000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1972,2000000.0,5000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1973,2000000.0,5000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1974,2150000.0,5375000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1975,2100000.0,5250000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1976,2100000.0,5250000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1977,2150000.0,5375000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1978,2000000.0,5000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1979,2300000.0,5750000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1980,2300000.0,5750000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1981,2000000.0,5000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1982,2000000.0,5000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1983,1900000.0,4750000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1984,2200000.0,5500000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,1985,2200000.0,5700000.0,2590.9,E,E,E,Afrika,Rendah
+Nigeria,1986,2220000.0,5900000.0,2657.7,E,E,E,Afrika,Rendah
+Nigeria,1987,2300000.0,6100000.0,2652.2,E,E,E,Afrika,Rendah
+Nigeria,1988,2250000.0,6000000.0,2666.7,E,E,E,Afrika,Rendah
+Nigeria,1989,2260000.0,6100000.0,2699.1,A,E,E,Afrika,Rendah
+Nigeria,1990,2300000.0,6200000.0,2695.7,E,E,E,Afrika,Rendah
+Nigeria,1991,2450000.0,6500000.0,2653.1,E,E,E,Afrika,Rendah
+Nigeria,1992,2550000.0,6800000.0,2666.7,E,E,E,Afrika,Rendah
+Nigeria,1993,2700000.0,7200000.0,2666.7,E,E,E,Afrika,Rendah
+Nigeria,1994,2750000.0,7250000.0,2636.4,E,E,E,Afrika,Rendah
+Nigeria,1995,2938000.0,7800000.0,2654.9,A,E,E,Afrika,Rendah
+Nigeria,1996,2950000.0,7750000.0,2627.1,E,E,E,Afrika,Rendah
+Nigeria,1997,2950000.0,7750000.0,2627.1,E,E,E,Afrika,Rendah
+Nigeria,1998,2950000.0,7800000.0,2644.1,E,E,E,Afrika,Rendah
+Nigeria,1999,3000000.0,8000000.0,2666.7,E,E,E,Afrika,Rendah
+Nigeria,2000,3080000.0,8220000.0,2668.8,E,E,E,Afrika,Rendah
+Nigeria,2001,3180000.0,8500000.0,2673.0,E,E,E,Afrika,Rendah
+Nigeria,2002,3180000.0,8500000.0,2673.0,E,E,E,Afrika,Rendah
+Nigeria,2003,3300000.0,8632000.0,2615.8,E,E,E,Afrika,Rendah
+Nigeria,2004,3320000.0,8700000.0,2620.5,E,E,E,Afrika,Rendah
+Nigeria,2005,3350000.0,8500000.0,2537.3,E,E,E,Afrika,Rendah
+Nigeria,2006,3075000.0,8300000.0,2699.2,E,E,E,Afrika,Rendah
+Nigeria,2007,3150000.0,8500000.0,2698.4,E,E,E,Afrika,Rendah
+Nigeria,2008,3200000.0,8500000.0,2656.3,E,E,E,Afrika,Rendah
+Nigeria,2009,3200000.0,8500000.0,2656.3,E,E,E,Afrika,Rendah
+Nigeria,2010,3200000.0,8000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,2011,3200000.0,8000000.0,2500.0,E,E,E,Afrika,Rendah
+Nigeria,2012,3250000.0,8100000.0,2492.3,E,E,E,Afrika,Rendah
+Nigeria,2013,3000000.0,8000000.0,2666.7,E,E,E,Afrika,Rendah
+Nigeria,2014,3114347.0,8200000.0,2633.0,I,E,E,Afrika,Rendah
+Nigeria,2015,3229848.0,8300000.0,2569.8,I,E,E,Afrika,Rendah
+Nigeria,2016,3312313.0,8500000.0,2566.2,I,E,E,Afrika,Rendah
+Nigeria,2017,3545307.0,9100000.0,2566.8,I,E,E,Afrika,Rendah
+Nigeria,2018,3735292.0,9600000.0,2570.1,I,E,E,Afrika,Rendah
+Nigeria,2019,3809946.0,9790903.37,2569.8,I,I,E,Afrika,Rendah
+Nigeria,2020,3894907.0,10000000.0,2567.5,I,E,E,Afrika,Rendah
+Nigeria,2021,4088238.0,10500000.0,2568.3,I,E,E,Afrika,Rendah
+Nigeria,2022,4320992.0,11100000.0,2568.9,I,E,E,Afrika,Rendah
+Nigeria,2023,4512131.0,11583922.63,2567.3,I,I,E,Afrika,Rendah
+Nigeria,2024,4488839.0,11517077.61,2565.7,I,I,E,Afrika,Rendah
+Panama,1997,2450.0,25000.0,10204.1,E,E,E,Amerika,Sedang
+Panama,1998,4900.0,50000.0,10204.1,E,E,E,Amerika,Sedang
+Panama,1999,5500.0,57000.0,10363.6,E,E,E,Amerika,Sedang
+Panama,2000,5600.0,58000.0,10357.1,E,E,E,Amerika,Sedang
+Panama,2001,5800.0,59000.0,10172.4,E,E,E,Amerika,Sedang
+Panama,2002,5700.0,57500.0,10087.7,E,E,E,Amerika,Sedang
+Panama,2003,5800.0,59000.0,10172.4,E,E,E,Amerika,Sedang
+Panama,2004,6400.0,65000.0,10156.3,E,E,E,Amerika,Sedang
+Panama,2005,6700.0,67500.0,10074.6,E,E,E,Amerika,Sedang
+Panama,2006,6800.0,69000.0,10147.1,E,E,E,Amerika,Sedang
+Panama,2007,7550.0,76500.0,10132.5,E,E,E,Amerika,Sedang
+Panama,2008,6300.0,75000.0,11904.8,E,A,E,Amerika,Sedang
+Panama,2009,7650.0,77650.0,10150.3,E,E,E,Amerika,Sedang
+Panama,2010,6050.0,61100.0,10099.2,E,E,E,Amerika,Sedang
+Panama,2011,5150.0,52100.0,10116.5,E,E,E,Amerika,Sedang
+Panama,2012,5300.0,53400.0,10075.5,E,E,E,Amerika,Sedang
+Panama,2013,5400.0,53400.0,9888.9,E,E,E,Amerika,Sedang
+Panama,2014,5326.0,53986.0,10136.9,I,A,E,Amerika,Sedang
+Panama,2015,4897.0,49809.0,10170.5,I,A,E,Amerika,Sedang
+Panama,2016,4715.0,47849.0,10148.4,I,A,E,Amerika,Sedang
+Panama,2017,4058.0,41240.0,10163.2,I,A,E,Amerika,Sedang
+Panama,2018,14530.0,147637.0,10160.5,I,A,E,Amerika,Sedang
+Panama,2019,24824.0,252126.0,10156.7,I,A,E,Amerika,Sedang
+Panama,2020,27806.0,281987.0,10141.2,I,A,E,Amerika,Sedang
+Panama,2021,26455.0,268398.0,10145.4,I,A,E,Amerika,Sedang
+Panama,2022,24671.0,250096.09,10137.2,I,I,E,Amerika,Sedang
+Panama,2023,25169.0,254941.99,10129.4,I,I,E,Amerika,Sedang
+Panama,2024,25770.0,260838.6,10121.6,I,I,E,Amerika,Sedang
+Papua New Guinea,1971,300.0,5000.0,16666.7,E,E,E,Oseania,Tinggi
+Papua New Guinea,1972,1500.0,25000.0,16666.7,E,E,E,Oseania,Tinggi
+Papua New Guinea,1973,3000.0,50000.0,16666.7,E,E,E,Oseania,Tinggi
+Papua New Guinea,1974,3000.0,50000.0,16666.7,E,E,E,Oseania,Tinggi
+Papua New Guinea,1975,6500.0,100000.0,15384.6,E,E,E,Oseania,Tinggi
+Papua New Guinea,1976,9500.0,150000.0,15789.5,E,E,E,Oseania,Tinggi
+Papua New Guinea,1977,9500.0,150000.0,15789.5,E,E,E,Oseania,Tinggi
+Papua New Guinea,1978,9500.0,150000.0,15789.5,E,E,E,Oseania,Tinggi
+Papua New Guinea,1979,11000.0,175000.0,15909.1,E,E,E,Oseania,Tinggi
+Papua New Guinea,1980,11000.0,175000.0,15909.1,E,E,E,Oseania,Tinggi
+Papua New Guinea,1981,15500.0,210928.0,13608.3,E,A,E,Oseania,Tinggi
+Papua New Guinea,1982,25000.0,357547.0,14301.9,E,A,E,Oseania,Tinggi
+Papua New Guinea,1983,26000.0,400890.0,15418.8,E,A,E,Oseania,Tinggi
+Papua New Guinea,1984,38000.0,481380.0,12667.9,E,A,E,Oseania,Tinggi
+Papua New Guinea,1985,38500.0,560747.0,14564.9,E,A,E,Oseania,Tinggi
+Papua New Guinea,1986,41000.0,558404.0,13619.6,E,A,E,Oseania,Tinggi
+Papua New Guinea,1987,41000.0,539748.0,13164.6,E,A,E,Oseania,Tinggi
+Papua New Guinea,1988,34500.0,498560.0,14451.0,E,A,E,Oseania,Tinggi
+Papua New Guinea,1989,41500.0,581744.0,14017.9,E,A,E,Oseania,Tinggi
+Papua New Guinea,1990,45500.0,659634.0,14497.5,E,A,E,Oseania,Tinggi
+Papua New Guinea,1991,45000.0,771115.0,17135.9,X,A,E,Oseania,Tinggi
+Papua New Guinea,1992,50000.0,892104.0,17842.1,X,A,E,Oseania,Tinggi
+Papua New Guinea,1993,55000.0,985033.0,17909.7,X,A,E,Oseania,Tinggi
+Papua New Guinea,1994,59000.0,988251.0,16750.0,X,A,E,Oseania,Tinggi
+Papua New Guinea,1995,62000.0,983592.0,15864.4,X,A,E,Oseania,Tinggi
+Papua New Guinea,1996,62000.0,1010000.0,16290.3,X,E,E,Oseania,Tinggi
+Papua New Guinea,1997,63000.0,923000.0,14650.8,X,E,E,Oseania,Tinggi
+Papua New Guinea,1998,64000.0,1050000.0,16406.3,X,E,E,Oseania,Tinggi
+Papua New Guinea,1999,68000.0,1107000.0,16279.4,X,E,E,Oseania,Tinggi
+Papua New Guinea,2000,72000.0,1245000.0,17291.7,X,E,E,Oseania,Tinggi
+Papua New Guinea,2001,75000.0,1218000.0,16240.0,X,E,E,Oseania,Tinggi
+Papua New Guinea,2002,79000.0,1178000.0,14911.4,X,E,E,Oseania,Tinggi
+Papua New Guinea,2003,83000.0,1200000.0,14457.8,X,E,E,Oseania,Tinggi
+Papua New Guinea,2004,85000.0,1250000.0,14705.9,X,E,E,Oseania,Tinggi
+Papua New Guinea,2005,88000.0,1300000.0,14772.7,X,E,E,Oseania,Tinggi
+Papua New Guinea,2006,92000.0,1350000.0,14673.9,X,E,E,Oseania,Tinggi
+Papua New Guinea,2007,96000.0,1400000.0,14583.3,X,E,E,Oseania,Tinggi
+Papua New Guinea,2008,117000.0,1700000.0,14529.9,X,E,E,Oseania,Tinggi
+Papua New Guinea,2009,119000.0,1730000.0,14537.8,X,E,E,Oseania,Tinggi
+Papua New Guinea,2010,135000.0,1850000.0,13703.7,X,E,E,Oseania,Tinggi
+Papua New Guinea,2011,143000.0,2000000.0,13986.0,X,E,E,Oseania,Tinggi
+Papua New Guinea,2012,146000.0,2050000.0,14041.1,X,E,E,Oseania,Tinggi
+Papua New Guinea,2013,150000.0,2100000.0,14000.0,X,E,E,Oseania,Tinggi
+Papua New Guinea,2014,167016.0,2300000.0,13771.1,I,E,E,Oseania,Tinggi
+Papua New Guinea,2015,182552.0,2500000.0,13694.7,I,E,E,Oseania,Tinggi
+Papua New Guinea,2016,193482.0,2600000.0,13437.9,I,E,E,Oseania,Tinggi
+Papua New Guinea,2017,196413.0,2600000.0,13237.4,I,E,E,Oseania,Tinggi
+Papua New Guinea,2018,202702.0,2650000.0,13073.3,I,E,E,Oseania,Tinggi
+Papua New Guinea,2019,218123.0,2818346.16,12920.9,I,I,E,Oseania,Tinggi
+Papua New Guinea,2020,236276.0,3018530.25,12775.4,I,I,E,Oseania,Tinggi
+Papua New Guinea,2021,251535.0,3207362.53,12751.2,I,I,E,Oseania,Tinggi
+Papua New Guinea,2022,269898.0,3420000.0,12671.5,I,E,E,Oseania,Tinggi
+Papua New Guinea,2023,285414.0,3586510.47,12566.0,I,I,E,Oseania,Tinggi
+Papua New Guinea,2024,281937.0,3513071.92,12460.5,I,I,E,Oseania,Tinggi
+Paraguay,1961,7900.0,67000.0,8481.0,E,E,E,Amerika,Rendah
+Paraguay,1962,8100.0,69000.0,8518.5,E,E,E,Amerika,Rendah
+Paraguay,1963,8100.0,69000.0,8518.5,E,E,E,Amerika,Rendah
+Paraguay,1964,10700.0,91000.0,8504.7,E,E,E,Amerika,Rendah
+Paraguay,1965,13000.0,113000.0,8692.3,E,E,E,Amerika,Rendah
+Paraguay,1966,16500.0,139000.0,8424.2,E,E,E,Amerika,Rendah
+Paraguay,1967,13500.0,115000.0,8518.5,E,E,E,Amerika,Rendah
+Paraguay,1968,16000.0,135000.0,8437.5,E,E,E,Amerika,Rendah
+Paraguay,1969,14900.0,127000.0,8523.5,E,E,E,Amerika,Rendah
+Paraguay,1970,18300.0,156000.0,8524.6,E,E,E,Amerika,Rendah
+Paraguay,1971,24000.0,204000.0,8500.0,E,E,E,Amerika,Rendah
+Paraguay,1972,19800.0,168000.0,8484.8,E,E,E,Amerika,Rendah
+Paraguay,1973,13500.0,115000.0,8518.5,E,E,E,Amerika,Rendah
+Paraguay,1974,19500.0,166000.0,8512.8,E,E,E,Amerika,Rendah
+Paraguay,1975,13800.0,117000.0,8478.3,E,E,E,Amerika,Rendah
+Paraguay,1976,14500.0,124000.0,8551.7,E,E,E,Amerika,Rendah
+Paraguay,1977,20500.0,174000.0,8487.8,E,E,E,Amerika,Rendah
+Paraguay,1978,11800.0,100000.0,8474.6,E,E,E,Amerika,Rendah
+Paraguay,1979,18400.0,156000.0,8478.3,E,E,E,Amerika,Rendah
+Paraguay,1980,18500.0,157000.0,8486.5,E,E,E,Amerika,Rendah
+Paraguay,1981,13000.0,110000.0,8461.5,E,E,E,Amerika,Rendah
+Paraguay,1982,26000.0,220000.0,8461.5,E,E,E,Amerika,Rendah
+Paraguay,1983,12000.0,100000.0,8333.3,E,E,E,Amerika,Rendah
+Paraguay,1984,21000.0,180000.0,8571.4,E,E,E,Amerika,Rendah
+Paraguay,1985,20000.0,170000.0,8500.0,E,E,E,Amerika,Rendah
+Paraguay,1986,20000.0,190000.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,1987,17600.0,170000.0,9659.1,E,E,E,Amerika,Sedang
+Paraguay,1988,17600.0,170000.0,9659.1,E,E,E,Amerika,Sedang
+Paraguay,1989,17600.0,170000.0,9659.1,E,E,E,Amerika,Sedang
+Paraguay,1990,17600.0,170000.0,9659.1,E,E,E,Amerika,Sedang
+Paraguay,1991,17600.0,170000.0,9659.1,E,E,E,Amerika,Sedang
+Paraguay,1992,17600.0,170000.0,9659.1,E,E,E,Amerika,Sedang
+Paraguay,1993,18000.0,175000.0,9722.2,E,E,E,Amerika,Sedang
+Paraguay,1994,18000.0,175000.0,9722.2,E,E,E,Amerika,Sedang
+Paraguay,1995,11500.0,110000.0,9565.2,E,E,E,Amerika,Sedang
+Paraguay,1996,11500.0,110000.0,9565.2,E,E,E,Amerika,Sedang
+Paraguay,1997,11500.0,110000.0,9565.2,E,E,E,Amerika,Sedang
+Paraguay,1998,11500.0,110000.0,9565.2,E,E,E,Amerika,Sedang
+Paraguay,1999,13000.0,125000.0,9615.4,E,E,E,Amerika,Sedang
+Paraguay,2000,13000.0,125000.0,9615.4,E,E,E,Amerika,Sedang
+Paraguay,2001,13000.0,125000.0,9615.4,E,E,E,Amerika,Sedang
+Paraguay,2002,13000.0,125500.0,9653.8,E,E,E,Amerika,Sedang
+Paraguay,2003,13300.0,126500.0,9511.3,E,E,E,Amerika,Sedang
+Paraguay,2004,13100.0,125660.0,9592.4,E,E,E,Amerika,Sedang
+Paraguay,2005,13130.0,125880.0,9587.2,E,E,E,Amerika,Sedang
+Paraguay,2006,13130.0,125880.0,9587.2,E,E,E,Amerika,Sedang
+Paraguay,2007,15000.0,142500.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2008,15000.0,142500.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2009,16000.0,152000.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2010,16000.0,152000.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2011,16000.0,152000.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2012,16000.0,152000.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2013,16000.0,152000.0,9500.0,E,E,E,Amerika,Sedang
+Paraguay,2014,16032.0,152026.15,9482.4,I,I,E,Amerika,Sedang
+Paraguay,2015,16080.0,152352.21,9474.4,I,I,E,Amerika,Sedang
+Paraguay,2016,15926.0,150682.32,9461.2,I,I,E,Amerika,Sedang
+Paraguay,2017,15747.0,148797.01,9449.5,I,I,E,Amerika,Sedang
+Paraguay,2018,15523.0,146516.39,9438.7,I,I,E,Amerika,Sedang
+Paraguay,2019,15216.0,143459.13,9428.4,I,I,E,Amerika,Sedang
+Paraguay,2020,15495.0,146257.51,9439.0,E,E,E,Amerika,Sedang
+Paraguay,2021,15411.0,145411.01,9435.4,E,E,E,Amerika,Sedang
+Paraguay,2022,15374.0,145042.55,9434.3,E,E,E,Amerika,Sedang
+Paraguay,2023,15427.0,145570.36,9436.2,E,E,E,Amerika,Sedang
+Paraguay,2024,15404.0,145341.31,9435.3,E,E,E,Amerika,Sedang
+Peru,1970,31.0,278.0,8967.7,A,A,A,Amerika,Rendah
+Peru,1971,226.0,776.0,3433.6,A,A,A,Amerika,Rendah
+Peru,1972,6.0,18.0,3000.0,A,A,A,Amerika,Rendah
+Peru,1973,6.0,18.0,3000.0,A,A,A,Amerika,Rendah
+Peru,1974,6.0,18.0,3000.0,A,A,A,Amerika,Rendah
+Peru,1975,1448.0,4344.0,3000.0,A,A,A,Amerika,Rendah
+Peru,1976,1267.0,4118.0,3250.2,A,A,A,Amerika,Rendah
+Peru,1977,1711.0,17959.0,10496.2,A,A,A,Amerika,Sedang
+Peru,1978,1711.0,21954.0,12831.1,A,A,A,Amerika,Tinggi
+Peru,1979,2423.0,24053.0,9927.0,A,A,A,Amerika,Sedang
+Peru,1980,3000.0,60000.0,20000.0,A,A,A,Amerika,Tinggi
+Peru,1981,3100.0,62000.0,20000.0,A,A,A,Amerika,Tinggi
+Peru,1982,3200.0,64000.0,20000.0,A,A,A,Amerika,Tinggi
+Peru,1983,3500.0,70000.0,20000.0,A,A,A,Amerika,Tinggi
+Peru,1984,4000.0,80000.0,20000.0,A,A,A,Amerika,Tinggi
+Peru,1985,3623.0,48699.0,13441.6,A,A,A,Amerika,Tinggi
+Peru,1986,9362.0,51068.0,5454.8,A,A,A,Amerika,Rendah
+Peru,1987,8509.0,114190.0,13419.9,A,A,A,Amerika,Tinggi
+Peru,1988,6111.0,103606.0,16954.0,A,A,A,Amerika,Tinggi
+Peru,1989,6188.0,134860.0,21793.8,A,A,A,Amerika,Tinggi
+Peru,1990,4150.0,115800.0,27903.6,A,A,A,Amerika,Tinggi
+Peru,1991,4318.0,106100.0,24571.6,A,A,A,Amerika,Tinggi
+Peru,1992,4470.0,99800.0,22326.6,A,A,A,Amerika,Tinggi
+Peru,1993,5000.0,133500.0,26700.0,X,A,E,Amerika,Tinggi
+Peru,1994,5770.0,145073.0,25142.6,A,A,A,Amerika,Tinggi
+Peru,1995,5188.0,134100.0,25848.1,A,A,A,Amerika,Tinggi
+Peru,1996,5597.0,128098.0,22886.9,A,A,A,Amerika,Tinggi
+Peru,1997,7567.0,143760.0,18998.3,A,A,A,Amerika,Tinggi
+Peru,1998,10137.0,173184.0,17084.3,A,A,A,Amerika,Tinggi
+Peru,1999,7651.0,198852.0,25990.3,A,A,A,Amerika,Tinggi
+Peru,2000,9990.0,140088.0,14022.8,A,A,A,Amerika,Tinggi
+Peru,2001,11200.0,175821.0,15698.3,A,A,A,Amerika,Tinggi
+Peru,2002,9562.0,148965.0,15578.9,A,A,A,Amerika,Tinggi
+Peru,2003,8864.0,180446.0,20357.2,A,A,A,Amerika,Tinggi
+Peru,2004,9502.0,208538.0,21946.7,A,A,A,Amerika,Tinggi
+Peru,2005,10361.0,199941.0,19297.5,A,A,A,Amerika,Tinggi
+Peru,2006,10906.0,236374.0,21673.8,A,A,A,Amerika,Tinggi
+Peru,2007,12594.0,238448.0,18933.5,A,A,A,Amerika,Tinggi
+Peru,2008,14000.0,265250.0,18946.4,X,E,E,Amerika,Tinggi
+Peru,2009,18215.0,268268.0,14727.9,A,A,A,Amerika,Tinggi
+Peru,2010,19055.0,291802.0,15313.7,A,A,A,Amerika,Tinggi
+Peru,2011,33324.0,359784.0,10796.5,A,A,A,Amerika,Sedang
+Peru,2012,37852.0,518319.0,13693.3,A,A,A,Amerika,Tinggi
+Peru,2013,47488.0,566583.0,11931.1,A,A,A,Amerika,Sedang
+Peru,2014,37567.0,617634.0,16440.9,A,A,A,Amerika,Tinggi
+Peru,2015,43140.0,684301.0,15862.3,A,A,A,Amerika,Tinggi
+Peru,2016,51057.0,736345.0,14422.0,A,A,A,Amerika,Tinggi
+Peru,2017,58951.0,852022.0,14453.1,A,A,A,Amerika,Tinggi
+Peru,2018,66228.0,921000.61,13906.5,A,A,A,Amerika,Tinggi
+Peru,2019,74739.0,932210.29,12472.8,A,A,A,Amerika,Tinggi
+Peru,2020,65892.0,898480.73,13635.7,A,A,A,Amerika,Tinggi
+Peru,2021,94902.0,1172587.16,12355.8,A,A,A,Amerika,Sedang
+Peru,2022,93033.0,1504600.49,16172.8,A,A,A,Amerika,Tinggi
+Peru,2023,99374.0,1436282.54,14453.3,A,A,A,Amerika,Tinggi
+Peru,2024,100000.0,1469056.75,14690.6,E,A,E,Amerika,Tinggi
+Philippines,1961,150.0,1000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1962,150.0,1000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1963,150.0,1000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1964,150.0,1000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1965,150.0,1000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1966,300.0,2000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1967,300.0,2000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1968,300.0,2000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1969,600.0,4000.0,6666.7,E,E,E,Asia,Rendah
+Philippines,1970,1100.0,7700.0,7000.0,E,E,E,Asia,Rendah
+Philippines,1971,1400.0,9600.0,6857.1,E,E,E,Asia,Rendah
+Philippines,1972,2700.0,19000.0,7037.0,E,E,E,Asia,Rendah
+Philippines,1973,3900.0,27000.0,6923.1,E,E,E,Asia,Rendah
+Philippines,1974,3900.0,27000.0,6923.1,E,E,E,Asia,Rendah
+Philippines,1975,5400.0,38000.0,7037.0,E,E,E,Asia,Rendah
+Philippines,1976,6000.0,42000.0,7000.0,E,E,E,Asia,Rendah
+Philippines,1977,6000.0,42000.0,7000.0,E,E,E,Asia,Rendah
+Philippines,1978,5500.0,38000.0,6909.1,E,E,E,Asia,Rendah
+Philippines,1979,6000.0,42000.0,7000.0,E,E,E,Asia,Rendah
+Philippines,1980,6200.0,43750.0,7056.5,E,E,E,Asia,Rendah
+Philippines,1981,6500.0,44600.0,6861.5,X,E,E,Asia,Rendah
+Philippines,1982,15000.0,105000.0,7000.0,E,E,E,Asia,Rendah
+Philippines,1983,10700.0,75000.0,7009.3,E,E,E,Asia,Rendah
+Philippines,1984,17000.0,120000.0,7058.8,A,A,A,Asia,Rendah
+Philippines,1985,17723.0,125100.0,7058.6,A,A,A,Asia,Rendah
+Philippines,1986,17000.0,136000.0,8000.0,E,E,E,Asia,Rendah
+Philippines,1987,15000.0,139000.0,9266.7,E,E,E,Asia,Rendah
+Philippines,1988,13000.0,153000.0,11769.2,E,E,E,Asia,Sedang
+Philippines,1989,12000.0,150000.0,12500.0,X,E,E,Asia,Tinggi
+Philippines,1990,13000.0,161000.0,12384.6,X,E,E,Asia,Sedang
+Philippines,1991,14000.0,185000.0,13214.3,X,E,E,Asia,Tinggi
+Philippines,1992,14000.0,193000.0,13785.7,X,E,E,Asia,Tinggi
+Philippines,1993,15000.0,195000.0,13000.0,X,E,E,Asia,Tinggi
+Philippines,1994,14000.0,194000.0,13857.1,X,E,E,Asia,Tinggi
+Philippines,1995,14000.0,189000.0,13500.0,X,E,E,Asia,Tinggi
+Philippines,1996,14000.0,186000.0,13285.7,X,E,E,Asia,Tinggi
+Philippines,1997,14000.0,186000.0,13285.7,X,E,E,Asia,Tinggi
+Philippines,1998,14000.0,186000.0,13285.7,X,E,E,Asia,Tinggi
+Philippines,1999,15000.0,199000.0,13266.7,X,E,E,Asia,Tinggi
+Philippines,2000,16000.0,245000.0,15312.5,X,E,E,Asia,Tinggi
+Philippines,2001,16000.0,288000.0,18000.0,X,E,E,Asia,Tinggi
+Philippines,2002,19987.0,337975.0,16909.7,A,A,A,Asia,Tinggi
+Philippines,2003,20806.0,355111.0,17067.7,A,A,A,Asia,Tinggi
+Philippines,2004,22211.0,355874.0,16022.4,A,A,A,Asia,Tinggi
+Philippines,2005,25478.0,354811.0,13926.2,A,A,A,Asia,Tinggi
+Philippines,2006,31444.0,373435.0,11876.2,A,A,A,Asia,Sedang
+Philippines,2007,36819.0,414162.0,11248.6,A,A,A,Asia,Sedang
+Philippines,2008,38599.0,465995.0,12072.7,A,A,A,Asia,Sedang
+Philippines,2009,41444.0,516115.0,12453.3,A,A,A,Asia,Tinggi
+Philippines,2010,45044.0,565459.5,12553.5,A,A,A,Asia,Tinggi
+Philippines,2011,49328.0,540913.5,10965.6,A,A,A,Asia,Sedang
+Philippines,2012,53015.0,531294.0,10021.6,A,A,A,Asia,Sedang
+Philippines,2013,53856.0,473416.0,8790.4,A,A,A,Asia,Rendah
+Philippines,2014,55083.0,437439.0,7941.5,A,A,A,Asia,Rendah
+Philippines,2015,59754.0,432496.47,7238.0,A,A,A,Asia,Rendah
+Philippines,2016,60069.0,439528.62,7317.1,A,A,A,Asia,Rendah
+Philippines,2017,60069.0,474792.35,7904.1,A,A,A,Asia,Rendah
+Philippines,2018,62671.0,500465.92,7985.6,A,A,A,Asia,Rendah
+Philippines,2019,62835.0,499307.44,7946.4,A,A,A,Asia,Rendah
+Philippines,2020,63933.0,493061.79,7712.2,A,A,A,Asia,Rendah
+Philippines,2021,64136.0,522861.06,8152.4,A,A,A,Asia,Rendah
+Philippines,2022,63381.0,533398.52,8415.8,A,A,A,Asia,Rendah
+Philippines,2023,63544.0,540643.52,8508.1,A,A,A,Asia,Rendah
+Philippines,2024,68315.0,521800.53,7638.1,A,A,A,Asia,Rendah
+Sao Tome and Principe,1961,870.0,8500.0,9770.1,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1962,870.0,8524.0,9797.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1963,750.0,7200.0,9600.0,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1964,750.0,7000.0,9333.3,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1965,750.0,7100.0,9466.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1966,750.0,7100.0,9466.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1967,670.0,6650.0,9925.4,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1968,550.0,5450.0,9909.1,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1969,550.0,5160.0,9381.8,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1970,500.0,4500.0,9000.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1971,450.0,4100.0,9111.1,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1972,400.0,3450.0,8625.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1973,470.0,4450.0,9468.1,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1974,450.0,4000.0,8888.9,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1975,250.0,2000.0,8000.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1976,240.0,2150.0,8958.3,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1977,200.0,1700.0,8500.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1978,200.0,1700.0,8500.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1979,150.0,1200.0,8000.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1980,100.0,800.0,8000.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1981,120.0,1000.0,8333.3,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1982,100.0,800.0,8000.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1983,170.0,1500.0,8823.5,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1984,170.0,1500.0,8823.5,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1985,170.0,1500.0,8823.5,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1986,120.0,1000.0,8333.3,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1987,160.0,1500.0,9375.0,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1988,63.0,600.0,9523.8,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1989,190.0,1825.0,9605.3,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1990,180.0,1750.0,9722.2,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1991,480.0,4708.0,9808.3,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1992,580.0,5700.0,9827.6,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1993,580.0,5500.0,9482.8,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1994,450.0,4100.0,9111.1,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1995,400.0,3600.0,9000.0,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1996,600.0,5500.0,9166.7,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1997,600.0,5600.0,9333.3,E,E,E,Afrika,Sedang
+Sao Tome and Principe,1998,550.0,4900.0,8909.1,E,E,E,Afrika,Rendah
+Sao Tome and Principe,1999,600.0,5500.0,9166.7,E,E,E,Afrika,Rendah
+Sao Tome and Principe,2000,1100.0,10700.0,9727.3,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2001,1300.0,12500.0,9615.4,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2002,1300.0,12750.0,9807.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2003,1350.0,13000.0,9629.6,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2004,1400.0,13500.0,9642.9,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2005,1400.0,13500.0,9642.9,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2006,1600.0,15000.0,9375.0,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2007,1600.0,15000.0,9375.0,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2008,1650.0,15000.0,9090.9,E,E,E,Afrika,Rendah
+Sao Tome and Principe,2009,1650.0,16000.0,9697.0,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2010,1670.0,16100.0,9640.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2011,1670.0,16100.0,9640.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2012,1670.0,16100.0,9640.7,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2013,1700.0,16200.0,9529.4,E,E,E,Afrika,Sedang
+Sao Tome and Principe,2014,1660.0,16805.31,10122.6,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2015,1666.0,17104.33,10268.6,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2016,1676.0,17473.73,10423.5,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2017,1740.0,18762.77,10785.4,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2018,1797.0,19776.01,11004.5,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2019,1892.0,21426.81,11324.7,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2020,1907.0,23003.66,12064.1,I,I,E,Afrika,Sedang
+Sao Tome and Principe,2021,1944.0,25000.0,12858.5,I,E,E,Afrika,Tinggi
+Sao Tome and Principe,2022,2100.0,30000.0,14285.7,X,E,E,Afrika,Tinggi
+Sao Tome and Principe,2023,1879.0,27377.8,14570.4,X,I,E,Afrika,Tinggi
+Sao Tome and Principe,2024,2130.0,27393.61,12862.7,I,I,E,Afrika,Tinggi
+Senegal,1961,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1962,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1963,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1964,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1965,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1966,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1967,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1968,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1969,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1970,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1971,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1972,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1973,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1974,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1975,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1976,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1977,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1978,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1979,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1980,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1981,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1982,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1983,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1984,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1985,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1986,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1987,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1988,6000.0,60000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1989,5000.0,50000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1990,6000.0,60000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1991,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1992,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1993,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1994,5000.0,50000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1995,6900.0,69000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1996,6000.0,60000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1997,6000.0,60000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1998,6400.0,64000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,1999,6400.0,64000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2000,6500.0,65000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2001,6500.0,65000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2002,6500.0,65000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2003,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2004,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2005,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2006,7000.0,70000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2007,7100.0,71000.0,10000.0,E,E,E,Afrika,Sedang
+Senegal,2008,8500.0,91000.0,10705.9,E,E,E,Afrika,Sedang
+Senegal,2009,9000.0,93000.0,10333.3,E,E,E,Afrika,Sedang
+Senegal,2010,10500.0,120000.0,11428.6,E,E,E,Afrika,Sedang
+Senegal,2011,10500.0,120000.0,11428.6,E,E,E,Afrika,Sedang
+Senegal,2012,11000.0,122000.0,11090.9,E,E,E,Afrika,Sedang
+Senegal,2013,11200.0,120000.0,10714.3,E,E,E,Afrika,Sedang
+Senegal,2014,11071.0,120712.94,10903.6,I,I,E,Afrika,Sedang
+Senegal,2015,11576.0,129177.44,11159.2,I,I,E,Afrika,Sedang
+Senegal,2016,11282.0,123296.79,10928.4,E,E,E,Afrika,Sedang
+Senegal,2017,11316.0,124564.0,11008.1,I,I,E,Afrika,Sedang
+Senegal,2018,11607.0,128025.62,11029.9,I,I,E,Afrika,Sedang
+Senegal,2019,11904.0,125295.47,10525.3,I,E,E,Afrika,Sedang
+Senegal,2020,11853.0,126548.42,10676.6,I,I,E,Afrika,Sedang
+Senegal,2021,11788.0,126623.17,10741.6,E,E,E,Afrika,Sedang
+Senegal,2022,11848.0,132068.51,11146.5,E,I,E,Afrika,Sedang
+Senegal,2023,11830.0,128413.37,10855.1,E,E,E,Afrika,Sedang
+Senegal,2024,11822.0,129035.02,10914.7,E,E,E,Afrika,Sedang
+Sierra Leone,1961,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1962,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1963,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1964,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1965,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1966,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1967,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1968,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1969,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1970,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1971,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1972,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1973,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1974,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1975,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1976,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1977,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1978,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1979,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1980,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1981,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1982,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1983,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1984,31000.0,250000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1985,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1986,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1987,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1988,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1989,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1990,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1991,31000.0,250000.0,8064.5,A,A,A,Afrika,Rendah
+Sierra Leone,1992,29200.0,235000.0,8047.9,E,E,E,Afrika,Rendah
+Sierra Leone,1993,29150.0,235000.0,8061.7,E,A,E,Afrika,Rendah
+Sierra Leone,1994,28700.0,231418.0,8063.3,E,A,E,Afrika,Rendah
+Sierra Leone,1995,27900.0,225000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1996,29500.0,238000.0,8067.8,E,E,E,Afrika,Rendah
+Sierra Leone,1997,30500.0,245000.0,8032.8,E,E,E,Afrika,Rendah
+Sierra Leone,1998,24800.0,200000.0,8064.5,E,E,E,Afrika,Rendah
+Sierra Leone,1999,21800.0,175000.0,8027.5,E,E,E,Afrika,Rendah
+Sierra Leone,2000,21800.0,175000.0,8027.5,E,E,E,Afrika,Rendah
+Sierra Leone,2001,22000.0,180000.0,8181.8,E,E,E,Afrika,Rendah
+Sierra Leone,2002,22000.0,180000.0,8181.8,E,E,E,Afrika,Rendah
+Sierra Leone,2003,24000.0,195000.0,8125.0,E,E,E,Afrika,Rendah
+Sierra Leone,2004,26000.0,210000.0,8076.9,E,E,E,Afrika,Rendah
+Sierra Leone,2005,26000.0,210000.0,8076.9,E,E,E,Afrika,Rendah
+Sierra Leone,2006,24000.0,195000.0,8125.0,E,E,E,Afrika,Rendah
+Sierra Leone,2007,24000.0,196000.0,8166.7,E,E,E,Afrika,Rendah
+Sierra Leone,2008,25000.0,201000.0,8040.0,E,E,E,Afrika,Rendah
+Sierra Leone,2009,26000.0,209000.0,8038.5,E,E,E,Afrika,Rendah
+Sierra Leone,2010,26500.0,212000.0,8000.0,E,E,E,Afrika,Rendah
+Sierra Leone,2011,26500.0,212000.0,8000.0,E,E,E,Afrika,Rendah
+Sierra Leone,2012,27000.0,210000.0,7777.8,E,E,E,Afrika,Rendah
+Sierra Leone,2013,27500.0,210000.0,7636.4,E,E,E,Afrika,Rendah
+Sierra Leone,2014,28643.0,218000.0,7610.9,I,E,E,Afrika,Rendah
+Sierra Leone,2015,34200.0,263000.0,7690.1,E,E,E,Afrika,Rendah
+Sierra Leone,2016,35580.0,277000.0,7785.2,I,E,E,Afrika,Rendah
+Sierra Leone,2017,38016.0,297000.0,7812.5,I,E,E,Afrika,Rendah
+Sierra Leone,2018,42651.0,332993.19,7807.4,I,I,E,Afrika,Rendah
+Sierra Leone,2019,48812.0,380000.0,7785.0,I,E,E,Afrika,Rendah
+Sierra Leone,2020,45012.0,350000.0,7775.7,I,E,E,Afrika,Rendah
+Sierra Leone,2021,45405.0,353303.84,7781.2,I,I,E,Afrika,Rendah
+Sierra Leone,2022,46744.0,363823.57,7783.4,I,I,E,Afrika,Rendah
+Sierra Leone,2023,48320.0,376372.16,7789.2,A,A,A,Afrika,Rendah
+Sierra Leone,2024,51556.0,401641.84,7790.4,I,I,E,Afrika,Rendah
+Solomon Islands,1961,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1962,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1963,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1964,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1965,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1966,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1967,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1968,55.0,1000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1969,110.0,2000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1970,110.0,2000.0,18181.8,E,E,E,Oseania,Tinggi
+Solomon Islands,1971,140.0,2500.0,17857.1,E,E,E,Oseania,Tinggi
+Solomon Islands,1972,140.0,2500.0,17857.1,E,E,E,Oseania,Tinggi
+Solomon Islands,1973,140.0,2500.0,17857.1,E,E,E,Oseania,Tinggi
+Solomon Islands,1974,270.0,5000.0,18518.5,E,E,E,Oseania,Tinggi
+Solomon Islands,1975,700.0,12000.0,17142.9,E,E,E,Oseania,Tinggi
+Solomon Islands,1976,1019.0,21220.0,20824.3,A,A,A,Oseania,Tinggi
+Solomon Islands,1977,2464.0,32085.0,13021.5,A,A,A,Oseania,Tinggi
+Solomon Islands,1978,2994.0,47616.0,15903.8,A,A,A,Oseania,Tinggi
+Solomon Islands,1979,3286.0,55908.0,17014.0,A,A,A,Oseania,Tinggi
+Solomon Islands,1980,3335.0,64768.0,19420.7,A,A,A,Oseania,Tinggi
+Solomon Islands,1981,3335.0,82968.0,24878.0,A,A,A,Oseania,Tinggi
+Solomon Islands,1982,3332.0,89416.0,26835.5,A,A,A,Oseania,Tinggi
+Solomon Islands,1983,3332.0,87117.0,26145.6,A,A,A,Oseania,Tinggi
+Solomon Islands,1984,3530.0,87215.0,24706.8,A,A,A,Oseania,Tinggi
+Solomon Islands,1985,3796.0,92251.0,24302.2,A,A,A,Oseania,Tinggi
+Solomon Islands,1986,3918.0,68727.0,17541.3,A,A,A,Oseania,Tinggi
+Solomon Islands,1987,4590.0,54124.0,11791.7,A,A,A,Oseania,Sedang
+Solomon Islands,1988,4309.0,70303.0,16315.4,A,A,A,Oseania,Tinggi
+Solomon Islands,1989,3986.0,97600.0,24485.7,A,A,A,Oseania,Tinggi
+Solomon Islands,1990,5519.0,98000.0,17756.8,A,A,A,Oseania,Tinggi
+Solomon Islands,1991,7000.0,100000.0,14285.7,X,A,E,Oseania,Tinggi
+Solomon Islands,1992,8000.0,135000.0,16875.0,X,E,E,Oseania,Tinggi
+Solomon Islands,1993,8000.0,140000.0,17500.0,X,E,E,Oseania,Tinggi
+Solomon Islands,1994,8000.0,126000.0,15750.0,X,X,X,Oseania,Tinggi
+Solomon Islands,1995,8000.0,130000.0,16250.0,X,X,X,Oseania,Tinggi
+Solomon Islands,1996,8000.0,130000.0,16250.0,X,X,X,Oseania,Tinggi
+Solomon Islands,1997,8000.0,137000.0,17125.0,X,X,X,Oseania,Tinggi
+Solomon Islands,1998,8000.0,138000.0,17250.0,X,A,E,Oseania,Tinggi
+Solomon Islands,1999,8000.0,133000.0,16625.0,X,E,E,Oseania,Tinggi
+Solomon Islands,2000,9000.0,150000.0,16666.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2001,9000.0,150000.0,16666.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2002,9000.0,150000.0,16666.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2003,9000.0,150000.0,16666.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2004,9000.0,150000.0,16666.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2005,9000.0,150000.0,16666.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2006,10000.0,170000.0,17000.0,X,E,E,Oseania,Tinggi
+Solomon Islands,2007,10000.0,170000.0,17000.0,X,E,E,Oseania,Tinggi
+Solomon Islands,2008,11000.0,177300.0,16118.2,X,E,E,Oseania,Tinggi
+Solomon Islands,2009,12000.0,181820.0,15151.7,X,E,E,Oseania,Tinggi
+Solomon Islands,2010,13000.0,191000.0,14692.3,X,E,E,Oseania,Tinggi
+Solomon Islands,2011,14000.0,191000.0,13642.9,X,E,E,Oseania,Tinggi
+Solomon Islands,2012,15000.0,237000.0,15800.0,X,E,E,Oseania,Tinggi
+Solomon Islands,2013,16000.0,240000.0,15000.0,X,E,E,Oseania,Tinggi
+Solomon Islands,2014,17000.0,254150.0,14950.0,X,I,E,Oseania,Tinggi
+Solomon Islands,2015,18000.0,265327.0,14740.4,X,I,E,Oseania,Tinggi
+Solomon Islands,2016,19000.0,230000.0,12105.3,X,E,E,Oseania,Sedang
+Solomon Islands,2017,20000.0,250000.0,12500.0,X,E,E,Oseania,Tinggi
+Solomon Islands,2018,21000.0,250000.0,11904.8,X,E,E,Oseania,Sedang
+Solomon Islands,2019,22000.0,170000.0,7727.3,X,E,E,Oseania,Rendah
+Solomon Islands,2020,22000.0,190000.0,8636.4,X,E,E,Oseania,Rendah
+Solomon Islands,2021,25000.0,250000.0,10000.0,X,E,E,Oseania,Sedang
+Solomon Islands,2022,26000.0,250000.0,9615.4,X,E,E,Oseania,Sedang
+Solomon Islands,2023,27000.0,220000.0,8148.1,X,E,E,Oseania,Rendah
+Solomon Islands,2024,28000.0,217320.84,7761.5,X,I,E,Oseania,Rendah
+Suriname,1974,1435.0,1650.0,1149.8,A,A,A,Amerika,Rendah
+Suriname,1975,1645.0,3225.0,1960.5,A,A,A,Amerika,Rendah
+Suriname,1976,1710.0,6650.0,3888.9,A,A,A,Amerika,Rendah
+Suriname,1977,1880.0,10106.0,5375.5,A,A,A,Amerika,Rendah
+Suriname,1978,2025.0,14844.0,7330.4,A,A,A,Amerika,Rendah
+Suriname,1979,2372.0,24759.0,10438.0,A,A,A,Amerika,Sedang
+Suriname,1980,2614.0,21026.0,8043.6,A,A,A,Amerika,Rendah
+Suriname,1981,2948.0,24653.0,8362.6,A,A,A,Amerika,Rendah
+Suriname,1982,4199.0,28188.0,6713.0,A,A,A,Amerika,Rendah
+Suriname,1983,4954.0,31235.0,6305.0,A,A,A,Amerika,Rendah
+Suriname,1984,5747.0,33894.0,5897.7,A,A,A,Amerika,Rendah
+Suriname,1985,6187.0,38212.0,6176.2,A,A,A,Amerika,Rendah
+Suriname,1986,6128.0,30296.0,4943.9,A,A,A,Amerika,Rendah
+Suriname,1987,6173.0,19900.0,3223.7,A,A,A,Amerika,Rendah
+Suriname,1988,6124.0,11609.0,1895.7,A,A,A,Amerika,Rendah
+Suriname,1989,6128.0,13953.0,2276.9,A,A,A,Amerika,Rendah
+Suriname,1990,5425.0,7695.0,1418.4,A,A,A,Amerika,Rendah
+Suriname,1991,4835.0,7814.0,1616.1,A,A,A,Amerika,Rendah
+Suriname,1992,4625.0,10640.0,2300.5,A,A,A,Amerika,Rendah
+Suriname,1993,4163.0,8681.0,2085.3,A,A,A,Amerika,Rendah
+Suriname,1994,3700.0,7500.0,2027.0,E,E,E,Amerika,Rendah
+Suriname,1995,2500.0,5100.0,2040.0,E,E,E,Amerika,Rendah
+Suriname,1996,1870.0,3736.36,1998.2,I,I,E,Amerika,Rendah
+Suriname,1997,1154.0,2305.41,1997.4,I,I,E,Amerika,Rendah
+Suriname,1998,250.0,500.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,1999,360.0,750.0,2083.3,E,E,E,Amerika,Rendah
+Suriname,2000,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2001,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2002,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2003,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2004,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2005,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2006,550.0,1100.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2007,600.0,1200.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2008,600.0,1200.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2009,625.0,1250.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2010,625.0,1250.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2011,650.0,1300.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2012,650.0,1300.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2013,675.0,1350.0,2000.0,E,E,E,Amerika,Rendah
+Suriname,2014,621.0,1240.72,1999.1,I,I,E,Amerika,Rendah
+Suriname,2015,600.0,1200.0,1999.4,I,E,E,Amerika,Rendah
+Suriname,2016,600.0,1200.0,1999.2,I,E,E,Amerika,Rendah
+Suriname,2017,601.0,1200.0,1998.1,I,E,E,Amerika,Rendah
+Suriname,2018,600.0,1200.0,1998.8,I,E,E,Amerika,Rendah
+Suriname,2019,600.0,1200.0,1998.7,E,E,E,Amerika,Rendah
+Suriname,2020,600.0,1200.0,1998.5,E,E,E,Amerika,Rendah
+Suriname,2021,600.0,1200.0,1998.7,E,E,E,Amerika,Rendah
+Suriname,2022,600.0,1200.0,1998.6,E,E,E,Amerika,Rendah
+Suriname,2023,600.0,1200.0,1998.6,E,E,E,Amerika,Rendah
+Suriname,2024,600.0,1200.0,1998.6,E,E,E,Amerika,Rendah
+Thailand,1961,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1962,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1963,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1964,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1965,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1966,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1967,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1968,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1969,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1970,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1971,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1972,950.0,5500.0,5789.5,E,E,E,Asia,Rendah
+Thailand,1973,1800.0,10500.0,5833.3,E,E,E,Asia,Rendah
+Thailand,1974,1800.0,10500.0,5833.3,E,E,E,Asia,Rendah
+Thailand,1975,5100.0,29700.0,5823.5,E,E,E,Asia,Rendah
+Thailand,1976,3440.0,37300.0,10843.0,A,A,A,Asia,Sedang
+Thailand,1977,3760.0,45900.0,12207.4,A,A,A,Asia,Sedang
+Thailand,1978,5616.0,58300.0,10381.1,A,A,A,Asia,Sedang
+Thailand,1979,7616.0,78300.0,10281.0,A,A,A,Asia,Sedang
+Thailand,1980,11136.0,107400.0,9644.4,A,A,A,Asia,Sedang
+Thailand,1981,15104.0,152800.0,10116.5,A,A,A,Asia,Sedang
+Thailand,1982,24752.0,254000.0,10261.8,A,A,A,Asia,Sedang
+Thailand,1983,36272.0,303300.0,8361.8,A,A,A,Asia,Rendah
+Thailand,1984,45280.0,393700.0,8694.8,A,A,A,Asia,Rendah
+Thailand,1985,53255.0,609530.0,11445.5,A,A,A,Asia,Sedang
+Thailand,1986,59981.0,694716.0,11582.3,A,A,A,Asia,Sedang
+Thailand,1987,69158.0,728315.0,10531.2,A,A,A,Asia,Sedang
+Thailand,1988,82774.0,885104.0,10693.0,A,A,A,Asia,Sedang
+Thailand,1989,90880.0,1098130.0,12083.3,A,A,A,Asia,Sedang
+Thailand,1990,96000.0,1191769.0,12414.3,A,A,A,Asia,Sedang
+Thailand,1991,103108.0,1314280.0,12746.6,A,A,A,Asia,Tinggi
+Thailand,1992,105908.0,1317460.0,12439.7,A,A,A,Asia,Sedang
+Thailand,1993,133452.0,1828845.0,13704.1,A,A,A,Asia,Tinggi
+Thailand,1994,139160.0,1922516.0,13815.1,A,A,A,Asia,Tinggi
+Thailand,1995,153422.0,2254098.0,14692.1,A,A,A,Asia,Tinggi
+Thailand,1996,166915.0,2611334.0,15644.7,A,A,A,Asia,Tinggi
+Thailand,1997,177492.0,2577508.0,14521.8,A,A,A,Asia,Tinggi
+Thailand,1998,205489.0,2522863.0,12277.4,A,A,A,Asia,Sedang
+Thailand,1999,215220.0,3413030.0,15858.3,A,A,A,Asia,Tinggi
+Thailand,2000,230053.0,3342923.0,14531.1,A,A,A,Asia,Tinggi
+Thailand,2001,242852.0,4096562.0,16868.6,A,A,A,Asia,Tinggi
+Thailand,2002,263018.0,4001376.0,15213.3,A,A,A,Asia,Tinggi
+Thailand,2003,287903.0,4902575.0,17028.6,A,A,A,Asia,Tinggi
+Thailand,2004,309165.0,5181797.0,16760.6,A,A,A,Asia,Tinggi
+Thailand,2005,324193.0,5002670.0,15431.1,A,A,A,Asia,Tinggi
+Thailand,2006,379872.0,6715036.0,17677.1,A,A,A,Asia,Tinggi
+Thailand,2007,426120.0,6389983.0,14995.7,A,A,A,Asia,Tinggi
+Thailand,2008,461555.0,9270510.0,20085.4,A,A,A,Asia,Tinggi
+Thailand,2009,510003.0,8162703.0,16005.2,A,A,A,Asia,Tinggi
+Thailand,2010,541569.0,8227238.0,15191.5,A,A,A,Asia,Tinggi
+Thailand,2011,570474.0,10760020.0,18861.5,A,A,A,Asia,Tinggi
+Thailand,2012,592081.0,11312301.0,19106.0,A,A,A,Asia,Tinggi
+Thailand,2013,603700.0,12434520.0,20597.2,A,A,A,Asia,Tinggi
+Thailand,2014,643811.0,12472505.0,19372.9,A,A,A,Asia,Tinggi
+Thailand,2015,648198.0,11058720.0,17060.7,A,A,A,Asia,Tinggi
+Thailand,2016,632072.0,11420220.0,18067.9,I,A,E,Asia,Tinggi
+Thailand,2017,797128.0,14452261.0,18130.4,A,A,A,Asia,Tinggi
+Thailand,2018,856422.0,15534984.0,18139.4,A,A,A,Asia,Tinggi
+Thailand,2019,906080.0,16408440.0,18109.3,A,A,A,Asia,Tinggi
+Thailand,2020,939324.0,16221974.0,17269.8,A,A,A,Asia,Tinggi
+Thailand,2021,965447.0,16904704.0,17509.7,A,A,A,Asia,Tinggi
+Thailand,2022,981561.0,18588120.0,18937.3,A,A,A,Asia,Tinggi
+Thailand,2023,993677.0,18273629.0,18389.9,A,A,A,Asia,Tinggi
+Thailand,2024,1014941.0,18606769.0,18332.9,A,A,A,Asia,Tinggi
+Togo,1961,14500.0,116000.0,8000.0,E,E,E,Afrika,Rendah
+Togo,1962,15000.0,116000.0,7733.3,E,E,E,Afrika,Rendah
+Togo,1963,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1964,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1965,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1966,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1967,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1968,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1969,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1970,15000.0,125000.0,8333.3,E,E,E,Afrika,Rendah
+Togo,1971,15500.0,130000.0,8387.1,E,E,E,Afrika,Rendah
+Togo,1972,15500.0,132000.0,8516.1,E,E,E,Afrika,Rendah
+Togo,1973,15500.0,132000.0,8516.1,E,E,E,Afrika,Rendah
+Togo,1974,15800.0,135000.0,8544.3,E,E,E,Afrika,Rendah
+Togo,1975,15800.0,132000.0,8354.4,E,E,E,Afrika,Rendah
+Togo,1976,15800.0,131000.0,8291.1,E,E,E,Afrika,Rendah
+Togo,1977,15800.0,130000.0,8227.8,E,E,E,Afrika,Rendah
+Togo,1978,15800.0,130000.0,8227.8,E,E,E,Afrika,Rendah
+Togo,1979,15900.0,135000.0,8490.6,E,E,E,Afrika,Rendah
+Togo,1980,15900.0,140000.0,8805.0,E,E,E,Afrika,Rendah
+Togo,1981,15900.0,140000.0,8805.0,E,E,E,Afrika,Rendah
+Togo,1982,16000.0,142000.0,8875.0,E,E,E,Afrika,Rendah
+Togo,1983,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,1984,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,1985,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,1986,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1987,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1988,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1989,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1990,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1991,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1992,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1993,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1994,13500.0,120000.0,8888.9,E,E,E,Afrika,Rendah
+Togo,1995,15500.0,136000.0,8774.2,E,E,E,Afrika,Rendah
+Togo,1996,16500.0,144000.0,8727.3,E,E,E,Afrika,Rendah
+Togo,1997,13000.0,115000.0,8846.2,E,E,E,Afrika,Rendah
+Togo,1998,13000.0,115000.0,8846.2,E,E,E,Afrika,Rendah
+Togo,1999,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2000,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2001,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2002,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2003,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2004,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2005,13500.0,115000.0,8518.5,E,E,E,Afrika,Rendah
+Togo,2006,13640.0,116563.39,8545.8,I,I,E,Afrika,Rendah
+Togo,2007,13624.0,116526.49,8553.3,I,I,E,Afrika,Rendah
+Togo,2008,13599.0,116471.02,8564.5,I,I,E,Afrika,Rendah
+Togo,2009,13571.0,116405.63,8577.6,I,I,E,Afrika,Rendah
+Togo,2010,13541.0,116338.96,8591.9,I,I,E,Afrika,Rendah
+Togo,2011,13511.0,116279.67,8606.6,I,I,E,Afrika,Rendah
+Togo,2012,13492.0,116313.7,8620.8,I,I,E,Afrika,Rendah
+Togo,2013,13350.0,115444.96,8647.7,I,I,E,Afrika,Rendah
+Togo,2014,13307.0,115214.96,8658.4,I,I,E,Afrika,Rendah
+Togo,2015,13316.0,115488.85,8672.7,I,I,E,Afrika,Rendah
+Togo,2016,13338.0,115815.38,8682.9,I,I,E,Afrika,Rendah
+Togo,2017,13379.0,116204.71,8685.6,I,I,E,Afrika,Rendah
+Togo,2018,13441.0,116668.97,8680.1,I,I,E,Afrika,Rendah
+Togo,2019,13371.0,116000.0,8675.6,I,E,E,Afrika,Rendah
+Togo,2020,13522.0,117000.0,8652.4,I,E,E,Afrika,Rendah
+Togo,2021,13824.0,120000.0,8680.6,E,E,E,Afrika,Rendah
+Togo,2022,15823.0,130300.0,8234.8,E,E,E,Afrika,Rendah
+Togo,2023,17083.0,140800.0,8242.1,I,E,E,Afrika,Rendah
+Togo,2024,16800.0,143129.71,8519.5,I,I,E,Afrika,Rendah
+United Republic of Tanzania,1961,1100.0,9000.0,8181.8,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1962,2000.0,19000.0,9500.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1963,1750.0,15000.0,8571.4,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1964,1750.0,15000.0,8571.4,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1965,1200.0,10000.0,8333.3,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1966,1200.0,10000.0,8333.3,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1967,1200.0,10000.0,8333.3,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1968,1200.0,10000.0,8333.3,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1969,1200.0,10000.0,8333.3,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1970,1200.0,10000.0,8333.3,E,E,E,Afrika,Rendah
+United Republic of Tanzania,1971,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1972,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1973,4000.0,38000.0,9500.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1974,4000.0,38000.0,9500.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1975,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1976,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1977,4000.0,40000.0,10000.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1978,4000.0,43000.0,10750.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1979,4000.0,43000.0,10750.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1980,4100.0,44000.0,10731.7,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1981,4100.0,44000.0,10731.7,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1982,4100.0,44000.0,10731.7,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1983,4100.0,44000.0,10731.7,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1984,4100.0,44000.0,10731.7,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1985,4100.0,45000.0,10975.6,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1986,4150.0,46000.0,11084.3,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1987,4150.0,47000.0,11325.3,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1988,4150.0,48000.0,11566.3,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1989,4150.0,49000.0,11807.2,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1990,4200.0,50000.0,11904.8,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1991,4200.0,51500.0,12261.9,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1992,4300.0,52000.0,12093.0,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1993,4300.0,53000.0,12325.6,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1994,4400.0,54000.0,12272.7,E,E,E,Afrika,Sedang
+United Republic of Tanzania,1995,4400.0,55000.0,12500.0,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,1996,4400.0,56000.0,12727.3,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,1997,4400.0,55000.0,12500.0,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,1998,4500.0,58000.0,12888.9,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,1999,4500.0,62000.0,13777.8,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2000,4500.0,64000.0,14222.2,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2001,4500.0,64000.0,14222.2,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2002,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2003,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2004,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2005,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2006,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2007,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2008,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2009,4500.0,65000.0,14444.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2010,4800.0,69500.0,14479.2,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2011,5000.0,71000.0,14200.0,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2012,5200.0,72500.0,13942.3,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2013,5200.0,72500.0,13942.3,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2014,5212.0,72649.84,13940.2,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2015,5296.0,73668.03,13909.2,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2016,5366.0,74597.64,13901.5,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2017,5432.0,75505.82,13900.6,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2018,5506.0,76457.87,13885.1,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2019,5581.0,77409.35,13871.4,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2020,5661.0,78346.54,13839.2,I,I,E,Afrika,Tinggi
+United Republic of Tanzania,2021,5583.0,79165.07,14180.3,E,I,E,Afrika,Tinggi
+United Republic of Tanzania,2022,5608.0,78306.98,13963.1,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2023,5617.0,78606.2,13993.4,E,E,E,Afrika,Tinggi
+United Republic of Tanzania,2024,5603.0,78692.75,14045.4,E,E,E,Afrika,Tinggi
+Venezuela (Bolivarian Republic of),1980,2200.0,19023.0,8646.8,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1981,1600.0,13080.0,8175.0,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1982,2200.0,18624.0,8465.5,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1983,2600.0,23932.0,9204.6,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1984,2800.0,25417.0,9077.5,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1985,2400.0,22248.0,9270.0,A,A,A,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1986,2670.0,23973.0,8978.7,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1987,2700.0,24738.0,9162.2,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1988,2300.0,19060.0,8287.0,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1989,2700.0,25595.0,9479.6,E,A,E,Amerika,Sedang
+Venezuela (Bolivarian Republic of),1990,2500.0,21915.0,8766.0,E,A,E,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1991,3600.0,34207.0,9501.9,E,A,E,Amerika,Sedang
+Venezuela (Bolivarian Republic of),1992,11398.0,70678.0,6200.9,A,A,A,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1993,12860.0,102881.0,8000.1,A,A,A,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1994,16103.0,144934.0,9000.4,A,A,A,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1995,18799.0,172393.0,9170.3,A,A,A,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1996,27813.0,255054.0,9170.3,A,A,A,Amerika,Rendah
+Venezuela (Bolivarian Republic of),1997,28135.0,316022.0,11232.3,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),1998,25000.0,338714.0,13548.6,A,A,A,Amerika,Tinggi
+Venezuela (Bolivarian Republic of),1999,24956.0,336260.0,13474.1,A,A,A,Amerika,Tinggi
+Venezuela (Bolivarian Republic of),2000,24711.0,372658.0,15080.7,A,A,A,Amerika,Tinggi
+Venezuela (Bolivarian Republic of),2001,25105.0,348295.0,13873.5,A,A,A,Amerika,Tinggi
+Venezuela (Bolivarian Republic of),2002,25116.0,319873.0,12735.8,A,A,A,Amerika,Tinggi
+Venezuela (Bolivarian Republic of),2003,25124.0,265905.0,10583.7,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2004,24607.0,331668.0,13478.6,A,A,A,Amerika,Tinggi
+Venezuela (Bolivarian Republic of),2005,26277.0,304468.0,11586.9,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2006,25252.0,307403.0,12173.4,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2007,26713.0,327750.0,12269.3,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2008,31096.0,369909.0,11895.7,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2009,29986.0,345134.0,11509.8,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2010,32567.0,369208.0,11336.9,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2011,36293.0,422219.0,11633.6,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2012,34082.0,374486.0,10987.8,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2013,35568.0,397335.0,11171.1,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2014,39596.0,407111.0,10281.6,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2015,39632.0,430597.0,10864.9,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2016,44496.0,501850.03,11278.4,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2017,47103.0,522982.0,11102.9,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2018,43041.0,452907.0,10522.7,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2019,40854.0,488114.0,11947.8,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2020,52226.0,588460.83,11267.6,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2021,42943.0,424227.0,9878.8,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2022,42643.0,475115.0,11141.7,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2023,44087.0,521942.0,11838.9,A,A,A,Amerika,Sedang
+Venezuela (Bolivarian Republic of),2024,48098.0,542669.91,11282.6,I,I,E,Amerika,Sedang

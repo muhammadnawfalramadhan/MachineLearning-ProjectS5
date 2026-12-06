@@ -1,0 +1,34 @@
+{
+  "batas_bawah_iqr": 79.14999999999964,
+  "batas_atas_iqr": 22282.15,
+  "tertil_1": 9217.266666666663,
+  "tertil_2": 12286.633333333331,
+  "train_end": 2012,
+  "val_end": 2018,
+  "fitur_numerik": [
+    "Prod_lag1",
+    "Prod_lag2",
+    "Prod_lag3",
+    "Prod_rata3",
+    "Log_luas_lag1",
+    "Log_produksi_lag1",
+    "Pertumbuhan_luas_lag1",
+    "Pangsa_lag1",
+    "Tahun"
+  ],
+  "fitur_model": [
+    "Prod_lag1",
+    "Prod_lag2",
+    "Prod_lag3",
+    "Prod_rata3",
+    "Log_luas_lag1",
+    "Log_produksi_lag1",
+    "Pertumbuhan_luas_lag1",
+    "Pangsa_lag1",
+    "Tahun",
+    "Benua_Afrika",
+    "Benua_Amerika",
+    "Benua_Asia",
+    "Benua_Oseania"
+  ]
+}
